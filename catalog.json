@@ -1,0 +1,30 @@
+{
+  "lessons": [
+    {
+      "id": "Test-day-01-a",
+      "day": 1,
+      "session": "a",
+      "date": "2026-12-20",
+      "island_id": "isla-01",
+      "title": "Saludos, presentación y procedencia",
+      "language": "et-EE",
+      "word_count": 312,
+      "lesson_url": "Archives/Audio/Test-day-01-a.json",
+      "audio_url": "Lessons/Test-day-01-a.mp3",
+      "transcript_url": "Archives/Transcriptions/Test-day-01-a.txt"
+    },
+    {
+      "id": "day-01-b",
+      "day": 1,
+      "session": "b",
+      "date": "2026-12-20",
+      "island_id": 1,
+      "title": "Tuttavaks saamine ülikooli rahvusvahelisel kohtumisõhtul",
+      "language": "et-EE",
+      "word_count": 303,
+      "lesson_url": "Archives/Audio/day-01-b.json",
+      "audio_url": "Lessons/day-01-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-01-b.txt"
+    }
+  ]
+}
