@@ -3,8 +3,8 @@ name: Convertir JSON a MP3 con Gemini TTS
 on:
   push:
     paths:
-      - 'Audio/*.json'
-  workflow_dispatch: # Permite ejecutarlo manualmente desde la pestaña Actions
+      0 :Archives/Audio/*.json
+  workflow_dispatch: null
 
 permissions:
   contents: write
