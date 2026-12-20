@@ -2,6 +2,7 @@ import json
 import os
 import struct
 import subprocess
+import time
 from pathlib import Path
 from google import genai
 from google.genai import types
@@ -96,6 +97,32 @@ def synthesize_turn(client: genai.Client, text: str, voice_name: str, style: str
         ),
     )
 
+    for attempt in range(3):
+        try:
+            audio_data = bytearray()
+            mime_type = "audio/L16;rate=24000"
+            for chunk in client.models.generate_content_stream(
+                model=MODEL_NAME,
+                contents=contents,
+                config=config,
+            ):
+                if chunk.parts and chunk.parts[0].inline_data and chunk.parts[0].inline_data.data:
+                    inline_data = chunk.parts[0].inline_data
+                    audio_data.extend(inline_data.data)
+                    if inline_data.mime_type:
+                        mime_type = inline_data.mime_type
+            return bytes(audio_data), mime_type
+        except Exception as e:
+            if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
+                wait = 30
+                print(f"Límite por minuto alcanzado. Esperando {wait}s antes de reintentar...")
+                time.sleep(wait)
+            else:
+                raise
+    raise RuntimeError(f"No se pudo sintetizar el turno después de 3 intentos: {text}")
+
+    
+    
     audio_data = bytearray()
     mime_type = "audio/L16;rate=24000"
     for chunk in client.models.generate_content_stream(
@@ -135,9 +162,10 @@ def generate_audio_for_lesson(client: genai.Client, lesson: dict, mp3_path: Path
 
         pcm, mime = synthesize_turn(client, turn["target"], voice, style)
         if pcm:
-            combined_pcm.extend(pcm)
-            combined_pcm.extend(pause_bytes)
-            last_mime = mime
+                combined_pcm.extend(pcm)
+                combined_pcm.extend(pause_bytes)
+                last_mime = mime
+            time.sleep(30)
 
     temp_wav = mp3_path.with_suffix(".wav")
     temp_wav.write_bytes(pcm_to_wav(bytes(combined_pcm), last_mime))
