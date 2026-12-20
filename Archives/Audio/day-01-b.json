@@ -1,0 +1,358 @@
+{
+  "day": 1,
+  "session": "b",
+  "date": "2026-12-20",
+  "island_id": 1,
+  "title": "Tuttavaks saamine ülikooli rahvusvahelisel kohtumisõhtul",
+  "language": "et-EE",
+  "target_word_count": 300,
+  "actual_word_count": 303,
+  "level_note": "A1 algus. Sama põhistruktuuride kordamine uues ülikooli kohtumisõhtu olukorras; lisanduvad lihtsad mineviku- ja tingiva kõneviisi vormid ning vestluse parandamise fraasid.",
+  "audio_settings": {
+    "speaking_rate": 0.8,
+    "style_prompt": "Räägi selges, loomulikus standardeesti keeles. Hoia tempo aeglane, tee lühikesi pause lausete vahel ning häälda sõnalõpud selgelt. Ära liialda intonatsiooniga.",
+    "speaker_a_tone": "Sõbralik, uudishimulik ja veidi ettevaatlik; selge algaja kõneleja.",
+    "speaker_b_tone": "Rahulik, abivalmis ja loomulik; julgustav, kuid mitte ülevoolav."
+  },
+  "new_words": [
+    {
+      "word": "kohtumisõhtu",
+      "translation": "velada de encuentro",
+      "freq_rank": 0
+    },
+    {
+      "word": "mujalt",
+      "translation": "de otro lugar",
+      "freq_rank": 0
+    },
+    {
+      "word": "raamatukogu",
+      "translation": "biblioteca",
+      "freq_rank": 0
+    },
+    {
+      "word": "harjuma",
+      "translation": "acostumbrarse",
+      "freq_rank": 0
+    },
+    {
+      "word": "kolleeg",
+      "translation": "colega",
+      "freq_rank": 0
+    },
+    {
+      "word": "rahulikult",
+      "translation": "tranquilamente",
+      "freq_rank": 0
+    },
+    {
+      "word": "vajadusel",
+      "translation": "si es necesario",
+      "freq_rank": 0
+    },
+    {
+      "word": "enamasti",
+      "translation": "la mayoría de las veces",
+      "freq_rank": 0
+    },
+    {
+      "word": "korraldaja",
+      "translation": "organizador",
+      "freq_rank": 0
+    },
+    {
+      "word": "kava",
+      "translation": "programa",
+      "freq_rank": 0
+    },
+    {
+      "word": "tähelepanelikult",
+      "translation": "atentamente",
+      "freq_rank": 0
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Palun räägi aeglasemalt.",
+      "es": "Por favor, habla más despacio."
+    },
+    {
+      "target": "Ma ei saanud aru. Kas sa saad korrata?",
+      "es": "No entendí. ¿Puedes repetir?"
+    },
+    {
+      "target": "Kuidas seda eesti keeles öeldakse?",
+      "es": "¿Cómo se dice eso en estonio?"
+    },
+    {
+      "target": "Ma õpin alles eesti keelt.",
+      "es": "Todavía estoy aprendiendo estonio."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Tere! Kas see on ülikooli rahvusvaheline kohtumisõhtu?",
+      "es": "¡Hola! ¿Esta es la velada internacional de encuentro de la universidad?",
+      "note": "Saludo y pregunta de confirmación.",
+      "cloze_word": "kohtumisõhtu"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Tere! Jah, on küll. Mina tulin siia alles paar minutit tagasi.",
+      "es": "¡Hola! Sí, así es. Yo llegué aquí hace apenas un par de minutos.",
+      "note": "Confirmación natural.",
+      "cloze_word": "alles"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Väga hea. Minu nimi on Laura. Kuidas sinu nimi on?",
+      "es": "Muy bien. Me llamo Laura. ¿Cómo te llamas?",
+      "note": "Presentación.",
+      "cloze_word": "nimi"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Mina olen Mark. Tore sinuga tuttavaks saada, Laura.",
+      "es": "Soy Mark. Encantado de conocerte, Laura.",
+      "note": "Fórmula de presentación.",
+      "cloze_word": "tuttavaks"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Tore sinuga tuttavaks saada ka. Kas sa õpid siin ülikoolis?",
+      "es": "También es un placer conocerte. ¿Estudias aquí en la universidad?",
+      "note": "ka expresa reciprocidad.",
+      "cloze_word": "õpid"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Ei, ma ei õpi siin. Ma töötan ülikooli raamatukogus.",
+      "es": "No, no estudio aquí. Trabajo en la biblioteca de la universidad.",
+      "note": "Negación y presente.",
+      "cloze_word": "raamatukogus"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "See on huvitav! Kas sa oled pärit Eestist või mujalt?",
+      "es": "¡Qué interesante! ¿Eres de Estonia o de otro lugar?",
+      "note": "Procedencia.",
+      "cloze_word": "mujalt"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ma olen pärit Tartust, aga elan praegu Tallinnas.",
+      "es": "Soy de Tartu, pero ahora vivo en Tallin.",
+      "note": "Contraste con aga.",
+      "cloze_word": "praegu"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Mina olen pärit Mehhikost. See on minu esimene nädal Eestis.",
+      "es": "Yo soy de México. Esta es mi primera semana en Estonia.",
+      "note": "Procedencia y tiempo.",
+      "cloze_word": "esimene"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Tere tulemast! Kuidas sulle Tallinn meeldib?",
+      "es": "¡Bienvenida! ¿Qué te parece Tallin?",
+      "note": "Pregunta de opinión.",
+      "cloze_word": "meeldib"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Mulle meeldib väga. Linn on ilus ja inimesed on sõbralikud.",
+      "es": "Me gusta mucho. La ciudad es bonita y la gente es amable.",
+      "note": "Construcción mulle meeldib.",
+      "cloze_word": "sõbralikud"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Kas sa oled siin puhkuse pärast või tuled õppima?",
+      "es": "¿Estás aquí de vacaciones o vienes a estudiar?",
+      "note": "Pregunta con alternativas.",
+      "cloze_word": "puhkuse"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Ma tulin siia töö pärast, kuid tahan ka eesti keelt õppida.",
+      "es": "Vine aquí por trabajo, pero también quiero aprender estonio.",
+      "note": "Pasado y modal.",
+      "cloze_word": "tahan"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Väga tore. Kui kaua sa Eestis oled olnud?",
+      "es": "Qué bien. ¿Cuánto tiempo llevas en Estonia?",
+      "note": "Pregunta de duración.",
+      "cloze_word": "kaua"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Ma olen siin olnud viis päeva. Alles harjun uue linnaga.",
+      "es": "Llevo aquí cinco días. Todavía me estoy acostumbrando a la nueva ciudad.",
+      "note": "Construcción de duración.",
+      "cloze_word": "harjun"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "See võtab natuke aega. Kas sul on siin juba sõpru?",
+      "es": "Eso lleva un poco de tiempo. ¿Ya tienes amigos aquí?",
+      "note": "Expresión impersonal.",
+      "cloze_word": "võtab"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Mul on üks kolleeg, aga ma tahaksin rohkem inimesi kohata.",
+      "es": "Tengo un colega, pero me gustaría conocer a más personas.",
+      "note": "Condicional cortés.",
+      "cloze_word": "kolleeg"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Siis oled õiges kohas. Siin saab inimestega rahulikult rääkida.",
+      "es": "Entonces estás en el lugar correcto. Aquí se puede hablar tranquilamente con la gente.",
+      "note": "Construcción impersonal.",
+      "cloze_word": "rahulikult"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Hea mõte. Kas sa tunned siin veel kedagi?",
+      "es": "Buena idea. ¿Conoces aquí a alguien más?",
+      "note": "Pregunta con veel.",
+      "cloze_word": "kedagi"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Jah, paar inimest. Ma võin sind neile pärast tutvustada.",
+      "es": "Sí, a un par de personas. Puedo presentártelas después.",
+      "note": "Modal võin.",
+      "cloze_word": "tutvustada"
+    },
+    {
+      "id": 21,
+      "speaker": "A",
+      "target": "Aitäh! Enne seda tahaksin sinult midagi küsida.",
+      "es": "¡Gracias! Antes de eso quisiera preguntarte algo.",
+      "note": "Conector discursivo.",
+      "cloze_word": "enne"
+    },
+    {
+      "id": 22,
+      "speaker": "B",
+      "target": "Muidugi, küsi julgelt. Ma püüan sulle vastata.",
+      "es": "Por supuesto, pregunta con confianza. Intentaré responderte.",
+      "note": "Imperativo y verbo püüan.",
+      "cloze_word": "julgelt"
+    },
+    {
+      "id": 23,
+      "speaker": "A",
+      "target": "Kas siin räägitakse tavaliselt eesti või inglise keeles?",
+      "es": "¿Aquí normalmente se habla estonio o inglés?",
+      "note": "Pregunta sobre uso lingüístico.",
+      "cloze_word": "tavaliselt"
+    },
+    {
+      "id": 24,
+      "speaker": "B",
+      "target": "Enamasti eesti keeles, kuid paljud räägivad ka inglise keelt.",
+      "es": "La mayoría de las veces en estonio, pero muchos también hablan inglés.",
+      "note": "Adverbio de frecuencia.",
+      "cloze_word": "enamasti"
+    },
+    {
+      "id": 25,
+      "speaker": "A",
+      "target": "Hea teada. Ma räägin natuke eesti keelt, aga mitte väga hästi.",
+      "es": "Qué bueno saberlo. Hablo un poco de estonio, pero no muy bien.",
+      "note": "Autoevaluación.",
+      "cloze_word": "natuke"
+    },
+    {
+      "id": 26,
+      "speaker": "B",
+      "target": "Pole probleemi. Me võime rääkida aeglaselt ja vajadusel korrata.",
+      "es": "No hay problema. Podemos hablar despacio y repetir si hace falta.",
+      "note": "Estrategia de reparación.",
+      "cloze_word": "vajadusel"
+    },
+    {
+      "id": 27,
+      "speaker": "A",
+      "target": "See aitab palju. Kui ma ei saa aru, küsin uuesti.",
+      "es": "Eso ayuda mucho. Si no entiendo, volveré a preguntar.",
+      "note": "Condicional temporal.",
+      "cloze_word": "uuesti"
+    },
+    {
+      "id": 28,
+      "speaker": "B",
+      "target": "Täpselt. Ja kui mina räägin liiga kiiresti, ütle mulle.",
+      "es": "Exactamente. Y si yo hablo demasiado rápido, dímelo.",
+      "note": "Imperativo.",
+      "cloze_word": "liiga"
+    },
+    {
+      "id": 29,
+      "speaker": "A",
+      "target": "Teen seda. Kas kohtumine algab varsti või ootame veel?",
+      "es": "Lo haré. ¿El encuentro empieza pronto o esperamos un poco más?",
+      "note": "Presente con valor futuro.",
+      "cloze_word": "algab"
+    },
+    {
+      "id": 30,
+      "speaker": "B",
+      "target": "Algab kümne minuti pärast. Lähme istume sinna akna juurde.",
+      "es": "Empieza dentro de diez minutos. Vamos a sentarnos allí junto a la ventana.",
+      "note": "Propuesta para actuar juntos.",
+      "cloze_word": "akna"
+    },
+    {
+      "id": 31,
+      "speaker": "A",
+      "target": "Kas sa tead, kas täna tuleb siia ka mõni õpetaja või korraldaja?",
+      "es": "¿Sabes si hoy viene también algún profesor u organizador?",
+      "note": "Pregunta indirecta.",
+      "cloze_word": "korraldaja"
+    },
+    {
+      "id": 32,
+      "speaker": "B",
+      "target": "Jah, korraldaja tuleb kohe. Ta räägib alguses lühidalt õhtu kavast.",
+      "es": "Sí, el organizador viene enseguida. Al principio hablará brevemente del programa de la velada.",
+      "note": "Referencia a una persona y al programa.",
+      "cloze_word": "kavast"
+    },
+    {
+      "id": 33,
+      "speaker": "A",
+      "target": "Siis kuulan tähelepanelikult ja proovin pärast teistega eesti keeles rääkida.",
+      "es": "Entonces escucharé atentamente e intentaré hablar después en estonio con los demás.",
+      "note": "Dos acciones coordinadas.",
+      "cloze_word": "tähelepanelikult"
+    }
+  ]
+}
