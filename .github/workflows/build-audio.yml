@@ -22,7 +22,7 @@ jobs:
       - name: Instalar ffmpeg y google-genai
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
-          pip install google-genai
+          pip install -U google-genai
 
       - name: Generar MP3 y catalog.json
         env:
