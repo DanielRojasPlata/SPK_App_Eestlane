@@ -1,10 +1,10 @@
-name: Convertir JSON a MP3 con Gemini TTS
+name: Convertir JSON a MP3 con edge-tts
 
 on:
   push:
     paths:
-      0 :Archives/Audio/*.json
-  workflow_dispatch: null
+      - 'Archives/Audio/**/*.json'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -13,20 +13,18 @@ jobs:
   build-audio:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
 
-      - name: Instalar ffmpeg y google-genai
+      - name: Instalar ffmpeg y edge-tts
         run: |
           sudo apt-get update && sudo apt-get install -y ffmpeg
-          pip install -U google-genai
+          pip install -U edge-tts
 
       - name: Generar MP3 y catalog.json
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/generate_audio.py
 
       - name: Subir MP3 y catálogo al repositorio
