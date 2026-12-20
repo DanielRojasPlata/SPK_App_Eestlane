@@ -133,7 +133,10 @@ def update_catalog():
 def main():
     AUDIO_DIR.mkdir(exist_ok=True)
     api_key = os.environ["GEMINI_API_KEY"]
-    client = genai.Client(api_key=api_key)
+    client = genai.Client(
+    api_key=api_key,
+    http_options={"api_version": "v1beta"},
+    )
 
     for json_file in sorted(LESSONS_DIR.glob("*.json")):
         mp3_path = AUDIO_DIR / f"{json_file.stem}.mp3"
