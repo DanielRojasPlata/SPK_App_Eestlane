@@ -1,28 +1,66 @@
-import base64
 import json
 import os
+import struct
 import subprocess
-import wave
 from pathlib import Path
 from google import genai
 from google.genai import types
 
-LESSONS_DIR = Path("Archives/Audio")          # Aquí se guardan los .json
-AUDIO_DIR = Path("Lessons")          # Aquí se guardarán los .mp3 nuevos
-TRANSCRIPTS_DIR = Path("Archives/Transcriptions")  # Aquí se guardan los .txt
+LESSONS_DIR = Path("Archives/Audio")          # Tus archivos .json
+AUDIO_DIR = Path("Lessons")                   # Aquí se guardan los .mp3
+TRANSCRIPTS_DIR = Path("Archives/Transcriptions")  # Tus archivos .txt
 CATALOG_PATH = Path("catalog.json")
 
-MODEL_NAME = "gemini-3.8-flash-tts"
-VOICE_A = "Kore"   # Voz del Hablante A
-VOICE_B = "Puck"   # Voz del Hablante B
+MODEL_NAME = "gemini-3.8-flash-lite-tts"
+VOICE_A = "Kore"   # Voz para Speaker A
+VOICE_B = "Fola"   # Voz para Speaker B
 
 
-def save_pcm_as_wav(pcm_bytes: bytes, wav_path: Path, sample_rate: int = 24000):
-    with wave.open(str(wav_path), "wb") as wf:
-        wf.setnchannels(1)
-        wf.setsampwidth(2)  # 16-bit PCM
-        wf.setframerate(sample_rate)
-        wf.writeframes(pcm_bytes)
+def parse_audio_mime_type(mime_type: str) -> dict[str, int]:
+    bits_per_sample = 16
+    rate = 24000
+    for param in mime_type.split(";"):
+        param = param.strip()
+        if param.lower().startswith("rate="):
+            try:
+                rate = int(param.split("=", 1)[1])
+            except (ValueError, IndexError):
+                pass
+        elif param.startswith("audio/L"):
+            try:
+                bits_per_sample = int(param.split("L", 1)[1])
+            except (ValueError, IndexError):
+                pass
+    return {"bits_per_sample": bits_per_sample, "rate": rate}
+
+
+def pcm_to_wav(audio_data: bytes, mime_type: str) -> bytes:
+    params = parse_audio_mime_type(mime_type)
+    bits_per_sample = params["bits_per_sample"]
+    sample_rate = params["rate"]
+    num_channels = 1
+    data_size = len(audio_data)
+    block_align = num_channels * (bits_per_sample // 8)
+    byte_rate = sample_rate * block_align
+    chunk_size = 36 + data_size
+
+    header = struct.pack(
+        "<4sI4s4sIHHIIHH4sI",
+        b"RIFF",
+        chunk_size,
+        b"WAVE",
+        b"fmt ",
+        16,
+        1,
+        num_channels,
+        sample_rate,
+        byte_rate,
+        block_align,
+        bits_per_sample,
+        b"data",
+        data_size,
+    )
+    return header + audio_data
 
 
 def convert_to_mp3(input_wav: Path, output_mp3: Path, speaking_rate: float):
@@ -36,69 +74,73 @@ def convert_to_mp3(input_wav: Path, output_mp3: Path, speaking_rate: float):
     subprocess.run(cmd, check=True)
 
 
+def synthesize_turn(client: genai.Client, text: str, voice_name: str, style: str) -> tuple[bytes, str]:
+    contents = [
+        types.Content(
+            role="user",
+            parts=[
+                types.Part(
+                    text=text,
+                    speech_metadata=types.SpeechMetadata(style=f"Style: {style}"),
+                )
+            ],
+        )
+    ]
+    config = types.GenerateContentConfig(
+        temperature=1,
+        response_modalities=["audio"],
+        speech_config=types.SpeechConfig(
+            voice_config=types.VoiceConfig(
+                prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=voice_name)
+            )
+        ),
+    )
+
+    audio_data = bytearray()
+    mime_type = "audio/L16;rate=24000"
+    for chunk in client.models.generate_content_stream(
+        model=MODEL_NAME,
+        contents=contents,
+        config=config,
+    ):
+        if chunk.parts and chunk.parts[0].inline_data and chunk.parts[0].inline_data.data:
+            inline_data = chunk.parts[0].inline_data
+            audio_data.extend(inline_data.data)
+            if inline_data.mime_type:
+                mime_type = inline_data.mime_type
+
+    return bytes(audio_data), mime_type
+
+
 def generate_audio_for_lesson(client: genai.Client, lesson: dict, mp3_path: Path):
     settings = lesson.get("audio_settings", {})
     speaking_rate = settings.get("speaking_rate", 0.85)
-    style_prompt = settings.get(
+    base_style = settings.get(
         "style_prompt",
-        "Hablen con pronunciación clara, pausas breves y ritmo pausado ideal para estudiantes.",
+        "Pronunciación clara, pausas breves y ritmo pausado ideal para estudiantes.",
     )
     tone_a = settings.get("speaker_a_tone", "Cálido, paciente y claro")
     tone_b = settings.get("speaker_b_tone", "Amable, natural y pausado")
 
-    lines = [
-        f"Speaker {turn['speaker']}: {turn['target']}"
-        for turn in lesson.get("dialogue", [])
-    ]
-    prompt = (
-        f"{style_prompt}\n"
-        f"Speaker A tone: {tone_a}.\n"
-        f"Speaker B tone: {tone_b}.\n"
-        f"Read the following {lesson.get('language', 'et-EE')} dialogue aloud:\n\n"
-        + "\n".join(lines)
-    )
+    combined_pcm = bytearray()
+    last_mime = "audio/L16;rate=24000"
+    # Pausa de 0.4 segundos en silencio entre cada turno (24kHz, 16-bit mono)
+    pause_bytes = b"\x00\x00" * int(24000 * 0.4)
 
-    response = client.models.generate_content(
-        model=MODEL_NAME,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_modalities=["AUDIO"],
-            speech_config=types.SpeechConfig(
-                multi_speaker_voice_config=types.MultiSpeakerVoiceConfig(
-                    speaker_voice_configs=[
-                        types.SpeakerVoiceConfig(
-                            speaker="Speaker A",
-                            voice_config=types.VoiceConfig(
-                                prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                                    voice_name=VOICE_A
-                                )
-                            ),
-                        ),
-                        types.SpeakerVoiceConfig(
-                            speaker="Speaker B",
-                            voice_config=types.VoiceConfig(
-                                prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                                    voice_name=VOICE_B
-                                )
-                            ),
-                        ),
-                    ]
-                )
-            ),
-        ),
-    )
+    for turn in lesson.get("dialogue", []):
+        speaker = str(turn.get("speaker", "A")).upper()
+        voice = VOICE_A if speaker == "A" else VOICE_B
+        tone = tone_a if speaker == "A" else tone_b
+        style = f"{base_style} {tone}"
 
-    inline_data = response.candidates[0].content.parts[0].inline_data
-    audio_bytes = inline_data.data
-    if isinstance(audio_bytes, str):
-        audio_bytes = base64.b64decode(audio_bytes)
+        pcm, mime = synthesize_turn(client, turn["target"], voice, style)
+        if pcm:
+            combined_pcm.extend(pcm)
+            combined_pcm.extend(pause_bytes)
+            last_mime = mime
 
     temp_wav = mp3_path.with_suffix(".wav")
-    if audio_bytes[:4] == b"RIFF":
-        temp_wav.write_bytes(audio_bytes)
-    else:
-        save_pcm_as_wav(audio_bytes, temp_wav)
-
+    temp_wav.write_bytes(pcm_to_wav(bytes(combined_pcm), last_mime))
     convert_to_mp3(temp_wav, mp3_path, speaking_rate=speaking_rate)
     temp_wav.unlink(missing_ok=True)
 
@@ -132,10 +174,9 @@ def update_catalog():
 
 def main():
     AUDIO_DIR.mkdir(exist_ok=True)
-    api_key = os.environ["GEMINI_API_KEY"]
     client = genai.Client(
-    api_key=api_key,
-    http_options={"api_version": "v1beta"},
+        api_key=os.environ.get("GEMINI_API_KEY"),
+        http_options=types.HttpOptions(api_version="v1beta"),
     )
 
     for json_file in sorted(LESSONS_DIR.glob("*.json")):
