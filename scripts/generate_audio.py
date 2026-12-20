@@ -162,10 +162,10 @@ def generate_audio_for_lesson(client: genai.Client, lesson: dict, mp3_path: Path
 
         pcm, mime = synthesize_turn(client, turn["target"], voice, style)
         if pcm:
-                combined_pcm.extend(pcm)
-                combined_pcm.extend(pause_bytes)
-                last_mime = mime
-            time.sleep(30)
+            combined_pcm.extend(pcm)
+            combined_pcm.extend(pause_bytes)
+            last_mime = mime
+        time.sleep(30)
 
     temp_wav = mp3_path.with_suffix(".wav")
     temp_wav.write_bytes(pcm_to_wav(bytes(combined_pcm), last_mime))
