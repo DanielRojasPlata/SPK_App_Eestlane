@@ -7,9 +7,9 @@ from pathlib import Path
 from google import genai
 from google.genai import types
 
-LESSONS_DIR = Path("Audio")          # Aquí se guardan los .json
+LESSONS_DIR = Path("Archives/Audio")          # Aquí se guardan los .json
 AUDIO_DIR = Path("Lessons")          # Aquí se guardarán los .mp3 nuevos
-TRANSCRIPTS_DIR = Path("Transcriptions")  # Aquí se guardan los .txt
+TRANSCRIPTS_DIR = Path("Archives/Transcriptions")  # Aquí se guardan los .txt
 CATALOG_PATH = Path("catalog.json")
 
 MODEL_NAME = "gemini-3.8-flash-tts"
@@ -119,9 +119,9 @@ def update_catalog():
             "title": lesson.get("title"),
             "language": lesson.get("language", "et-EE"),
             "word_count": lesson.get("actual_word_count"),
-            "lesson_url": f"Audio/{json_file.name}",
+            "lesson_url": f"Archives/Audio/{json_file.name}",
             "audio_url": f"Lessons/{mp3_file.name}" if mp3_file.exists() else None,
-            "transcript_url": f"Transcriptions/{txt_file.name}" if txt_file.exists() else None,
+            "transcript_url": f"Archives/Transcriptions/{txt_file.name}" if txt_file.exists() else None,
         })
 
     CATALOG_PATH.write_text(
