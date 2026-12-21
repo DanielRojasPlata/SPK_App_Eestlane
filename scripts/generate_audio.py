@@ -11,8 +11,8 @@ TRANSCRIPTS_DIR = Path("Archives/Transcriptions")  # Tus archivos .txt
 CATALOG_PATH = Path("catalog.json")
 
 # Voces neuronales nativas de estonio (puedes cambiarlas si cambias de idioma)
-VOICE_A = "et-EE-AnuNeural"   # Hablante A (femenina)
-VOICE_B = "et-EE-KertNeural"  # Hablante B (masculina)
+VOICE_A = "da-DK-ChristelNeural"  # Hablante A (femenina)
+VOICE_B = "da-DK-JeppeNeural"  # Hablante B (masculina)
 
 
 def rate_to_edge_str(speaking_rate: float) -> str:
@@ -107,7 +107,7 @@ def update_catalog():
             "date": lesson.get("date"),
             "island_id": lesson.get("island_id"),
             "title": lesson.get("title"),
-            "language": lesson.get("language", "et-EE"),
+            "language": lesson.get("language", "da-DK"),
             "word_count": lesson.get("actual_word_count"),
             "lesson_url": f"Archives/Audio/{json_file.name}",
             "audio_url": f"Lessons/{mp3_file.name}" if mp3_file.exists() else None,
