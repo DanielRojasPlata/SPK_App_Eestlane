@@ -1,0 +1,30 @@
+[A] Tere! Kas siin on vaba laud kahele inimesele? | ¡Hola! ¿Hay aquí una mesa libre para dos personas?
+[B] Tere! Jah, see laud akna juures on vaba. Palun istuge. | ¡Hola! Sí, esta mesa junto a la ventana está libre. Siéntense, por favor.
+[A] Aitäh. Kas menüü on juba laual või saate selle tuua? | Gracias. ¿El menú ya está en la mesa o puede traerlo?
+[B] Menüü on siin. Kas soovite kõigepealt midagi juua? | Aquí está el menú. ¿Quieren beber algo primero?
+[A] Jah, palun üks kohv ja üks klaas vett. Kas vesi on tasuta? | Sí, por favor, un café y un vaso de agua. ¿El agua es gratis?
+[B] Jah, kraanivesi on tasuta. Kas soovite kohvi piimaga või ilma? | Sí, el agua del grifo es gratis. ¿Quieren el café con leche o sin ella?
+[A] Piimaga, palun. Minu sõber soovib teed, kui teil on musta teed. | Con leche, por favor. Mi amigo quiere té, si tienen té negro.
+[B] Muidugi. Meil on must tee ja roheline tee. Kumb talle sobib? | Por supuesto. Tenemos té negro y té verde. ¿Cuál le viene bien?
+[A] Must tee sobib hästi. Kas saaksime ka midagi süüa? | El té negro está bien. ¿Podríamos comer también algo?
+[B] Loomulikult. Siin on supid, võileivad ja tänased koogid. | Naturalmente. Aquí están las sopas, los sándwiches y los pasteles de hoy.
+[A] Milline supp täna on? Ma ei söö liha, seega otsin midagi taimset. | ¿Qué sopa hay hoy? No como carne, así que busco algo vegetal.
+[B] Täna pakume köögiviljasuppi. Selles ei ole liha, kuid seal on kartulit ja porgandit. | Hoy ofrecemos sopa de verduras. No contiene carne, pero lleva patata y zanahoria.
+[A] See kõlab hästi. Kas supp tuleb leivaga või pean leiva eraldi tellima? | Suena bien. ¿La sopa viene con pan o tengo que pedir el pan aparte?
+[B] Supp tuleb ühe viilu leivaga. Kui soovite rohkem, võite juurde küsida. | La sopa viene con una rebanada de pan. Si quieren más, pueden pedirlo.
+[A] Väga hea. Minu sõber võtab võileiva. Millist te soovitate? | Muy bien. Mi amigo tomará un sándwich. ¿Cuál recomienda?
+[B] Kana-võileib on populaarne, aga meil on ka juustu ja tomatiga võileib. | El sándwich de pollo es popular, pero también tenemos uno con queso y tomate.
+[A] Tema ei söö kana. Võtame siis juustu ja tomatiga võileiva. | Él no come pollo. Entonces tomaremos el sándwich de queso y tomate.
+[B] Selge. Kas soovite midagi magusat ka või piisab praegu sellest? | Entendido. ¿Quieren algo dulce también o por ahora es suficiente?
+[A] Praegu piisab, aitäh. Kui me hiljem kooki soovime, kas saame juurde tellida? | Por ahora es suficiente, gracias. Si luego queremos pastel, ¿podemos pedirlo después?
+[B] Jah, muidugi. Tulen kohe tagasi teie jookidega ja toon siis toidu. | Sí, claro. Vuelvo enseguida con sus bebidas y después traigo la comida.
+[A] Vabandust, kas kohv on tavaline või väike? Ma unustasin suurust küsida. | Perdón, ¿el café es normal o pequeño? Olvidé preguntar el tamaño.
+[B] Kohv on tavaline. Soovi korral võin selle teha ka suuremaks. | El café es normal. Si lo desean, también puedo hacerlo más grande.
+[A] Tavaline sobib. Kas siin saab maksta kaardiga või ainult sularahas? | El normal está bien. ¿Aquí se puede pagar con tarjeta o solo en efectivo?
+[B] Mõlemad võimalused sobivad. Arve saate siis, kui olete söömise lõpetanud. | Ambas opciones sirven. Les traigo la cuenta cuando hayan terminado de comer.
+[A] Hästi. Kas teenindus on hinna sees või lisame jootraha ise? | Bien. ¿El servicio está incluido en el precio o añadimos la propina nosotros?
+[B] Teenindus on hinna sees. Jootraha ei ole kohustuslik, kuid soovi korral võib selle jätta. | El servicio está incluido. La propina no es obligatoria, pero pueden dejarla si quieren.
+[A] Aitäh, see on kasulik teada. Meil on täna kiire, sest peame pärast kohtumisele minema. | Gracias, es útil saberlo. Hoy tenemos prisa porque después tenemos que ir a una reunión.
+[B] Saan aru. Toon teie tellimuse kiiresti, kuid valmistan joogid kõigepealt ette. | Entiendo. Traeré su pedido pronto, pero prepararé primero las bebidas.
+[A] Pole probleemi. Meil on veel natuke aega ja saame siin rahulikult istuda. | No hay problema. Todavía tenemos algo de tiempo y podemos sentarnos aquí tranquilamente.
+[B] Suurepärane. Kui midagi veel vajate, andke mulle märku. Head isu! | Excelente. Si necesitan algo más, avísenme. ¡Buen provecho!
