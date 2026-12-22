@@ -23,9 +23,22 @@ def rate_to_edge_str(speaking_rate: float) -> str:
 
 
 async def synthesize_turn(text: str, voice: str, rate_str: str, out_path: Path):
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate_str)
-    await communicate.save(str(out_path))
+    fallback_voice = VOICE_B if voice == VOICE_A else VOICE_A
+    voices_to_try = [voice, voice, fallback_voice, fallback_voice]
 
+    last_error = None
+    for attempt, current_voice in enumerate(voices_to_try, start=1):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=current_voice, rate=rate_str)
+            await communicate.save(str(out_path))
+            return
+        except Exception as e:
+            last_error = e
+            wait = 3 * attempt
+            print(f"Fallo intento {attempt} ({current_voice}): {e}. Reintentando en {wait}s...")
+            await asyncio.sleep(wait)
+
+    raise RuntimeError(f"No se pudo generar audio para: '{text}'. Último error: {last_error}")
 
 def merge_mp3_with_pauses(turn_files: list[Path], output_mp3: Path, pause_sec: float = 0.4):
     """Une todos los turnos MP3 en un solo archivo con una breve pausa entre cada uno."""
@@ -88,6 +101,7 @@ async def generate_audio_for_lesson(lesson: dict, mp3_path: Path):
             turn_path = tmp / f"turn_{idx:03d}.mp3"
             await synthesize_turn(text, voice, rate_str, turn_path)
             turn_files.append(turn_path)
+            await asyncio.sleep(2.0)
 
         if turn_files:
             merge_mp3_with_pauses(turn_files, mp3_path, pause_sec=0.4)
