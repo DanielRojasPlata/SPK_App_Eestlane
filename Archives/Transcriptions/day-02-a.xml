@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson day="2" session="a" date="2026-12-22" island_id="2" language="da-DK">
+  <title>På café: bestilling og særlige ønsker</title>
+  <dialogue>
+    <turn id="1" speaker="A">
+      <sentence>Hej! Er der et <word pos="noun" gender="neuter">bord</word> til to <word pos="noun" gender="common">personer</word>, <word pos="conjunction" function="coordinating">eller</word> skal <word pos="pronoun" type="subject">vi</word> vente lidt?</sentence>
+      <translation>¡Hola! ¿Hay una mesa para dos personas o tenemos que esperar un poco?</translation>
+    </turn>
+    <turn id="2" speaker="B">
+      <sentence>Hej <word pos="conjunction" function="coordinating">og</word> velkommen! Der er et ledigt <word pos="noun" gender="neuter">bord</word> ved <word pos="noun" gender="neuter">vinduet</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">I</word> gerne vil sidde der.</sentence>
+      <translation>¡Hola y bienvenidos! Hay una mesa libre junto a la ventana, si quieren sentarse allí.</translation>
+    </turn>
+    <turn id="3" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder godt. <word pos="pronoun" type="subject">Vi</word> har ikke bestilt <word pos="noun" gender="neuter">bord</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">vi</word> først besluttede <word pos="pronoun" type="reflexive">os</word> for <word pos="conjunction" function="completive">at</word> spise ude nu.</sentence>
+      <translation>Suena bien. No hemos reservado mesa porque solo ahora decidimos comer fuera.</translation>
+    </turn>
+    <turn id="4" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> er helt <word pos="pronoun" type="subject">i</word> orden. Følg bare med <word pos="pronoun" type="object">mig</word>, <word pos="conjunction" function="resultative">så</word> viser <word pos="pronoun" type="subject">jeg</word> <word pos="pronoun" type="object">jer</word> et roligt <word pos="noun" gender="neuter">sted</word>.</sentence>
+      <translation>No hay ningún problema. Síganme y les mostraré un lugar tranquilo.</translation>
+    </turn>
+    <turn id="5" speaker="A">
+      <sentence>Tak. Kan <word pos="pronoun" type="subject">vi</word> få <word pos="noun" gender="common">menuen</word>, <word pos="conjunction" function="coordinating">og</word> har <word pos="pronoun" type="subject">I</word> også noget uden kød?</sentence>
+      <translation>Gracias. ¿Podemos ver el menú y tienen también algo sin carne?</translation>
+    </turn>
+    <turn id="6" speaker="B">
+      <sentence>Ja, selvfølgelig. Her er <word pos="noun" gender="common">menuen</word>, <word pos="conjunction" function="coordinating">og</word> dagens <word pos="noun" gender="common">ret</word> er <word pos="noun" gender="common">grøntsagssuppe</word> med <word pos="noun" gender="neuter">brød</word>.</sentence>
+      <translation>Sí, por supuesto. Aquí está el menú y el plato del día es sopa de verduras con pan.</translation>
+    </turn>
+    <turn id="7" speaker="A">
+      <sentence>Hvad vil <word pos="pronoun" type="subject">du</word> anbefale, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">vi</word> gerne vil prøve noget typisk dansk?</sentence>
+      <translation>¿Qué recomendarías si quisiéramos probar algo típicamente danés?</translation>
+    </turn>
+    <turn id="8" speaker="B">
+      <sentence><word pos="conjunction" function="resultative">Så</word> vil <word pos="pronoun" type="subject">jeg</word> anbefale <word pos="noun" gender="neuter">smørrebrød</word>, <word pos="conjunction" function="relative">som</word> er <word pos="noun" gender="neuter">rugbrød</word> med forskelligt <word pos="noun" gender="neuter">pålæg</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">grøntsager</word>.</sentence>
+      <translation>Entonces recomendaría el smørrebrød, que es pan de centeno con distintos ingredientes y verduras.</translation>
+    </turn>
+    <turn id="9" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder spændende, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> spiser ikke <word pos="noun" gender="common">fisk</word>. Findes der en anden <word pos="noun" gender="common">mulighed</word>?</sentence>
+      <translation>Suena interesante, pero no como pescado. ¿Hay otra opción?</translation>
+    </turn>
+    <turn id="10" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="subject">I</word> kan få <word pos="noun" gender="neuter">smørrebrød</word> med <word pos="noun" gender="neuter">æg</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">kartofler</word>, <word pos="conjunction" function="coordinating">eller</word> <word pos="pronoun" type="subject">I</word> kan vælge <word pos="noun" gender="common">suppen</word>.</sentence>
+      <translation>Sí, pueden pedir smørrebrød con huevo y patatas, o pueden elegir la sopa.</translation>
+    </turn>
+    <turn id="11" speaker="A">
+      <sentence><word pos="conjunction" function="resultative">Så</word> tager <word pos="pronoun" type="subject">jeg</word> <word pos="noun" gender="common">suppen</word>, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="possessive">min</word> <word pos="noun" gender="common">ven</word> vil gerne have <word pos="noun" gender="neuter">brød</word> med <word pos="noun" gender="common">ost</word>.</sentence>
+      <translation>Entonces tomaré la sopa y mi amigo quiere pan con queso.</translation>
+    </turn>
+    <turn id="12" speaker="B">
+      <sentence>Fint. Hvad vil <word pos="pronoun" type="subject">I</word> gerne drikke til <word pos="noun" gender="common">maden</word>? <word pos="pronoun" type="subject">Vi</word> har <word pos="noun" gender="neuter">vand</word>, <word pos="noun" gender="common">kaffe</word>, <word pos="noun" gender="common">te</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">juice</word>.</sentence>
+      <translation>Muy bien. ¿Qué quieren beber con la comida? Tenemos agua, café, té y zumo.</translation>
+    </turn>
+    <turn id="13" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> vil gerne have <word pos="noun" gender="neuter">vand</word> uden brus, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">han</word> tager en <word pos="noun" gender="common">kop</word> <word pos="noun" gender="common">kaffe</word> bagefter.</sentence>
+      <translation>Quisiera agua sin gas, y él tomará una taza de café después.</translation>
+    </turn>
+    <turn id="14" speaker="B">
+      <sentence>Vil <word pos="pronoun" type="subject">I</word> have <word pos="noun" gender="neuter">vandet</word> med <word pos="pronoun" type="subject">det</word> samme, <word pos="conjunction" function="coordinating">eller</word> skal <word pos="pronoun" type="subject">jeg</word> komme tilbage om lidt?</sentence>
+      <translation>¿Quieren el agua ahora mismo o debo volver dentro de un momento?</translation>
+    </turn>
+    <turn id="15" speaker="A">
+      <sentence>Gerne nu, tak. <word pos="conjunction" function="coordinating">Og</word> kan <word pos="pronoun" type="subject">vi</word> også få to <word pos="noun" gender="neuter">glas</word>, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">vi</word> kan dele <word pos="noun" gender="neuter">vandet</word>?</sentence>
+      <translation>Ahora, por favor. Y ¿podemos tener también dos vasos para compartir el agua?</translation>
+    </turn>
+    <turn id="16" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="subject">det</word> kan <word pos="pronoun" type="subject">I</word> sagtens. <word pos="pronoun" type="subject">Jeg</word> kommer med <word pos="noun" gender="neuter">vandet</word>, <word pos="conjunction" function="temporal">mens</word> <word pos="noun" gender="neuter">køkkenet</word> laver <word pos="noun" gender="common">maden</word>.</sentence>
+      <translation>Sí, claro que sí. Traigo el agua mientras la cocina prepara la comida.</translation>
+    </turn>
+    <turn id="17" speaker="A">
+      <sentence>Hvor lang <word pos="noun" gender="common">tid</word> tager <word pos="pronoun" type="subject">det</word> normalt? <word pos="pronoun" type="subject">Vi</word> har god <word pos="noun" gender="common">tid</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">vi</word> skal med <word pos="noun" gender="neuter">toget</word> senere.</sentence>
+      <translation>¿Cuánto tarda normalmente? Tenemos tiempo, pero más tarde tenemos que tomar el tren.</translation>
+    </turn>
+    <turn id="18" speaker="B">
+      <sentence>Der går cirka femten <word pos="noun" gender="common">minutter</word>. <word pos="conjunction" function="conditional">Hvis</word> <word pos="noun" gender="neuter">toget</word> er vigtigt, kan <word pos="pronoun" type="subject">jeg</word> bede <word pos="noun" gender="neuter">køkkenet</word> skynde <word pos="pronoun" type="reflexive">sig</word>.</sentence>
+      <translation>Tardará unos quince minutos. Si el tren es importante, puedo pedirle a la cocina que se dé prisa.</translation>
+    </turn>
+    <turn id="19" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> behøver <word pos="pronoun" type="subject">du</word> ikke. <word pos="pronoun" type="subject">Vi</word> vil hellere spise <word pos="pronoun" type="subject">i</word> ro, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">vi</word> kan nyde <word pos="noun" gender="common">maden</word>.</sentence>
+      <translation>No hace falta. Preferimos comer tranquilamente para poder disfrutar de la comida.</translation>
+    </turn>
+    <turn id="20" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> forstår <word pos="pronoun" type="subject">jeg</word>. Her kommer <word pos="noun" gender="neuter">vandet</word>, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">jeg</word> vender tilbage, <word pos="conjunction" function="temporal">når</word> <word pos="noun" gender="common">maden</word> er klar.</sentence>
+      <translation>Lo entiendo. Aquí viene el agua y volveré cuando la comida esté lista.</translation>
+    </turn>
+    <turn id="21" speaker="A">
+      <sentence>Undskyld, må <word pos="pronoun" type="subject">jeg</word> spørge, om <word pos="noun" gender="common">suppen</word> indeholder <word pos="noun" gender="common">fløde</word> <word pos="conjunction" function="coordinating">eller</word> andre <word pos="noun" gender="neuter">mælkeprodukter</word>?</sentence>
+      <translation>Disculpe, ¿puedo preguntar si la sopa contiene nata u otros productos lácteos?</translation>
+    </turn>
+    <turn id="22" speaker="B">
+      <sentence>Godt <word pos="noun" gender="neuter">spørgsmål</word>. <word pos="pronoun" type="subject">Jeg</word> undersøger <word pos="pronoun" type="subject">det</word> <word pos="pronoun" type="subject">i</word> <word pos="noun" gender="neuter">køkkenet</word>, før <word pos="pronoun" type="subject">jeg</word> serverer den for <word pos="pronoun" type="object">jer</word>.</sentence>
+      <translation>Buena pregunta. Lo comprobaré en la cocina antes de servírsela.</translation>
+    </turn>
+    <turn id="23" speaker="A">
+      <sentence>Mange tak. <word pos="conjunction" function="conditional">Hvis</word> der er <word pos="noun" gender="common">fløde</word> <word pos="pronoun" type="subject">i</word>, vælger <word pos="pronoun" type="subject">jeg</word> hellere <word pos="noun" gender="common">salaten</word> <word pos="pronoun" type="subject">i</word> stedet.</sentence>
+      <translation>Muchas gracias. Si lleva nata, prefiero elegir la ensalada en su lugar.</translation>
+    </turn>
+    <turn id="24" speaker="B">
+      <sentence>Der er ingen <word pos="noun" gender="common">fløde</word> <word pos="pronoun" type="subject">i</word> <word pos="noun" gender="common">suppen</word>. Velbekomme, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="reflexive">sig</word> endelig til, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">I</word> mangler noget.</sentence>
+      <translation>La sopa no lleva nata. ¡Que aproveche! Y avísenme si les falta algo.</translation>
+    </turn>
+  </dialogue>
+</lesson>
