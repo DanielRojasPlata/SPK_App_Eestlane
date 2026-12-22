@@ -16,7 +16,7 @@ CATALOG_PATH = Path("catalog.json")
 
 MODEL_NAME = "gemini-3.8-flash-lite-tts"
 VOICE_A = "Kore"   # Voz natural para Hablante A
-VOICE_B = "Fola"   # Voz natural para Hablante B
+VOICE_B = "Charon"   # Voz natural para Hablante B
 
 
 def parse_audio_mime_type(mime_type: str) -> dict[str, int]:
