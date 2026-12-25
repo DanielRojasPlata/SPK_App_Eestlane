@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson day="1" session="b" date="2026-12-25" island_id="1" language="da-DK">
+  <title>En ny deltager i den lokale sproggruppe</title>
+  <dialogues>
+    <dialogue id="1" speaker="A">
+      <sentence>Hej! <word pos="pronoun" type="subject">Jeg</word> hedder Anna. <word pos="pronoun" type="subject">Vi</word> mødtes kort i går, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">vi</word> nåede ikke <word pos="conjunction" function="completive">at</word> tale <word pos="conjunction" function="consecutive">så</word> meget sammen.
+        <translation>¡Hola! Me llamo Anna. Nos vimos brevemente ayer, pero no llegamos a hablar mucho.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="2" speaker="B">
+      <sentence>Hej Anna! <word pos="pronoun" type="subject">Jeg</word> hedder Mikkel. Der var mange <word pos="noun" gender="common">mennesker</word>, <word pos="conjunction" function="coordinating">og</word> musikken var høj. Velkommen til <word pos="pronoun" type="possessive">vores</word> <word pos="noun" gender="common">sproggruppe</word>.
+        <translation>¡Hola, Anna! Me llamo Mikkel. Había mucha gente y la música estaba alta. Bienvenida a nuestro grupo de idiomas.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="3" speaker="A">
+      <sentence>Tak. <word pos="pronoun" type="subject">Jeg</word> kommer fra Mexico, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> bor i København nu. <word pos="pronoun" type="subject">Jeg</word> er stadig ny her <word pos="conjunction" function="coordinating">og</word> kender kun få <word pos="noun" gender="common">mennesker</word>.
+        <translation>Gracias. Soy de México, pero ahora vivo en Copenhague. Todavía soy nueva aquí y conozco a pocas personas.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="4" speaker="B">
+      <sentence>Hvor længe har <word pos="pronoun" type="subject">du</word> boet i <word pos="noun" gender="common">byen</word>, <word pos="conjunction" function="coordinating">og</word> hvad fik <word pos="pronoun" type="object">dig</word> til <word pos="conjunction" function="completive">at</word> flytte hertil?
+        <translation>¿Cuánto tiempo llevas viviendo en la ciudad y qué te hizo mudarte aquí?</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="5" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> har været her i en uge. <word pos="pronoun" type="subject">Jeg</word> kom, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">jeg</word> har fået arbejde på <word pos="noun" gender="neuter">universitetet</word>, hvor <word pos="pronoun" type="subject">jeg</word> skal undervise i <word pos="noun" gender="neuter">sprog</word>.
+        <translation>Llevo aquí una semana. Vine porque he conseguido trabajo en la universidad, donde voy a enseñar idiomas.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="6" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder spændende. Arbejder <word pos="pronoun" type="subject">du</word> sammen med danske <word pos="noun" gender="common">kolleger</word>, <word pos="conjunction" function="coordinating">eller</word> kommer <word pos="pronoun" type="subject">de</word> fra flere lande?
+        <translation>Suena interesante. ¿Trabajas con colegas daneses o vienen de varios países?</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="7" speaker="A">
+      <sentence>Begge dele. Nogle taler dansk hele dagen, <word pos="conjunction" function="temporal">mens</word> andre bruger engelsk. <word pos="pronoun" type="subject">Jeg</word> vil gerne lære dansk, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">jeg</word> kan deltage mere i <word pos="noun" gender="common">hverdagen</word>.
+        <translation>Ambas cosas. Algunos hablan danés todo el día, mientras que otros usan inglés. Quiero aprender danés para participar más en la vida cotidiana.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="8" speaker="B">
+      <sentence>Hvad synes <word pos="pronoun" type="subject">du</word> om København indtil nu? Har <word pos="pronoun" type="subject">du</word> fundet et sted, <word pos="pronoun" type="subject">du</word> særlig godt kan lide?
+        <translation>¿Qué te parece Copenhague hasta ahora? ¿Has encontrado algún lugar que te guste especialmente?</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="9" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> kan godt lide <word pos="pronoun" type="subject">de</word> små <word pos="noun" gender="common">gader</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">parkerne</word>. <word pos="pronoun" type="subject">Jeg</word> bor tæt på en <word pos="noun" gender="common">station</word>, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">det</word> er let <word pos="conjunction" function="completive">at</word> komme rundt, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> går også meget.
+        <translation>Me gustan las calles pequeñas y los parques. Vivo cerca de una estación, así que es fácil desplazarse, pero también camino mucho.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="10" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> er en god måde <word pos="conjunction" function="completive">at</word> lære <word pos="noun" gender="common">byen</word> <word pos="conjunction" function="completive">at</word> kende på. <word pos="pronoun" type="subject">Jeg</word> bor nær <word pos="noun" gender="common">søerne</word>. Måske kan <word pos="pronoun" type="subject">jeg</word> vise <word pos="pronoun" type="object">dig</word> <word pos="noun" gender="neuter">området</word> en dag.
+        <translation>Es una buena manera de conocer la ciudad. Vivo cerca de los lagos. Quizá pueda enseñarte la zona algún día.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="11" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> ville være dejligt. En <word pos="noun" gender="common">nabo</word> anbefalede et <word pos="noun" gender="neuter">bibliotek</word> <word pos="conjunction" function="coordinating">og</word> en <word pos="noun" gender="common">café</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> har ikke besøgt <word pos="pronoun" type="object">dem</word> endnu.
+        <translation>Sería estupendo. Un vecino recomendó una biblioteca y una cafetería, pero todavía no los he visitado.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="12" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Vi</word> kan gå derhen efter <word pos="noun" gender="neuter">mødet</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> har tid. Først kan <word pos="pronoun" type="subject">vi</word> hente noget <word pos="conjunction" function="completive">at</word> drikke <word pos="conjunction" function="coordinating">og</word> tale lidt mere sammen.
+        <translation>Podemos ir allí después de la reunión, si tienes tiempo. Primero podemos comprar algo de beber y hablar un poco más.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="13" speaker="A">
+      <sentence>Gerne. <word pos="pronoun" type="subject">Jeg</word> forstår meget, <word pos="conjunction" function="temporal">når</word> <word pos="noun" gender="common">folk</word> taler langsomt, <word pos="conjunction" function="coordinating">men</word> nogle gange mister <word pos="pronoun" type="subject">jeg</word> <word pos="noun" gender="common">tråden</word>, især <word pos="conjunction" function="temporal">når</word> flere taler på én gang.
+        <translation>Con gusto. Entiendo bastante cuando la gente habla despacio, pero a veces pierdo el hilo, especialmente cuando varias personas hablan a la vez.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="14" speaker="B">
+      <sentence><word pos="conjunction" function="consecutive">Så</word> <word pos="pronoun" type="reflexive">sig</word> bare til. <word pos="pronoun" type="subject">Vi</word> kan gentage <word pos="noun" gender="neuter">spørgsmålet</word> <word pos="conjunction" function="coordinating">eller</word> finde et andet <word pos="noun" gender="neuter">ord</word>. <word pos="pronoun" type="subject">Det</word> vigtigste er, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">du</word> tør prøve.
+        <translation>Entonces solo dilo. Podemos repetir la pregunta o buscar otra palabra. Lo más importante es que te atrevas a intentarlo.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="15" speaker="A">
+      <sentence>Tak, <word pos="pronoun" type="subject">det</word> hjælper. <word pos="pronoun" type="subject">Jeg</word> øver <word pos="pronoun" type="object">mig</word> hver <word pos="noun" gender="common">morgen</word>, <word pos="conjunction" function="coordinating">og</word> i går talte <word pos="pronoun" type="subject">jeg</word> dansk med en <word pos="noun" gender="common">mand</word> i <word pos="noun" gender="common">butikken</word>.
+        <translation>Gracias, eso ayuda. Practico cada mañana y ayer hablé danés con un hombre en la tienda.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="16" speaker="B">
+      <sentence>Hvordan gik <word pos="pronoun" type="subject">det</word>? Forstod han <word pos="pronoun" type="object">dig</word>, <word pos="conjunction" function="coordinating">og</word> kunne <word pos="pronoun" type="subject">du</word> forstå <word pos="pronoun" type="possessive">hans</word> svar?
+        <translation>¿Cómo fue? ¿Te entendió y pudiste entender su respuesta?</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="17" speaker="A">
+      <sentence>Ja, næsten. <word pos="pronoun" type="subject">Jeg</word> spurgte, hvor <word pos="pronoun" type="subject">jeg</word> kunne finde <word pos="noun" gender="neuter">brød</word>, <word pos="conjunction" function="coordinating">og</word> han viste <word pos="pronoun" type="object">mig</word> <word pos="noun" gender="common">hylden</word>. <word pos="pronoun" type="subject">Jeg</word> var glad, <word pos="conjunction" function="causal">fordi</word> <word pos="noun" gender="common">samtalen</word> var enkel.
+        <translation>Sí, casi. Pregunté dónde podía encontrar pan y me señaló el estante. Me alegré porque la conversación fue sencilla.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="18" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> er en fin begyndelse. <word pos="conjunction" function="temporal">Når</word> <word pos="pronoun" type="subject">du</word> bruger <word pos="noun" gender="neuter">sproget</word> i små <word pos="noun" gender="common">situationer</word>, bliver <word pos="pronoun" type="subject">det</word> lettere <word pos="conjunction" function="completive">at</word> tale. Efter <word pos="noun" gender="neuter">mødet</word> kan <word pos="pronoun" type="subject">jeg</word> præsentere <word pos="pronoun" type="object">dig</word> for <word pos="pronoun" type="subject">de</word> andre.
+        <translation>Es un buen comienzo. Cuando usas el idioma en situaciones pequeñas, resulta más fácil hablar. Después de la reunión puedo presentarte a los demás.</translation>
+      </sentence>
+    </dialogue>
+    <dialogue id="19" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder godt. Tak <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">du</word> tog <word pos="pronoun" type="object">dig</word> tid til <word pos="conjunction" function="completive">at</word> tale med <word pos="pronoun" type="object">mig</word>. <word pos="pronoun" type="subject">Jeg</word> glæder <word pos="pronoun" type="object">mig</word> til <word pos="conjunction" function="completive">at</word> lære jer bedre <word pos="conjunction" function="completive">at</word> kende.
+        <translation>Suena bien. Gracias por tomarte el tiempo de hablar conmigo. Tengo ganas de conoceros mejor.</translation>
+      </sentence>
+    </dialogue>
+  </dialogues>
+</lesson>
