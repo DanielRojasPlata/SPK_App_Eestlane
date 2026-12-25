@@ -1,0 +1,241 @@
+{
+  "day": 1,
+  "session": "b",
+  "date": "2026-12-25",
+  "island_id": 1,
+  "title": "En ny deltager i den lokale sproggruppe",
+  "language": "da-DK",
+  "target_word_count": 300,
+  "actual_word_count": 382,
+  "level_note": "A1 begynderniveau. En ny deltager møder en frivillig i en sproggruppe. Genbrug af præsentation, oprindelse, arbejde, bopæl og sprogkundskaber; nye spørgsmål med hvorfor og hvordan, ledsætninger med fordi, når, hvis og mens samt enkelte perfektumsformer.",
+  "audio_settings": {
+    "speaking_rate": 0.8,
+    "style_prompt": "Læs på tydeligt, naturligt rigsdansk med roligt tempo og korte pauser mellem replikkerne. Artikuler klart uden at overdrive tryk eller intonation.",
+    "speaker_a_tone": "Venlig, nysgerrig og en smule usikker, men mere åben efterhånden.",
+    "speaker_b_tone": "Rolig, imødekommende og hjælpsom med en naturlig samtalestemme."
+  },
+  "new_words": [
+    {
+      "word": "sproggruppe",
+      "translation": "grupo de idiomas",
+      "freq_rank": 0
+    },
+    {
+      "word": "deltager",
+      "translation": "participante",
+      "freq_rank": 0
+    },
+    {
+      "word": "flytte",
+      "translation": "mudarse",
+      "freq_rank": 0
+    },
+    {
+      "word": "hverdag",
+      "translation": "vida cotidiana",
+      "freq_rank": 0
+    },
+    {
+      "word": "søerne",
+      "translation": "los lagos",
+      "freq_rank": 0
+    },
+    {
+      "word": "bibliotek",
+      "translation": "biblioteca",
+      "freq_rank": 0
+    },
+    {
+      "word": "tråden",
+      "translation": "el hilo",
+      "freq_rank": 0
+    },
+    {
+      "word": "hylde",
+      "translation": "estante",
+      "freq_rank": 0
+    },
+    {
+      "word": "efterhånden",
+      "translation": "poco a poco",
+      "freq_rank": 0
+    },
+    {
+      "word": "frivillig",
+      "translation": "voluntario",
+      "freq_rank": 0
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Jeg forstår ikke helt.",
+      "es": "No entiendo del todo."
+    },
+    {
+      "target": "Hvad betyder det ord?",
+      "es": "¿Qué significa esa palabra?"
+    },
+    {
+      "target": "Jeg er stadig ved at lære dansk.",
+      "es": "Todavía estoy aprendiendo danés."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej! Jeg hedder Anna. Vi mødtes kort i går, men vi nåede ikke at tale så meget sammen.",
+      "es": "¡Hola! Me llamo Anna. Nos vimos brevemente ayer, pero no llegamos a hablar mucho.",
+      "note": "",
+      "cloze_word": "hedder"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Hej Anna! Jeg hedder Mikkel. Der var mange mennesker, og musikken var høj. Velkommen til vores sproggruppe.",
+      "es": "¡Hola, Anna! Me llamo Mikkel. Había mucha gente y la música estaba alta. Bienvenida a nuestro grupo de idiomas.",
+      "note": "",
+      "cloze_word": "mennesker"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Tak. Jeg kommer fra Mexico, men jeg bor i København nu. Jeg er stadig ny her og kender kun få mennesker.",
+      "es": "Gracias. Soy de México, pero ahora vivo en Copenhague. Todavía soy nueva aquí y conozco a pocas personas.",
+      "note": "",
+      "cloze_word": "kommer"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Hvor længe har du boet i byen, og hvad fik dig til at flytte hertil?",
+      "es": "¿Cuánto tiempo llevas viviendo en la ciudad y qué te hizo mudarte aquí?",
+      "note": "",
+      "cloze_word": "boet"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Jeg har været her i en uge. Jeg kom, fordi jeg har fået arbejde på universitetet, hvor jeg skal undervise i sprog.",
+      "es": "Llevo aquí una semana. Vine porque he conseguido trabajo en la universidad, donde voy a enseñar idiomas.",
+      "note": "",
+      "cloze_word": "fordi"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Det lyder spændende. Arbejder du sammen med danske kolleger, eller kommer de fra flere lande?",
+      "es": "Suena interesante. ¿Trabajas con colegas daneses o vienen de varios países?",
+      "note": "",
+      "cloze_word": "kolleger"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Begge dele. Nogle taler dansk hele dagen, mens andre bruger engelsk. Jeg vil gerne lære dansk, så jeg kan deltage mere i hverdagen.",
+      "es": "Ambas cosas. Algunos hablan danés todo el día, mientras que otros usan inglés. Quiero aprender danés para participar más en la vida cotidiana.",
+      "note": "",
+      "cloze_word": "deltage"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Hvad synes du om København indtil nu? Har du fundet et sted, du særlig godt kan lide?",
+      "es": "¿Qué te parece Copenhague hasta ahora? ¿Has encontrado algún lugar que te guste especialmente?",
+      "note": "",
+      "cloze_word": "synes"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Jeg kan godt lide de små gader og parkerne. Jeg bor tæt på en station, så det er let at komme rundt, men jeg går også meget.",
+      "es": "Me gustan las calles pequeñas y los parques. Vivo cerca de una estación, así que es fácil desplazarse, pero también camino mucho.",
+      "note": "",
+      "cloze_word": "station"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Det er en god måde at lære byen at kende på. Jeg bor nær søerne. Måske kan jeg vise dig området en dag.",
+      "es": "Es una buena manera de conocer la ciudad. Vivo cerca de los lagos. Quizá pueda enseñarte la zona algún día.",
+      "note": "",
+      "cloze_word": "området"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Det ville være dejligt. En nabo anbefalede et bibliotek og en café, men jeg har ikke besøgt dem endnu.",
+      "es": "Sería estupendo. Un vecino recomendó una biblioteca y una cafetería, pero todavía no los he visitado.",
+      "note": "",
+      "cloze_word": "anbefalede"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Vi kan gå derhen efter mødet, hvis du har tid. Først kan vi hente noget at drikke og tale lidt mere sammen.",
+      "es": "Podemos ir allí después de la reunión, si tienes tiempo. Primero podemos comprar algo de beber y hablar un poco más.",
+      "note": "",
+      "cloze_word": "hente"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Gerne. Jeg forstår meget, når folk taler langsomt, men nogle gange mister jeg tråden, især når flere taler på én gang.",
+      "es": "Con gusto. Entiendo bastante cuando la gente habla despacio, pero a veces pierdo el hilo, especialmente cuando varias personas hablan a la vez.",
+      "note": "",
+      "cloze_word": "tråden"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Så sig bare til. Vi kan gentage spørgsmålet eller finde et andet ord. Det vigtigste er, at du tør prøve.",
+      "es": "Entonces solo dilo. Podemos repetir la pregunta o buscar otra palabra. Lo más importante es que te atrevas a intentarlo.",
+      "note": "",
+      "cloze_word": "gentage"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Tak, det hjælper. Jeg øver mig hver morgen, og i går talte jeg dansk med en mand i butikken.",
+      "es": "Gracias, eso ayuda. Practico cada mañana y ayer hablé danés con un hombre en la tienda.",
+      "note": "",
+      "cloze_word": "øver"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Hvordan gik det? Forstod han dig, og kunne du forstå hans svar?",
+      "es": "¿Cómo fue? ¿Te entendió y pudiste entender su respuesta?",
+      "note": "",
+      "cloze_word": "gik"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Ja, næsten. Jeg spurgte, hvor jeg kunne finde brød, og han viste mig hylden. Jeg var glad, fordi samtalen var enkel.",
+      "es": "Sí, casi. Pregunté dónde podía encontrar pan y me señaló el estante. Me alegré porque la conversación fue sencilla.",
+      "note": "",
+      "cloze_word": "hylden"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Det er en fin begyndelse. Når du bruger sproget i små situationer, bliver det lettere at tale. Efter mødet kan jeg præsentere dig for de andre.",
+      "es": "Es un buen comienzo. Cuando usas el idioma en situaciones pequeñas, resulta más fácil hablar. Después de la reunión puedo presentarte a los demás.",
+      "note": "",
+      "cloze_word": "situationer"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Det lyder godt. Tak fordi du tog dig tid til at tale med mig. Jeg glæder mig til at lære jer bedre at kende.",
+      "es": "Suena bien. Gracias por tomarte el tiempo de hablar conmigo. Tengo ganas de conoceros mejor.",
+      "note": "",
+      "cloze_word": "glæder"
+    }
+  ]
+}
