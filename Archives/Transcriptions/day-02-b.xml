@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson>
+  <day>2</day>
+  <session>b</session>
+  <date>2026-12-26</date>
+  <island_id>2</island_id>
+  <title>En café efter sproggruppen</title>
+  <language>da-DK</language>
+  <dialogue>
+    <turn id="1" speaker="A">
+      <sentence>Hej! <word pos="pronoun" type="subject">Jeg</word> hedder Anna. Har <word pos="pronoun" type="subject">du</word> et ledigt <word pos="noun" gender="neuter">bord</word> til to, <word pos="conjunction" function="coordinating">eller</word> skal <word pos="pronoun" type="subject">vi</word> vente lidt?</sentence>
+      <translation>Hola. Me llamo Anna. ¿Tienes una mesa libre para dos o tenemos que esperar un poco?</translation>
+    </turn>
+    <turn id="2" speaker="B">
+      <sentence>Hej <word pos="conjunction" function="coordinating">og</word> velkommen. Der er et <word pos="noun" gender="neuter">bord</word> ved <word pos="noun" gender="neuter">vinduet</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="object">det</word> er lidt tæt på <word pos="noun" gender="common">døren</word>.</sentence>
+      <translation>Hola y bienvenida. Hay una mesa junto a la ventana, pero está un poco cerca de la puerta.</translation>
+    </turn>
+    <turn id="3" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> passer fint. Min ven kommer <word pos="conjunction" function="completive">om</word> fem minutter, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">jeg</word> bestiller måske noget <word pos="conjunction" function="completive">at</word> drikke først.</sentence>
+      <translation>Está bien. Mi amigo llega en cinco minutos, así que quizá pida algo de beber primero.</translation>
+    </turn>
+    <turn id="4" speaker="B">
+      <sentence>Selvfølgelig. Her er <word pos="noun" gender="neuter">menukortet</word>. Vi har <word pos="noun" gender="common">kaffe</word>, te, varm kakao <word pos="conjunction" function="coordinating">og</word> frisk juice i dag.</sentence>
+      <translation>Por supuesto. Aquí está el menú. Hoy tenemos café, té, chocolate caliente y zumo fresco.</translation>
+    </turn>
+    <turn id="5" speaker="A">
+      <sentence>Tak. <word pos="pronoun" type="subject">Jeg</word> vil gerne have en kop <word pos="noun" gender="common">kaffe</word> med <word pos="noun" gender="common">mælk</word>, <word pos="conjunction" function="coordinating">og</word> måske også et <word pos="noun" gender="neuter">glas</word> vand.</sentence>
+      <translation>Gracias. Quisiera una taza de café con leche y quizá también un vaso de agua.</translation>
+    </turn>
+    <turn id="6" speaker="B">
+      <sentence>Vil <word pos="pronoun" type="subject">du</word> have almindelig <word pos="noun" gender="common">mælk</word> <word pos="conjunction" function="coordinating">eller</word> <word pos="noun" gender="common">havremælk</word>? Vi har begge dele, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> foretrækker <word pos="pronoun" type="object">det</word>.</sentence>
+      <translation>¿Quieres leche normal o de avena? Tenemos ambas, si lo prefieres.</translation>
+    </turn>
+    <turn id="7" speaker="A">
+      <sentence><word pos="noun" gender="common">Havremælk</word>, tak. <word pos="pronoun" type="subject">Jeg</word> prøver <word pos="conjunction" function="completive">at</word> drikke mindre <word pos="noun" gender="common">mælk</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="possessive">min</word> ven anbefalede <word pos="pronoun" type="object">det</word>.</sentence>
+      <translation>Leche de avena, gracias. Intento beber menos leche porque mi amigo me lo recomendó.</translation>
+    </turn>
+    <turn id="8" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> kan <word pos="pronoun" type="subject">jeg</word> godt forstå. Skal kaffen være stor <word pos="conjunction" function="coordinating">eller</word> lille, <word pos="conjunction" function="coordinating">og</word> vil <word pos="pronoun" type="subject">du</word> have <word pos="noun" gender="neuter">sukker</word>?</sentence>
+      <translation>Lo entiendo. ¿Quieres el café grande o pequeño y quieres azúcar?</translation>
+    </turn>
+    <turn id="9" speaker="A">
+      <sentence>En lille <word pos="noun" gender="common">kaffe</word> er fint, <word pos="conjunction" function="coordinating">og</word> nej tak til <word pos="noun" gender="neuter">sukker</word>. Hvilke <word pos="noun" gender="common">kager</word> kan <word pos="pronoun" type="subject">du</word> anbefale?</sentence>
+      <translation>Un café pequeño está bien, y no quiero azúcar, gracias. ¿Qué pasteles puedes recomendar?</translation>
+    </turn>
+    <turn id="10" speaker="B">
+      <sentence>Vores <word pos="noun" gender="common">kanelsnegl</word> er meget populær, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">vi</word> har også et stykke <word pos="noun" gender="common">æblekage</word> med <word pos="noun" gender="neuter">flødeskum</word>.</sentence>
+      <translation>Nuestro rollo de canela es muy popular y también tenemos una porción de pastel de manzana con nata.</translation>
+    </turn>
+    <turn id="11" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder godt. Er æblekagen meget sød, <word pos="conjunction" function="coordinating">eller</word> smager <word pos="pronoun" type="subject">den</word> mere af frugt?</sentence>
+      <translation>Suena bien. ¿El pastel de manzana es muy dulce o sabe más a fruta?</translation>
+    </turn>
+    <turn id="12" speaker="B">
+      <sentence>Den er sød, <word pos="conjunction" function="coordinating">men</word> ikke for sød. Den blev lavet her til morgen, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">den</word> er frisk.</sentence>
+      <translation>Es dulce, pero no demasiado. Se hizo aquí esta mañana, así que está fresco.</translation>
+    </turn>
+    <turn id="13" speaker="A">
+      <sentence>Så tager <word pos="pronoun" type="subject">jeg</word> et stykke <word pos="noun" gender="common">æblekage</word>. Kan <word pos="pronoun" type="subject">jeg</word> få <word pos="pronoun" type="object">det</word> sammen med kaffen, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="possessive">min</word> ven kommer?</sentence>
+      <translation>Entonces tomaré una porción de pastel de manzana. ¿Me lo puedes traer con el café cuando llegue mi amigo?</translation>
+    </turn>
+    <turn id="14" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="object">det</word> kan <word pos="pronoun" type="subject">du</word>. Vil <word pos="pronoun" type="subject">du</word> bestille noget til <word pos="pronoun" type="possessive">din</word> ven nu, <word pos="conjunction" function="coordinating">eller</word> vil <word pos="pronoun" type="subject">han</word> vælge selv?</sentence>
+      <translation>Sí, claro. ¿Quieres pedir algo para tu amigo ahora o él preferirá elegir por sí mismo?</translation>
+    </turn>
+    <turn id="15" speaker="A">
+      <sentence>Han vil sikkert gerne have te. Han drikker ikke <word pos="noun" gender="common">kaffe</word> <word pos="conjunction" function="completive">om</word> <word pos="noun" gender="common">eftermiddagen</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">han</word> sover dårligt bagefter.</sentence>
+      <translation>Seguramente querrá té. No toma café por la tarde porque después duerme mal.</translation>
+    </turn>
+    <turn id="16" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> giver mening. Vi har grøn te <word pos="conjunction" function="coordinating">og</word> sort te. Begge dele kan serveres med <word pos="noun" gender="common">citron</word>.</sentence>
+      <translation>Tiene sentido. Tenemos té verde y té negro. Ambos pueden servirse con limón.</translation>
+    </turn>
+    <turn id="17" speaker="A">
+      <sentence>Fint. <word pos="pronoun" type="subject">Jeg</word> skal også spørge, <word pos="conjunction" function="completive">om</word> <word pos="pronoun" type="subject">I</word> har noget uden <word pos="noun" gender="common">nødder</word>, for <word pos="pronoun" type="possessive">min</word> ven er allergisk.</sentence>
+      <translation>Bien. También tengo que preguntar si tienen algo sin frutos secos, porque mi amigo es alérgico.</translation>
+    </turn>
+    <turn id="18" speaker="B">
+      <sentence>Ja, selvfølgelig. Æblekagen indeholder ikke <word pos="noun" gender="common">nødder</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> spørger <word pos="noun" gender="neuter">køkkenet</word> for <word pos="conjunction" function="completive">at</word> være helt sikker.</sentence>
+      <translation>Sí, por supuesto. El pastel de manzana no contiene frutos secos, pero preguntaré en la cocina para estar completamente seguro.</translation>
+    </turn>
+    <turn id="19" speaker="A">
+      <sentence>Mange tak. <word pos="pronoun" type="subject">Jeg</word> lærer stadig dansk, <word pos="conjunction" function="resultative">så</word> sig gerne til, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">jeg</word> udtaler noget forkert.</sentence>
+      <translation>Muchas gracias. Todavía estoy aprendiendo danés, así que dímelo si pronuncio algo mal.</translation>
+    </turn>
+    <turn id="20" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> gør <word pos="pronoun" type="subject">jeg</word>. Du taler allerede tydeligt, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">vi</word> kan sagtens tage <word pos="noun" gender="common">samtalen</word> lidt langsommere.</sentence>
+      <translation>Lo haré. Ya hablas con claridad y podemos llevar la conversación un poco más despacio sin problema.</translation>
+    </turn>
+    <turn id="21" speaker="A">
+      <sentence>Her kommer <word pos="pronoun" type="possessive">min</word> ven. Kan <word pos="pronoun" type="subject">vi</word> få to <word pos="noun" gender="common">kopper</word> te <word pos="conjunction" function="coordinating">og</word> kaffen nu? Så kan <word pos="pronoun" type="subject">vi</word> bestille <word pos="noun" gender="neuter">kagen</word> bagefter.</sentence>
+      <translation>Aquí viene mi amigo. ¿Nos puedes traer dos tazas de té y el café ahora? Después podemos pedir el pastel.</translation>
+    </turn>
+    <turn id="22" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="object">det</word> ordner <word pos="pronoun" type="subject">jeg</word>. Vil <word pos="pronoun" type="subject">I</word> sidde her hele <word pos="noun" gender="common">eftermiddagen</word>, <word pos="conjunction" function="coordinating">eller</word> skal <word pos="pronoun" type="subject">I</word> videre senere?</sentence>
+      <translation>Sí, me encargo. ¿Van a quedarse aquí toda la tarde o tienen que seguir después?</translation>
+    </turn>
+    <turn id="23" speaker="A">
+      <sentence>Vi bliver nok en <word pos="noun" gender="common">time</word>. Vi vil gerne tale sammen <word pos="conjunction" function="coordinating">og</word> planlægge <word pos="noun" gender="common">weekenden</word>, <word pos="conjunction" function="conditional">hvis</word> vejret bliver godt.</sentence>
+      <translation>Probablemente nos quedemos una hora. Queremos conversar y planear el fin de semana si hace buen tiempo.</translation>
+    </turn>
+    <turn id="24" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder hyggeligt. <word pos="pronoun" type="subject">Jeg</word> kommer med <word pos="noun" gender="common">drikkevarerne</word> <word pos="conjunction" function="completive">om</word> et øjeblik, <word pos="conjunction" function="coordinating">og</word> <word pos="conjunction" function="resultative">så</word> får <word pos="pronoun" type="subject">I</word> god tid til <word pos="conjunction" function="completive">at</word> snakke.</sentence>
+      <translation>Suena agradable. Les traigo las bebidas en un momento y así tendrán tiempo para conversar.</translation>
+    </turn>
+  </dialogue>
+</lesson>
