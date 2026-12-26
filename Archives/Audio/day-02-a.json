@@ -1,0 +1,230 @@
+{
+  "day": 2,
+  "session": "a",
+  "date": "2026-12-26",
+  "island_id": 2,
+  "title": "På café: bestilling, mad og betaling",
+  "language": "da-DK",
+  "target_word_count": 330,
+  "actual_word_count": 447,
+  "level_note": "A1–A2. Bestilling, høflige spørgsmål, modalverber og ledsætninger med før, fordi, hvis, når og om.",
+  "audio_settings": {
+    "speaking_rate": 0.805,
+    "style_prompt": "Rolig, tydelig rigsdansk oplæsning med naturlig samtalerytme og korte pauser mellem replikkerne.",
+    "speaker_a_tone": "Høflig, nysgerrig og roligt undersøgende.",
+    "speaker_b_tone": "Venlig, professionel og tålmodig."
+  },
+  "new_words": [
+    {
+      "word": "rugbrød",
+      "translation": "pan de centeno",
+      "freq_rank": 1600
+    },
+    {
+      "word": "portion",
+      "translation": "porción",
+      "freq_rank": 1400
+    },
+    {
+      "word": "fløde",
+      "translation": "crema",
+      "freq_rank": 1300
+    },
+    {
+      "word": "allergi",
+      "translation": "alergia",
+      "freq_rank": 1900
+    },
+    {
+      "word": "regning",
+      "translation": "cuenta",
+      "freq_rank": 600
+    },
+    {
+      "word": "tallerken",
+      "translation": "plato",
+      "freq_rank": 1500
+    },
+    {
+      "word": "reol",
+      "translation": "estantería",
+      "freq_rank": 1700
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Hvad betyder det på dansk?",
+      "es": "¿Qué significa eso en danés?"
+    },
+    {
+      "target": "Jeg vil gerne se menuen, tak.",
+      "es": "Quisiera ver el menú, por favor."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Godmorgen. Jeg har lige fået fri fra arbejde, og jeg vil gerne spise noget, før jeg tager hjem. Har I et bord til én person?",
+      "es": "Buenos días. Acabo de salir del trabajo y quisiera comer algo antes de ir a casa. ¿Tienen una mesa para una persona?",
+      "note": "",
+      "cloze_word": "bestille"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. Du kan sidde ved vinduet eller ved disken. Er der et bestemt sted, du foretrækker?",
+      "es": "Sí, por supuesto. Puedes sentarte junto a la ventana o en la barra. ¿Hay algún lugar que prefieras?",
+      "note": "",
+      "cloze_word": "bord"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Ved vinduet, tak. Jeg er ny i byen, så jeg kender ikke så mange caféer endnu. Hvad plejer folk at bestille her?",
+      "es": "Junto a la ventana, gracias. Soy nuevo en la ciudad, así que todavía no conozco muchas cafeterías. ¿Qué suele pedir la gente aquí?",
+      "note": "",
+      "cloze_word": "byen"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Mange vælger dagens suppe eller en sandwich. Vi har også rugbrød med ost, æg eller grøntsager, og alt bliver lavet her i køkkenet.",
+      "es": "Muchos eligen la sopa del día o un sándwich. También tenemos pan de centeno con queso, huevo o verduras, y todo se prepara aquí en la cocina.",
+      "note": "",
+      "cloze_word": "suppe"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Det lyder godt. Jeg vil gerne have noget varmt, men jeg er ikke særlig sulten. Er suppen stor, eller kan jeg få en lille portion?",
+      "es": "Suena bien. Quisiera algo caliente, pero no tengo mucha hambre. ¿La sopa es grande o puedo pedir una porción pequeña?",
+      "note": "",
+      "cloze_word": "portion"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Du kan sagtens få en lille portion. I dag er det tomatsuppe med brød ved siden af. Vil du også have vand eller kaffe?",
+      "es": "Puedes pedir una porción pequeña. Hoy tenemos sopa de tomate con pan al lado. ¿También quieres agua o café?",
+      "note": "",
+      "cloze_word": "vand"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Et glas vand først, tak. Senere tager jeg måske en kaffe. Kan du fortælle mig, om suppen indeholder fløde?",
+      "es": "Un vaso de agua primero, gracias. Más tarde quizá tome un café. ¿Puedes decirme si la sopa contiene crema?",
+      "note": "",
+      "cloze_word": "fløde"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ja, der er lidt fløde i, men vi kan lave en portion uden, hvis du foretrækker det. Har du andre allergier, jeg skal kende til?",
+      "es": "Sí, lleva un poco de crema, pero podemos preparar una porción sin ella si lo prefieres. ¿Tienes otras alergias que deba conocer?",
+      "note": "",
+      "cloze_word": "allergier"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Nej, ingen allergier. Jeg spiser bare ikke så meget mælk, fordi jeg nogle gange får ondt i maven. En portion uden fløde passer fint.",
+      "es": "No, ninguna alergia. No consumo muchos lácteos porque a veces me duele el estómago. Una porción sin crema está bien.",
+      "note": "",
+      "cloze_word": "mælk"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Det ordner vi. Vil du have brød til, eller skal jeg servere suppen alene? Vi har både lyst og mørkt brød.",
+      "es": "Nos encargamos. ¿Quieres pan o debo servir la sopa sola? Tenemos pan blanco e integral.",
+      "note": "",
+      "cloze_word": "brød"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Lidt mørkt brød, tak. Og må jeg spørge, hvor meget det koster? Jeg har ikke set hele menuen endnu.",
+      "es": "Un poco de pan integral, gracias. Y ¿puedo preguntar cuánto cuesta? Todavía no he visto todo el menú.",
+      "note": "",
+      "cloze_word": "koster"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Suppen koster fyrre kroner, og brødet er med i prisen. Hvis du bestiller kaffe bagefter, koster den femogtyve kroner ekstra.",
+      "es": "La sopa cuesta cuarenta coronas y el pan está incluido. Si pides café después, cuesta veinticinco coronas más.",
+      "note": "",
+      "cloze_word": "prisen"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Det er helt i orden. Jeg betaler gerne med kort. Skal jeg betale nu, eller kan jeg vente, til jeg er færdig?",
+      "es": "Está bien. Puedo pagar con tarjeta. ¿Debo pagar ahora o puedo esperar hasta terminar?",
+      "note": "",
+      "cloze_word": "betale"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Du kan betale, når du er færdig. Jeg kommer tilbage med maden om et par minutter, og så kan du sige til, hvis du mangler noget.",
+      "es": "Puedes pagar cuando termines. Volveré con la comida en un par de minutos y puedes avisarme si necesitas algo.",
+      "note": "",
+      "cloze_word": "færdig"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Tak. Jeg har faktisk et spørgsmål mere. Er der et roligt sted her, hvor man kan sidde og læse eller arbejde lidt?",
+      "es": "Gracias. Tengo otra pregunta. ¿Hay aquí un lugar tranquilo donde se pueda sentar uno a leer o trabajar un poco?",
+      "note": "",
+      "cloze_word": "spørgsmål"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Ja, det lille bord bag reolen er ofte ledigt. Om eftermiddagen kommer der flere mennesker, men om morgenen er her normalt stille.",
+      "es": "Sí, la mesa pequeña detrás de la estantería suele estar libre. Por la tarde viene más gente, pero por la mañana normalmente está tranquilo.",
+      "note": "",
+      "cloze_word": "stille"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Det er godt at vide. Jeg arbejder på universitetet og skal nogle gange læse tekster efter frokost, så måske kommer jeg her igen i morgen.",
+      "es": "Es bueno saberlo. Trabajo en la universidad y a veces tengo que leer textos después de comer, así que quizá vuelva mañana.",
+      "note": "",
+      "cloze_word": "universitetet"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Det håber vi. Her er din suppe og dit brød. Pas på, tallerkenen er varm. Skal jeg hente noget mere til dig?",
+      "es": "Eso esperamos. Aquí tienes tu sopa y tu pan. Cuidado, el plato está caliente. ¿Te traigo algo más?",
+      "note": "",
+      "cloze_word": "tallerkenen"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Nej tak, det ser rigtig godt ud. Jeg begynder med suppen, og hvis jeg stadig er sulten bagefter, bestiller jeg måske en sandwich.",
+      "es": "No, gracias, tiene muy buena pinta. Empezaré con la sopa y, si después todavía tengo hambre, quizá pida un sándwich.",
+      "note": "",
+      "cloze_word": "sulten"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Det lyder som en god plan. Nyd maden, og giv mig et tegn, når du er klar til kaffe eller regningen.",
+      "es": "Suena como un buen plan. Que disfrutes la comida y hazme una señal cuando estés listo para el café o la cuenta.",
+      "note": "",
+      "cloze_word": "regningen"
+    }
+  ]
+}
