@@ -1,0 +1,291 @@
+{
+  "day": 2,
+  "session": "b",
+  "date": "2026-12-26",
+  "island_id": 2,
+  "title": "En café efter sproggruppen",
+  "language": "da-DK",
+  "target_word_count": 330,
+  "actual_word_count": 381,
+  "level_note": "A1 begynderniveau. Cafébesøg som ny variation af den første øvelses dialogiske præsentationssituation. Genbrug af hilsner, høflige spørgsmål, ønsker, fordi, hvis og når; nye bestillingsudtryk, valg mellem muligheder, indirekte spørgsmål og enkel passiv.",
+  "audio_settings": {
+    "speaking_rate": 0.8,
+    "style_prompt": "Læs på tydeligt, naturligt rigsdansk med roligt tempo og korte pauser mellem replikkerne. Artikuler klart uden at overdrive tryk eller intonation.",
+    "speaker_a_tone": "Venlig, høflig og let usikker, men nysgerrig og mere afslappet efterhånden.",
+    "speaker_b_tone": "Rolig, imødekommende og hjælpsom med en naturlig servicestemme."
+  },
+  "new_words": [
+    {
+      "word": "ledigt",
+      "translation": "libre",
+      "freq_rank": 0
+    },
+    {
+      "word": "menukort",
+      "translation": "menú",
+      "freq_rank": 0
+    },
+    {
+      "word": "havremælk",
+      "translation": "leche de avena",
+      "freq_rank": 0
+    },
+    {
+      "word": "kanelsnegl",
+      "translation": "rollo de canela",
+      "freq_rank": 0
+    },
+    {
+      "word": "æblekage",
+      "translation": "pastel de manzana",
+      "freq_rank": 0
+    },
+    {
+      "word": "flødeskum",
+      "translation": "nata montada",
+      "freq_rank": 0
+    },
+    {
+      "word": "sukker",
+      "translation": "azúcar",
+      "freq_rank": 0
+    },
+    {
+      "word": "citron",
+      "translation": "limón",
+      "freq_rank": 0
+    },
+    {
+      "word": "nødder",
+      "translation": "frutos secos",
+      "freq_rank": 0
+    },
+    {
+      "word": "køkken",
+      "translation": "cocina",
+      "freq_rank": 0
+    },
+    {
+      "word": "drikkevarer",
+      "translation": "bebidas",
+      "freq_rank": 0
+    },
+    {
+      "word": "bagefter",
+      "translation": "después",
+      "freq_rank": 0
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Jeg vil gerne have en kaffe med mælk.",
+      "es": "Quisiera un café con leche."
+    },
+    {
+      "target": "Har I noget uden nødder?",
+      "es": "¿Tienen algo sin frutos secos?"
+    },
+    {
+      "target": "Jeg er stadig ved at lære dansk.",
+      "es": "Todavía estoy aprendiendo danés."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej! Jeg hedder Anna. Har du et ledigt bord til to, eller skal vi vente lidt?",
+      "es": "Hola. Me llamo Anna. ¿Tienes una mesa libre para dos o tenemos que esperar un poco?",
+      "note": "Solicitud de mesa.",
+      "cloze_word": "bord"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Hej og velkommen. Der er et bord ved vinduet, men det er lidt tæt på døren.",
+      "es": "Hola y bienvenida. Hay una mesa junto a la ventana, pero está un poco cerca de la puerta.",
+      "note": "Disponibilidad y contraste.",
+      "cloze_word": "vinduet"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det passer fint. Min ven kommer om fem minutter, så jeg bestiller måske noget at drikke først.",
+      "es": "Está bien. Mi amigo llega en cinco minutos, así que quizá pida algo de beber primero.",
+      "note": "Presente con valor futuro.",
+      "cloze_word": "bestiller"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Selvfølgelig. Her er menukortet. Vi har kaffe, te, varm kakao og frisk juice i dag.",
+      "es": "Por supuesto. Aquí está el menú. Hoy tenemos café, té, chocolate caliente y zumo fresco.",
+      "note": "Presentación de opciones.",
+      "cloze_word": "menukortet"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Tak. Jeg vil gerne have en kop kaffe med mælk, og måske også et glas vand.",
+      "es": "Gracias. Quisiera una taza de café con leche y quizá también un vaso de agua.",
+      "note": "Petición cortés.",
+      "cloze_word": "mælk"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Vil du have almindelig mælk eller havremælk? Vi har begge dele, hvis du foretrækker det.",
+      "es": "¿Quieres leche normal o de avena? Tenemos ambas, si lo prefieres.",
+      "note": "Pregunta de elección y condicional.",
+      "cloze_word": "havremælk"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Havremælk, tak. Jeg prøver at drikke mindre mælk, fordi min ven anbefalede det.",
+      "es": "Leche de avena, gracias. Intento beber menos leche porque mi amigo me lo recomendó.",
+      "note": "Causa con fordi.",
+      "cloze_word": "anbefalede"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Det kan jeg godt forstå. Skal kaffen være stor eller lille, og vil du have sukker?",
+      "es": "Lo entiendo. ¿Quieres el café grande o pequeño y quieres azúcar?",
+      "note": "Preguntas coordinadas.",
+      "cloze_word": "sukker"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "En lille kaffe er fint, og nej tak til sukker. Hvilke kager kan du anbefale?",
+      "es": "Un café pequeño está bien, y no quiero azúcar, gracias. ¿Qué pasteles puedes recomendar?",
+      "note": "Pregunta abierta.",
+      "cloze_word": "kager"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Vores kanelsnegl er meget populær, og vi har også et stykke æblekage med flødeskum.",
+      "es": "Nuestro rollo de canela es muy popular y también tenemos una porción de pastel de manzana con nata.",
+      "note": "Vocabulario de repostería.",
+      "cloze_word": "kanelsnegl"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Det lyder godt. Er æblekagen meget sød, eller smager den mere af frugt?",
+      "es": "Suena bien. ¿El pastel de manzana es muy dulce o sabe más a fruta?",
+      "note": "Comparación y pregunta.",
+      "cloze_word": "æblekagen"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Den er sød, men ikke for sød. Den blev lavet her til morgen, så den er frisk.",
+      "es": "Es dulce, pero no demasiado. Se hizo aquí esta mañana, así que está fresco.",
+      "note": "Pasiva y contraste.",
+      "cloze_word": "frisk"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Så tager jeg et stykke æblekage. Kan jeg få det sammen med kaffen, når min ven kommer?",
+      "es": "Entonces tomaré una porción de pastel de manzana. ¿Me lo puedes traer con el café cuando llegue mi amigo?",
+      "note": "Petición y subordinada temporal.",
+      "cloze_word": "sammen"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Ja, det kan du. Vil du bestille noget til din ven nu, eller vil han vælge selv?",
+      "es": "Sí, claro. ¿Quieres pedir algo para tu amigo ahora o él preferirá elegir por sí mismo?",
+      "note": "Alternativas.",
+      "cloze_word": "selv"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Han vil sikkert gerne have te. Han drikker ikke kaffe om eftermiddagen, fordi han sover dårligt bagefter.",
+      "es": "Seguramente querrá té. No toma café por la tarde porque después duerme mal.",
+      "note": "Frecuencia y causa.",
+      "cloze_word": "eftermiddagen"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Det giver mening. Vi har grøn te og sort te. Begge dele kan serveres med citron.",
+      "es": "Tiene sentido. Tenemos té verde y té negro. Ambos pueden servirse con limón.",
+      "note": "Pasiva y vocabulario.",
+      "cloze_word": "citron"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Fint. Jeg skal også spørge, om I har noget uden nødder, for min ven er allergisk.",
+      "es": "Bien. También tengo que preguntar si tienen algo sin frutos secos, porque mi amigo es alérgico.",
+      "note": "Pregunta indirecta y causa.",
+      "cloze_word": "nødder"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. Æblekagen indeholder ikke nødder, men jeg spørger køkkenet for at være helt sikker.",
+      "es": "Sí, por supuesto. El pastel de manzana no contiene frutos secos, pero preguntaré en la cocina para estar completamente seguro.",
+      "note": "Negación y finalidad.",
+      "cloze_word": "køkkenet"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Mange tak. Jeg lærer stadig dansk, så sig gerne til, hvis jeg udtaler noget forkert.",
+      "es": "Muchas gracias. Todavía estoy aprendiendo danés, así que dímelo si pronuncio algo mal.",
+      "note": "Reparación lingüística.",
+      "cloze_word": "udtaler"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Det gør jeg. Du taler allerede tydeligt, og vi kan sagtens tage samtalen lidt langsommere.",
+      "es": "Lo haré. Ya hablas con claridad y podemos llevar la conversación un poco más despacio sin problema.",
+      "note": "Adverbio y coordinación.",
+      "cloze_word": "tydeligt"
+    },
+    {
+      "id": 21,
+      "speaker": "A",
+      "target": "Her kommer min ven. Kan vi få to kopper te og kaffen nu? Så kan vi bestille kagen bagefter.",
+      "es": "Aquí viene mi amigo. ¿Nos puedes traer dos tazas de té y el café ahora? Después podemos pedir el pastel.",
+      "note": "Orden y secuencia.",
+      "cloze_word": "bagefter"
+    },
+    {
+      "id": 22,
+      "speaker": "B",
+      "target": "Ja, det ordner jeg. Vil I sidde her hele eftermiddagen, eller skal I videre senere?",
+      "es": "Sí, me encargo. ¿Van a quedarse aquí toda la tarde o tienen que seguir después?",
+      "note": "Pregunta abierta.",
+      "cloze_word": "videre"
+    },
+    {
+      "id": 23,
+      "speaker": "A",
+      "target": "Vi bliver nok en time. Vi vil gerne tale sammen og planlægge weekenden, hvis vejret bliver godt.",
+      "es": "Probablemente nos quedemos una hora. Queremos conversar y planear el fin de semana si hace buen tiempo.",
+      "note": "Futuro y condicional.",
+      "cloze_word": "weekenden"
+    },
+    {
+      "id": 24,
+      "speaker": "B",
+      "target": "Det lyder hyggeligt. Jeg kommer med drikkevarerne om et øjeblik, og så får I god tid til at snakke.",
+      "es": "Suena agradable. Les traigo las bebidas en un momento y así tendrán tiempo para conversar.",
+      "note": "Presente de futuro y finalidad.",
+      "cloze_word": "drikkevarerne"
+    }
+  ]
+}
