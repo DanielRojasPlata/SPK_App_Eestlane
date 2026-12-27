@@ -1,0 +1,271 @@
+{
+  "day": 3,
+  "session": "b",
+  "date": "2026-12-27",
+  "island_id": 3,
+  "title": "At finde biblioteket med bus i en ny by",
+  "language": "da-DK",
+  "target_word_count": 363,
+  "actual_word_count": 422,
+  "level_note": "Begynderniveau med genbrug af præsentations- og hverdagssprog. Fokus på retninger, offentlig transport, imperativer, spørgsmål, ledsætninger med hvis og fordi samt modalverber.",
+  "audio_settings": {
+    "speaking_rate": 0.805,
+    "style_prompt": "Rolig, tydelig standarddansk oplæsning med langsomt tempo, naturlig intonation og korte pauser mellem replikkerne. Begge stemmer skal være lette at skelne.",
+    "speaker_a_tone": "Høflig, nysgerrig og en smule usikker, men aktiv og selvstændig.",
+    "speaker_b_tone": "Venlig, rolig, præcis og hjælpsom."
+  },
+  "new_words": [
+    {
+      "word": "hovedbygning",
+      "translation": "edificio principal",
+      "freq_rank": 0
+    },
+    {
+      "word": "hovedindgang",
+      "translation": "entrada principal",
+      "freq_rank": 0
+    },
+    {
+      "word": "betalingskort",
+      "translation": "tarjeta bancaria",
+      "freq_rank": 0
+    },
+    {
+      "word": "enkeltbillet",
+      "translation": "billete sencillo",
+      "freq_rank": 0
+    },
+    {
+      "word": "dagsbillet",
+      "translation": "billete de día",
+      "freq_rank": 0
+    },
+    {
+      "word": "tavle",
+      "translation": "panel",
+      "freq_rank": 0
+    },
+    {
+      "word": "torv",
+      "translation": "plaza",
+      "freq_rank": 0
+    },
+    {
+      "word": "chauffør",
+      "translation": "conductor",
+      "freq_rank": 0
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du vise mig vej til biblioteket?",
+      "es": "¿Puedes indicarme el camino a la biblioteca?"
+    },
+    {
+      "target": "Hvor skal jeg stå af?",
+      "es": "¿Dónde debo bajarme?"
+    },
+    {
+      "target": "Skal jeg skifte bus?",
+      "es": "¿Tengo que cambiar de autobús?"
+    },
+    {
+      "target": "Jeg er stået af det forkerte sted.",
+      "es": "Me he bajado en el lugar equivocado."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Undskyld, kan du hjælpe mig? Jeg skal til universitetet, men jeg kender ikke vejen til den rigtige bus.",
+      "es": "Disculpa, ¿puedes ayudarme? Tengo que ir a la universidad, pero no conozco el camino hacia el autobús correcto.",
+      "note": "Solicitud de ayuda e introducción del destino.",
+      "cloze_word": "hjælpe"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. Skal du til hovedbygningen eller til biblioteket? Der er to forskellige stoppesteder tæt på hinanden.",
+      "es": "Sí, por supuesto. ¿Vas al edificio principal o a la biblioteca? Hay dos paradas diferentes muy cerca una de otra.",
+      "note": "Pregunta para precisar el destino.",
+      "cloze_word": "stoppesteder"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Jeg skal til biblioteket, fordi jeg har en aftale med en kollega klokken ti. Jeg har god tid endnu.",
+      "es": "Voy a la biblioteca porque tengo una cita con un colega a las diez. Todavía tengo tiempo suficiente.",
+      "note": "Motivo y referencia temporal.",
+      "cloze_word": "aftale"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Så kan du tage bus fem. Den kører fra pladsen foran stationen, og turen tager cirka femten minutter.",
+      "es": "Entonces puedes tomar el autobús cinco. Sale de la plaza frente a la estación y el trayecto dura unos quince minutos.",
+      "note": "Indicación de transporte y duración.",
+      "cloze_word": "pladsen"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Skal jeg gå lige ud herfra, eller ligger stoppestedet på den anden side af stationen?",
+      "es": "¿Debo seguir todo recto desde aquí o está la parada al otro lado de la estación?",
+      "note": "Pregunta sobre ubicación.",
+      "cloze_word": "stoppestedet"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Gå gennem hovedindgangen, drej til højre, og følg skiltene. Du kommer forbi en lille café på hjørnet.",
+      "es": "Pasa por la entrada principal, gira a la derecha y sigue las señales. Pasarás junto a una pequeña cafetería en la esquina.",
+      "note": "Imperativos para orientar.",
+      "cloze_word": "hovedindgangen"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Godt, så går jeg den vej. Skal jeg købe billet, før jeg går ind i bussen?",
+      "es": "Bien, entonces iré por ese camino. ¿Debo comprar el billete antes de subir al autobús?",
+      "note": "Confirmación y pregunta práctica.",
+      "cloze_word": "billet"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ja, det er bedst. Du kan købe den i automaten ved stoppestedet eller på telefonen, hvis du har en app.",
+      "es": "Sí, es lo mejor. Puedes comprarlo en la máquina de la parada o en el teléfono si tienes una aplicación.",
+      "note": "Dos alternativas para comprar.",
+      "cloze_word": "automaten"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Jeg har et betalingskort, men jeg ved ikke, om automaten tager imod alle kort. Kan du vise mig den?",
+      "es": "Tengo una tarjeta bancaria, pero no sé si la máquina acepta todas las tarjetas. ¿Puedes mostrármela?",
+      "note": "Duda y petición de demostración.",
+      "cloze_word": "betalingskort"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Selvfølgelig. Vælg først zonen på skærmen, og tryk derefter på den billet, du har brug for.",
+      "es": "Por supuesto. Primero elige la zona en la pantalla y después pulsa el billete que necesitas.",
+      "note": "Secuencia de instrucciones.",
+      "cloze_word": "zonen"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Skal jeg vælge en enkeltbillet eller en billet, der gælder hele dagen? Jeg skal måske også tilbage senere.",
+      "es": "¿Debo elegir un billete sencillo o uno válido todo el día? Quizá también tenga que volver más tarde.",
+      "note": "Elección según el plan.",
+      "cloze_word": "enkeltbillet"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Hvis du kun skal frem og tilbage, er to enkeltbilletter ofte nok. Ellers kan en dagsbillet være billigere.",
+      "es": "Si solo necesitas ir y volver, dos billetes sencillos suelen ser suficientes. De lo contrario, un pase diario puede ser más barato.",
+      "note": "Condicional y comparación.",
+      "cloze_word": "dagsbillet"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Jeg tror, jeg tager to enkeltbilletter. Hvor kan jeg se, hvilken bus der kommer først?",
+      "es": "Creo que compraré dos billetes sencillos. ¿Dónde puedo ver qué autobús llega primero?",
+      "note": "Decisión y pregunta abierta.",
+      "cloze_word": "først"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "På tavlen står der både linjenummer og tidspunkt. Bus fem kommer om seks minutter, så du behøver ikke skynde dig.",
+      "es": "En el panel aparecen tanto el número de línea como la hora. El autobús cinco llega en seis minutos, así que no necesitas apresurarte.",
+      "note": "Lectura de información y tranquilidad.",
+      "cloze_word": "tavlen"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Det er godt. Kører den direkte til biblioteket, eller skal jeg skifte bus undervejs?",
+      "es": "Qué bien. ¿Va directamente a la biblioteca o tengo que cambiar de autobús durante el trayecto?",
+      "note": "Pregunta sobre transbordo.",
+      "cloze_word": "skifte"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Den kører næsten direkte. Du skal stå af ved torvet og gå omkring tre minutter ad den brede gade.",
+      "es": "Va casi directamente. Debes bajarte en la plaza y caminar unos tres minutos por la calle ancha.",
+      "note": "Instrucción de bajada y recorrido a pie.",
+      "cloze_word": "torvet"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Hvordan ved jeg, at jeg er ved det rigtige stoppested? Jeg kender ikke området særlig godt endnu.",
+      "es": "¿Cómo sabré que estoy en la parada correcta? Todavía no conozco muy bien la zona.",
+      "note": "Pregunta de orientación y experiencia.",
+      "cloze_word": "området"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Der er et stort skilt med bibliotekets navn. Desuden kan du se en kirke lige over for stoppestedet.",
+      "es": "Hay un cartel grande con el nombre de la biblioteca. Además, puedes ver una iglesia justo enfrente de la parada.",
+      "note": "Referencias visuales.",
+      "cloze_word": "kirke"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Skal jeg trykke på knappen, når jeg vil stå af, eller stopper bussen ved alle stoppesteder?",
+      "es": "¿Debo pulsar el botón cuando quiera bajarme o el autobús para en todas las paradas?",
+      "note": "Pregunta sobre el funcionamiento.",
+      "cloze_word": "knappen"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Tryk på knappen efter torvet. Så ved chaufføren, at nogen skal af, og bussen standser ved næste stoppested.",
+      "es": "Pulsa el botón después de la plaza. Así el conductor sabrá que alguien quiere bajar y el autobús parará en la siguiente parada.",
+      "note": "Instrucción y consecuencia.",
+      "cloze_word": "chaufføren"
+    },
+    {
+      "id": 21,
+      "speaker": "A",
+      "target": "Tak for hjælpen. Hvis jeg tager den forkerte bus, kan jeg så bruge den samme billet igen?",
+      "es": "Gracias por la ayuda. Si tomo el autobús equivocado, ¿puedo usar el mismo billete otra vez?",
+      "note": "Pregunta condicional sobre el billete.",
+      "cloze_word": "forkerte"
+    },
+    {
+      "id": 22,
+      "speaker": "B",
+      "target": "Det afhænger af billettens tid og zone. Se på oplysningerne på skærmen, så kan du kontrollere, hvor længe den gælder.",
+      "es": "Depende del tiempo y la zona del billete. Mira la información en la pantalla y podrás comprobar cuánto tiempo es válido.",
+      "note": "Explicación y recomendación.",
+      "cloze_word": "oplysningerne"
+    },
+    {
+      "id": 23,
+      "speaker": "A",
+      "target": "Nu forstår jeg det. Jeg går til stoppestedet, køber billetten og venter ved skiltet. Mange tak!",
+      "es": "Ahora lo entiendo. Iré a la parada, compraré el billete y esperaré junto a la señal. ¡Muchas gracias!",
+      "note": "Resumen del plan.",
+      "cloze_word": "venter"
+    },
+    {
+      "id": 24,
+      "speaker": "B",
+      "target": "Det var så lidt. God tur, og held og lykke med mødet! Hvis du bliver i tvivl, kan du spørge chaufføren.",
+      "es": "De nada. ¡Buen viaje y suerte con la reunión! Si tienes dudas, puedes preguntarle al conductor.",
+      "note": "Despedida y estrategia de ayuda.",
+      "cloze_word": "tvivl"
+    }
+  ]
+}
