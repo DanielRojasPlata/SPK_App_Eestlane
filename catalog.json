@@ -1,43 +1,43 @@
 {
   "lessons": [
     {
-      "id": "day-01-b",
+      "id": "day-01-a",
       "day": 1,
-      "session": "b",
+      "session": "a",
       "date": "2026-12-25",
       "island_id": 1,
-      "title": "En ny deltager i den lokale sproggruppe",
+      "title": "Hilsner, præsentation og oprindelse",
       "language": "da-DK",
-      "word_count": 382,
-      "lesson_url": "Archives/Audio/day-01-b.json",
-      "audio_url": "Lessons/day-01-b.mp3",
-      "transcript_url": "Archives/Transcriptions/day-01-b.xml"
+      "word_count": 349,
+      "lesson_url": "Archives/Audio/day-01-a.json",
+      "audio_url": "Lessons/day-01-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-01-a.xml"
     },
     {
-      "id": "day-02-a",
-      "day": 2,
+      "id": "day-03-a",
+      "day": 3,
       "session": "a",
-      "date": "2026-12-26",
-      "island_id": 2,
-      "title": "På café: bestilling, mad og betaling",
+      "date": "2026-12-27",
+      "island_id": 3,
+      "title": "At finde vej og bruge offentlig transport",
       "language": "da-DK",
-      "word_count": 447,
-      "lesson_url": "Archives/Audio/day-02-a.json",
-      "audio_url": "Lessons/day-02-a.mp3",
-      "transcript_url": "Archives/Transcriptions/day-02-a.xml"
+      "word_count": 442,
+      "lesson_url": "Archives/Audio/day-03-a.json",
+      "audio_url": "Lessons/day-03-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-03-a.xml"
     },
     {
-      "id": "day-02-b",
-      "day": 2,
+      "id": "day-03-b",
+      "day": 3,
       "session": "b",
-      "date": "2026-12-26",
-      "island_id": 2,
-      "title": "En café efter sproggruppen",
+      "date": "2026-12-27",
+      "island_id": 3,
+      "title": "At finde biblioteket med bus i en ny by",
       "language": "da-DK",
-      "word_count": 381,
-      "lesson_url": "Archives/Audio/day-02-b.json",
-      "audio_url": "Lessons/day-02-b.mp3",
-      "transcript_url": "Archives/Transcriptions/day-02-b.xml"
+      "word_count": 422,
+      "lesson_url": "Archives/Audio/day-03-b.json",
+      "audio_url": "Lessons/day-03-b.mp3",
+      "transcript_url": null
     }
   ]
 }
