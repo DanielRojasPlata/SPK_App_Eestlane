@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson day="3" session="b" date="2026-12-27" island_id="3" language="da-DK">
+  <title>At finde biblioteket med bus i en ny by</title>
+  <dialogues>
+    <dialogue id="1" speaker="A">
+      <sentence>Undskyld, kan <word pos="pronoun" type="subject">du</word> hjælpe <word pos="pronoun" type="object">mig</word>? <word pos="pronoun" type="subject">Jeg</word> skal til <word pos="noun" gender="common">universitetet</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> kender ikke vejen til <word pos="pronoun" type="subject">den</word> rigtige <word pos="noun" gender="common">bus</word>.<translation>Disculpa, ¿puedes ayudarme? Tengo que ir a la universidad, pero no conozco el camino hacia el autobús correcto.</translation></sentence>
+    </dialogue>
+    <dialogue id="2" speaker="B">
+      <sentence>Ja, selvfølgelig. Skal <word pos="pronoun" type="subject">du</word> til hovedbygningen <word pos="conjunction" function="coordinating">eller</word> til <word pos="noun" gender="common">biblioteket</word>? Der er to forskellige stoppesteder tæt på hinanden.<translation>Sí, por supuesto. ¿Vas al edificio principal o a la biblioteca? Hay dos paradas diferentes muy cerca una de otra.</translation></sentence>
+    </dialogue>
+    <dialogue id="3" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> skal til <word pos="noun" gender="common">biblioteket</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">jeg</word> har en aftale med en <word pos="noun" gender="common">kollega</word> klokken ti. <word pos="pronoun" type="subject">Jeg</word> har god tid endnu.<translation>Voy a la biblioteca porque tengo una cita con un colega a las diez. Todavía tengo tiempo suficiente.</translation></sentence>
+    </dialogue>
+    <dialogue id="4" speaker="B">
+      <sentence><word pos="conjunction" function="consecutive">Så</word> kan <word pos="pronoun" type="subject">du</word> tage <word pos="noun" gender="common">bus</word> fem. <word pos="pronoun" type="subject">Den</word> kører fra <word pos="noun" gender="common">pladsen</word> foran <word pos="noun" gender="common">stationen</word>, og turen tager cirka femten minutter.<translation>Entonces puedes tomar el autobús cinco. Sale de la plaza frente a la estación y el trayecto dura unos quince minutos.</translation></sentence>
+    </dialogue>
+    <dialogue id="5" speaker="A">
+      <sentence>Skal <word pos="pronoun" type="subject">jeg</word> gå lige ud herfra, <word pos="conjunction" function="coordinating">eller</word> ligger stoppestedet på <word pos="pronoun" type="subject">den</word> anden side af <word pos="noun" gender="common">stationen</word>?<translation>¿Debo seguir todo recto desde aquí o está la parada al otro lado de la estación?</translation></sentence>
+    </dialogue>
+    <dialogue id="6" speaker="B">
+      <sentence>Gå gennem hovedindgangen, drej til højre, og følg skiltene. <word pos="pronoun" type="subject">Du</word> kommer forbi en lille <word pos="noun" gender="common">café</word> på <word pos="noun" gender="common">hjørnet</word>.<translation>Pasa por la entrada principal, gira a la derecha y sigue las señales. Pasarás junto a una pequeña cafetería en la esquina.</translation></sentence>
+    </dialogue>
+    <dialogue id="7" speaker="A">
+      <sentence>Godt, <word pos="conjunction" function="consecutive">så</word> går <word pos="pronoun" type="subject">jeg</word> <word pos="pronoun" type="subject">den</word> <word pos="noun" gender="common">vej</word>. Skal <word pos="pronoun" type="subject">jeg</word> købe <word pos="noun" gender="common">billet</word>, før <word pos="pronoun" type="subject">jeg</word> går ind i bussen?<translation>Bien, entonces iré por ese camino. ¿Debo comprar el billete antes de subir al autobús?</translation></sentence>
+    </dialogue>
+    <dialogue id="8" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="subject">det</word> er bedst. <word pos="pronoun" type="subject">Du</word> kan købe <word pos="pronoun" type="subject">den</word> i automaten ved stoppestedet <word pos="conjunction" function="coordinating">eller</word> på <word pos="noun" gender="common">telefonen</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> har en <word pos="noun" gender="common">app</word>.<translation>Sí, es lo mejor. Puedes comprarlo en la máquina de la parada o en el teléfono si tienes una aplicación.</translation></sentence>
+    </dialogue>
+    <dialogue id="9" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> har et betalingskort, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> ved ikke, om automaten tager imod alle <word pos="noun" gender="neuter">kort</word>. Kan <word pos="pronoun" type="subject">du</word> vise <word pos="pronoun" type="object">mig</word> <word pos="pronoun" type="subject">den</word>?<translation>Tengo una tarjeta bancaria, pero no sé si la máquina acepta todas las tarjetas. ¿Puedes mostrármela?</translation></sentence>
+    </dialogue>
+    <dialogue id="10" speaker="B">
+      <sentence>Selvfølgelig. Vælg først <word pos="noun" gender="common">zonen</word> på <word pos="noun" gender="common">skærmen</word>, og tryk derefter på <word pos="pronoun" type="subject">den</word> <word pos="noun" gender="common">billet</word>, <word pos="pronoun" type="subject">du</word> har brug for.<translation>Por supuesto. Primero elige la zona en la pantalla y después pulsa el billete que necesitas.</translation></sentence>
+    </dialogue>
+    <dialogue id="11" speaker="A">
+      <sentence>Skal <word pos="pronoun" type="subject">jeg</word> vælge en <word pos="noun" gender="common">enkeltbillet</word> <word pos="conjunction" function="coordinating">eller</word> en <word pos="noun" gender="common">billet</word>, der gælder hele dagen? <word pos="pronoun" type="subject">Jeg</word> skal måske også tilbage senere.<translation>¿Debo elegir un billete sencillo o uno válido todo el día? Quizá también tenga que volver más tarde.</translation></sentence>
+    </dialogue>
+    <dialogue id="12" speaker="B">
+      <sentence><word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">du</word> kun skal frem og tilbage, er to enkeltbilletter ofte nok. Ellers kan en dagsbillet være billigere.<translation>Si solo necesitas ir y volver, dos billetes sencillos suelen ser suficientes. De lo contrario, un pase diario puede ser más barato.</translation></sentence>
+    </dialogue>
+    <dialogue id="13" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Jeg</word> tror, <word pos="pronoun" type="subject">jeg</word> tager to enkeltbilletter. Hvor kan <word pos="pronoun" type="subject">jeg</word> se, hvilken <word pos="noun" gender="common">bus</word> der kommer først?<translation>Creo que compraré dos billetes sencillos. ¿Dónde puedo ver qué autobús llega primero?</translation></sentence>
+    </dialogue>
+    <dialogue id="14" speaker="B">
+      <sentence>På <word pos="noun" gender="common">tavlen</word> står der både <word pos="noun" gender="neuter">linjenummer</word> og <word pos="noun" gender="neuter">tidspunkt</word>. <word pos="noun" gender="common">Bus</word> fem kommer om seks minutter, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">du</word> behøver ikke skynde <word pos="pronoun" type="object">dig</word>.<translation>En el panel aparecen tanto el número de línea como la hora. El autobús cinco llega en seis minutos, así que no necesitas apresurarte.</translation></sentence>
+    </dialogue>
+    <dialogue id="15" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> er godt. Kører <word pos="pronoun" type="subject">den</word> direkte til <word pos="noun" gender="common">biblioteket</word>, <word pos="conjunction" function="coordinating">eller</word> skal <word pos="pronoun" type="subject">jeg</word> skifte <word pos="noun" gender="common">bus</word> undervejs?<translation>Qué bien. ¿Va directamente a la biblioteca o tengo que cambiar de autobús durante el trayecto?</translation></sentence>
+    </dialogue>
+    <dialogue id="16" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Den</word> kører næsten direkte. <word pos="pronoun" type="subject">Du</word> skal stå af ved <word pos="noun" gender="common">torvet</word> og gå omkring tre minutter ad <word pos="pronoun" type="subject">den</word> brede <word pos="noun" gender="common">gade</word>.<translation>Va casi directamente. Debes bajarte en la plaza y caminar unos tres minutos por la calle ancha.</translation></sentence>
+    </dialogue>
+    <dialogue id="17" speaker="A">
+      <sentence>Hvordan ved <word pos="pronoun" type="subject">jeg</word>, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">jeg</word> er ved <word pos="pronoun" type="subject">det</word> rigtige <word pos="noun" gender="common">stoppested</word>? <word pos="pronoun" type="subject">Jeg</word> kender ikke <word pos="noun" gender="common">området</word> særlig godt endnu.<translation>¿Cómo sabré que estoy en la parada correcta? Todavía no conozco muy bien la zona.</translation></sentence>
+    </dialogue>
+    <dialogue id="18" speaker="B">
+      <sentence>Der er et stort <word pos="noun" gender="neuter">skilt</word> med bibliotekets <word pos="noun" gender="neuter">navn</word>. Desuden kan <word pos="pronoun" type="subject">du</word> se en <word pos="noun" gender="common">kirke</word> lige over for stoppestedet.<translation>Hay un cartel grande con el nombre de la biblioteca. Además, puedes ver una iglesia justo enfrente de la parada.</translation></sentence>
+    </dialogue>
+    <dialogue id="19" speaker="A">
+      <sentence>Skal <word pos="pronoun" type="subject">jeg</word> trykke på <word pos="noun" gender="common">knappen</word>, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">jeg</word> vil stå af, <word pos="conjunction" function="coordinating">eller</word> stopper bussen ved alle stoppesteder?<translation>¿Debo pulsar el botón cuando quiera bajarme o el autobús para en todas las paradas?</translation></sentence>
+    </dialogue>
+    <dialogue id="20" speaker="B">
+      <sentence>Tryk på <word pos="noun" gender="common">knappen</word> efter <word pos="noun" gender="common">torvet</word>. <word pos="conjunction" function="consecutive">Så</word> ved <word pos="noun" gender="common">chaufføren</word>, <word pos="conjunction" function="completive">at</word> nogen skal af, og bussen standser ved næste <word pos="noun" gender="common">stoppested</word>.<translation>Pulsa el botón después de la plaza. Así el conductor sabrá que alguien quiere bajar y el autobús parará en la siguiente parada.</translation></sentence>
+    </dialogue>
+    <dialogue id="21" speaker="A">
+      <sentence>Tak for hjælpen. <word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">jeg</word> tager <word pos="pronoun" type="subject">den</word> forkerte <word pos="noun" gender="common">bus</word>, kan <word pos="pronoun" type="subject">jeg</word> <word pos="conjunction" function="consecutive">så</word> bruge <word pos="pronoun" type="subject">den</word> samme <word pos="noun" gender="common">billet</word> igen?<translation>Gracias por la ayuda. Si tomo el autobús equivocado, ¿puedo usar el mismo billete otra vez?</translation></sentence>
+    </dialogue>
+    <dialogue id="22" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> afhænger af billettens tid og zone. Se på oplysningerne på <word pos="noun" gender="common">skærmen</word>, <word pos="conjunction" function="consecutive">så</word> kan <word pos="pronoun" type="subject">du</word> kontrollere, hvor længe <word pos="pronoun" type="subject">den</word> gælder.<translation>Depende del tiempo y la zona del billete. Mira la información en la pantalla y podrás comprobar cuánto tiempo es válido.</translation></sentence>
+    </dialogue>
+    <dialogue id="23" speaker="A">
+      <sentence>Nu forstår <word pos="pronoun" type="subject">jeg</word> <word pos="pronoun" type="subject">det</word>. <word pos="pronoun" type="subject">Jeg</word> går til stoppestedet, køber billetten og venter ved skiltet. Mange tak!<translation>Ahora lo entiendo. Iré a la parada, compraré el billete y esperaré junto a la señal. ¡Muchas gracias!</translation></sentence>
+    </dialogue>
+    <dialogue id="24" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> var <word pos="conjunction" function="consecutive">så</word> lidt. God tur, og held og lykke med <word pos="noun" gender="common">mødet</word>! <word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">du</word> bliver i tvivl, kan <word pos="pronoun" type="subject">du</word> spørge <word pos="noun" gender="common">chaufføren</word>.<translation>De nada. ¡Buen viaje y suerte con la reunión! Si tienes dudas, puedes preguntarle al conductor.</translation></sentence>
+    </dialogue>
+  </dialogues>
+</lesson>
