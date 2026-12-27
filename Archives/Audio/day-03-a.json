@@ -1,0 +1,62 @@
+{
+  "day": 3,
+  "session": "a",
+  "date": "2026-12-27",
+  "island_id": 3,
+  "title": "At finde vej og bruge offentlig transport",
+  "language": "da-DK",
+  "target_word_count": 363,
+  "actual_word_count": 442,
+  "level_note": "Begynderniveau med udvidede retningsangivelser, imperativ, ledsætninger med hvis, indtil, før og når samt nutid, perfektum og modalverber. Dialogen genbruger præsentations- og hverdagssprog fra de foregående danske lektioner.",
+  "audio_settings": {
+    "speaking_rate": 0.805,
+    "style_prompt": "Rolig og tydelig standarddansk oplæsning, moderat langsom rytme, naturlig intonation og korte pauser mellem replikkerne. Begge stemmer skal være lette at skelne og nemme at følge.",
+    "speaker_a_tone": "Høflig, nysgerrig og en smule usikker, men selvstændig.",
+    "speaker_b_tone": "Rolig, venlig, præcis og hjælpsom."
+  },
+  "new_words": [
+    {"word":"vej","translation":"camino; vía","freq_rank":11},
+    {"word":"kryds","translation":"cruce","freq_rank":420},
+    {"word":"dreje","translation":"girar","freq_rank":500},
+    {"word":"stoppested","translation":"parada","freq_rank":650},
+    {"word":"bus","translation":"autobús","freq_rank":180},
+    {"word":"billet","translation":"billete","freq_rank":300},
+    {"word":"automat","translation":"máquina expendedora","freq_rank":700},
+    {"word":"chauffør","translation":"conductor","freq_rank":800},
+    {"word":"cykelsti","translation":"carril bici","freq_rank":1400},
+    {"word":"bro","translation":"puente","freq_rank":350},
+    {"word":"skilt","translation":"señal; cartel","freq_rank":250},
+    {"word":"indgang","translation":"entrada","freq_rank":500}
+  ],
+  "bailout_phrases": [
+    {"target":"Kan du vise mig vej?","es":"¿Puedes indicarme el camino?"},
+    {"target":"Hvilket stoppested skal jeg bruge?","es":"¿Qué parada debo usar?"},
+    {"target":"Jeg er stået af det forkerte sted.","es":"Me he bajado en el lugar equivocado."}
+  ],
+  "dialogue": [
+    {"id":1,"speaker":"A","target":"Undskyld, kan du hjælpe mig? Jeg skal til universitetet, men jeg kender ikke vejen fra stationen.","es":"Disculpa, ¿puedes ayudarme? Tengo que ir a la universidad, pero no conozco el camino desde la estación.","note":"","cloze_word":"hjælpe"},
+    {"id":2,"speaker":"B","target":"Ja, selvfølgelig. Går du, eller vil du hellere tage bussen? Det afhænger lidt af, hvor meget tid du har.","es":"Sí, por supuesto. ¿Vas caminando o prefieres tomar el autobús? Depende un poco de cuánto tiempo tengas.","note":"","cloze_word":"bussen"},
+    {"id":3,"speaker":"A","target":"Jeg har omkring fyrre minutter, så jeg kan godt gå, hvis vejen ikke er alt for lang.","es":"Tengo unos cuarenta minutos, así que puedo caminar si el camino no es demasiado largo.","note":"","cloze_word":"gå"},
+    {"id":4,"speaker":"B","target":"Så gå lige ud ad denne gade, indtil du kommer til det store kryds ved banken.","es":"Entonces sigue todo recto por esta calle hasta llegar al gran cruce junto al banco.","note":"","cloze_word":"kryds"},
+    {"id":5,"speaker":"A","target":"Skal jeg dreje til højre eller til venstre dér? Jeg vil helst undgå at gå forkert.","es":"¿Debo girar a la derecha o a la izquierda allí? Preferiría no equivocarme de camino.","note":"","cloze_word":"dreje"},
+    {"id":6,"speaker":"B","target":"Drej til venstre ved banken, og fortsæt forbi apoteket. Du vil se et busstoppested på den anden side.","es":"Gira a la izquierda junto al banco y continúa pasando la farmacia. Verás una parada de autobús al otro lado.","note":"","cloze_word":"fortsæt"},
+    {"id":7,"speaker":"A","target":"Er det stoppested nummer to, eller skal jeg vente ved det første? Der står flere busser på skiltet.","es":"¿Es la parada número dos o debo esperar en la primera? En el cartel aparecen varios autobuses.","note":"","cloze_word":"stoppested"},
+    {"id":8,"speaker":"B","target":"Tag bus fem, hvis den kommer først. Den kører direkte til universitetet, men bus tolv standser også i nærheden.","es":"Toma el autobús cinco si llega primero. Va directamente a la universidad, pero el doce también para cerca.","note":"","cloze_word":"direkte"},
+    {"id":9,"speaker":"A","target":"Hvor lang tid tager turen med bus? Jeg skal være der før klokken ti, fordi mødet begynder præcis.","es":"¿Cuánto dura el trayecto en autobús? Tengo que estar allí antes de las diez porque la reunión empieza puntualmente.","note":"","cloze_word":"turen"},
+    {"id":10,"speaker":"B","target":"Normalt tager det femten minutter, men trafikken kan være tæt om morgenen. I dag ser vejene heldigvis rolige ud.","es":"Normalmente tarda quince minutos, pero el tráfico puede ser denso por la mañana. Hoy, por suerte, las calles parecen tranquilas.","note":"","cloze_word":"trafikken"},
+    {"id":11,"speaker":"A","target":"Hvor køber jeg en billet? Kan jeg betale med kort i bussen, eller skal jeg bruge en automat?","es":"¿Dónde compro un billete? ¿Puedo pagar con tarjeta en el autobús o tengo que usar una máquina?","note":"","cloze_word":"billet"},
+    {"id":12,"speaker":"B","target":"Du kan købe billetten i appen eller ved automaten på stoppestedet. Det er ofte hurtigere at bruge appen.","es":"Puedes comprar el billete en la aplicación o en la máquina de la parada. A menudo es más rápido usar la aplicación.","note":"","cloze_word":"appen"},
+    {"id":13,"speaker":"A","target":"Godt. Jeg har allerede appen, men jeg har ikke brugt den her før. Kan du vise mig, hvor jeg skal trykke?","es":"Bien. Ya tengo la aplicación, pero nunca la he usado aquí. ¿Puedes mostrarme dónde debo pulsar?","note":"","cloze_word":"hjælpe"},
+    {"id":14,"speaker":"B","target":"Vælg enkeltbillet, skriv universitetets navn, og kontrollér zonen, før du betaler. Så får du billetten på telefonen.","es":"Elige billete sencillo, escribe el nombre de la universidad y comprueba la zona antes de pagar. Así recibirás el billete en el teléfono.","note":"","cloze_word":"bussen"},
+    {"id":15,"speaker":"A","target":"Og hvis jeg tager den forkerte bus, hvor skal jeg så stå af? Jeg vil gerne vide, hvad jeg skal gøre.","es":"Y si tomo el autobús equivocado, ¿dónde debo bajar entonces? Me gustaría saber qué tengo que hacer.","note":"","cloze_word":"gå"},
+    {"id":16,"speaker":"B","target":"Spørg chaufføren, før du sætter dig. Hvis du kommer for langt, kan du stå af ved næste stoppested og tage bussen tilbage.","es":"Pregúntale al conductor antes de sentarte. Si te pasas, puedes bajar en la siguiente parada y tomar el autobús de regreso.","note":"","cloze_word":"kryds"},
+    {"id":17,"speaker":"A","target":"Det giver mening. Er der også en cykelsti hele vejen? Jeg har set mange mennesker cykle gennem byen.","es":"Tiene sentido. ¿También hay un carril bici durante todo el trayecto? He visto a muchas personas ir en bicicleta por la ciudad.","note":"","cloze_word":"dreje"},
+    {"id":18,"speaker":"B","target":"Ja, cykelstien følger hovedvejen næsten hele vejen. Pas dog på ved krydset, hvor cykler og biler mødes.","es":"Sí, el carril bici sigue la avenida principal casi todo el camino. Pero ten cuidado en el cruce donde se encuentran bicicletas y coches.","note":"","cloze_word":"fortsæt"},
+    {"id":19,"speaker":"A","target":"Tak for advarslen. Jeg går i dag, fordi jeg gerne vil lære området bedre at kende og se byen.","es":"Gracias por la advertencia. Hoy iré caminando porque quiero conocer mejor la zona y ver la ciudad.","note":"","cloze_word":"stoppested"},
+    {"id":20,"speaker":"B","target":"Det er en god idé. Når du har passeret biblioteket, skal du gå over broen og følge skiltene mod campus.","es":"Es buena idea. Cuando hayas pasado la biblioteca, cruza el puente y sigue las señales hacia el campus.","note":"","cloze_word":"direkte"},
+    {"id":21,"speaker":"A","target":"Hvor langt er der fra broen til hovedindgangen? Og ligger der en café i nærheden, hvis jeg får tid?","es":"¿Qué distancia hay desde el puente hasta la entrada principal? ¿Y hay una cafetería cerca por si tengo tiempo?","note":"","cloze_word":"turen"},
+    {"id":22,"speaker":"B","target":"Der er kun fem minutters gang. Caféen ligger bag den store bygning, lige ved pladsen foran biblioteket.","es":"Solo hay cinco minutos a pie. La cafetería está detrás del edificio grande, junto a la plaza frente a la biblioteca.","note":"","cloze_word":"trafikken"},
+    {"id":23,"speaker":"A","target":"Perfekt. Jeg tager et billede af kortet, så jeg kan finde tilbage senere. Mange tak for din hjælp.","es":"Perfecto. Haré una foto del mapa para poder encontrar el camino de vuelta más tarde. Muchas gracias por tu ayuda.","note":"","cloze_word":"billet"},
+    {"id":24,"speaker":"B","target":"Det var så lidt. God tur, og hvis du bliver i tvivl, så spørg en anden eller se på skiltene igen.","es":"No hay de qué. Buen viaje, y si tienes dudas, pregunta a alguien o vuelve a mirar las señales.","note":"","cloze_word":"appen"}
+  ]
+}
