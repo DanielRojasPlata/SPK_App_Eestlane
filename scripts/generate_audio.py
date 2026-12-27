@@ -65,12 +65,16 @@ def pcm_to_wav(audio_data: bytes, mime_type: str) -> bytes:
     )
     return header + audio_data
 
-
 def synthesize_batch(client: genai.Client, texts: list[str], voice_name: str, style: str, out_wav: Path):
-    """Sintetiza todas las frases de un hablante en UNA sola llamada a Gemini TTS."""
-    # Usamos varias pausas seguidas para facilitar el corte exacto entre turnos
-    separator = " <short pause> <short pause> <short pause> "
+    """Sintetiza todas las frases de un hablante en UNA sola llamada con pausas largas entre turnos."""
+    separator = "\n\n... ... ...\n\n"
     full_text = separator.join(texts)
+
+    batch_style = (
+        f"{style} "
+        "Read each paragraph as an independent line. "
+        "Make a very long, clear 2-second complete silence between paragraphs."
+    )
 
     contents = [
         types.Content(
@@ -78,7 +82,7 @@ def synthesize_batch(client: genai.Client, texts: list[str], voice_name: str, st
             parts=[
                 types.Part(
                     text=full_text,
-                    speech_metadata=types.SpeechMetadata(style=f"Style: {style}"),
+                    speech_metadata=types.SpeechMetadata(style=f"Style: {batch_style}"),
                 )
             ],
         )
@@ -119,30 +123,17 @@ def synthesize_batch(client: genai.Client, texts: list[str], voice_name: str, st
 
 
 def split_wav_by_silence(wav_path: Path, expected_count: int, out_dir: Path, prefix: str) -> list[Path]:
-    """Detecta silencios largos con ffmpeg para separar cada frase del lote."""
+    """Detecta pausas largas (>= 1.1s) para separar cada turno sin cortar dentro de una frase."""
     if expected_count <= 1:
         return [wav_path]
 
-    # Buscar pausas >= 0.7s (ajustable según la pausa del modelo)
-    result = subprocess.run(
-        [
-            "ffmpeg", "-i", str(wav_path),
-            "-af", "silencedetect=noise=-35dB:d=0.7",
-            "-f", "null", "-",
-        ],
-        capture_output=True,
-        text=True,
-    )
-    starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", result.stderr)]
-    ends = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", result.stderr)]
-    silences = [(s, e) for s, e in zip(starts, ends)]
-
-    # Si detecta menos cortes que frases esperadas, baja el umbral de duración a 0.45s
-    if len(silences) < expected_count - 1:
+    silences = []
+    # Intenta primero con pausas largas (>= 1.1s) y va bajando solo si hace falta
+    for min_dur in (1.1, 0.85, 0.65, 0.45):
         result = subprocess.run(
             [
                 "ffmpeg", "-i", str(wav_path),
-                "-af", "silencedetect=noise=-32dB:d=0.45",
+                "-af", f"silencedetect=noise=-38dB:d={min_dur}",
                 "-f", "null", "-",
             ],
             capture_output=True,
@@ -150,16 +141,19 @@ def split_wav_by_silence(wav_path: Path, expected_count: int, out_dir: Path, pre
         )
         starts = [float(x) for x in re.findall(r"silence_start: ([0-9.]+)", result.stderr)]
         ends = [float(x) for x in re.findall(r"silence_end: ([0-9.]+)", result.stderr)]
-        silences = [(s, e) for s, e in zip(starts, ends)]
+        silences = [(s, e) for s, e in zip(starts, ends) if s > 0.2]  # ignora silencio inicial
+        if len(silences) >= expected_count - 1:
+            print(f"  -> [{prefix}] {len(silences)} pausas detectadas con umbral d={min_dur}s (esperadas: {expected_count - 1})")
+            break
 
     if len(silences) < expected_count - 1:
+        print(f"  -> [{prefix}] Solo se detectaron {len(silences)} pausas (esperadas: {expected_count - 1})")
         return []
 
     # Elige los (expected_count - 1) silencios más largos como puntos de corte
     top_silences = sorted(silences, key=lambda x: (x[1] - x[0]), reverse=True)[: expected_count - 1]
     cut_points = sorted([(s + e) / 2.0 for s, e in top_silences])
 
-    # Obtener duración total
     dur_res = subprocess.run(
         [
             "ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -190,7 +184,6 @@ def split_wav_by_silence(wav_path: Path, expected_count: int, out_dir: Path, pre
         )
         segments.append(seg_path)
     return segments
-
 
 def convert_to_mp3(input_wav: Path, output_mp3: Path, speaking_rate: float):
     rate = max(0.5, min(1.5, float(speaking_rate)))
