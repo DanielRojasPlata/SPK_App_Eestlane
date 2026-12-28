@@ -1,0 +1,255 @@
+{
+  "day": 4,
+  "session": "a",
+  "date": "2026-12-28",
+  "island_id": 4,
+  "title": "At købe tøj og sammenligne priser",
+  "language": "da-DK",
+  "target_word_count": 399,
+  "actual_word_count": 440,
+  "level_note": "Begynderniveau med udvidet ordforråd om tøj, størrelser, priser og betaling. Dialogen genbruger præsentations-, transport- og hverdagssprog fra tidligere danske lektioner og tilføjer sammenligninger, betingelsessætninger, modalverber og perfektum.",
+  "audio_settings": {
+    "speaking_rate": 0.81,
+    "style_prompt": "Rolig og tydelig standarddansk oplæsning med moderat langsom rytme, naturlig intonation og korte pauser mellem replikkerne. Hold vokalerne tydelige og skeln klart mellem de to stemmer.",
+    "speaker_a_tone": "Høflig, nysgerrig og eftertænksom; taler roligt og stiller præcise spørgsmål.",
+    "speaker_b_tone": "Venlig, tålmodig og saglig; giver korte, tydelige forklaringer."
+  },
+  "new_words": [
+    {
+      "word": "jakke",
+      "translation": "chaqueta",
+      "freq_rank": 420
+    },
+    {
+      "word": "størrelse",
+      "translation": "talla; tamaño",
+      "freq_rank": 260
+    },
+    {
+      "word": "prøverum",
+      "translation": "probador",
+      "freq_rank": 1800
+    },
+    {
+      "word": "ærme",
+      "translation": "manga",
+      "freq_rank": 1600
+    },
+    {
+      "word": "materiale",
+      "translation": "material",
+      "freq_rank": 500
+    },
+    {
+      "word": "vandafvisende",
+      "translation": "resistente al agua",
+      "freq_rank": 3500
+    },
+    {
+      "word": "rabat",
+      "translation": "descuento",
+      "freq_rank": 650
+    },
+    {
+      "word": "kontanter",
+      "translation": "efectivo",
+      "freq_rank": 900
+    },
+    {
+      "word": "terminal",
+      "translation": "terminal de pago",
+      "freq_rank": 1200
+    },
+    {
+      "word": "kvittering",
+      "translation": "recibo",
+      "freq_rank": 750
+    },
+    {
+      "word": "bytte",
+      "translation": "cambiar; intercambiar",
+      "freq_rank": 300
+    },
+    {
+      "word": "mærke",
+      "translation": "etiqueta; marca",
+      "freq_rank": 450
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Hvilken størrelse vil du anbefale?",
+      "es": "¿Qué talla me recomendarías?"
+    },
+    {
+      "target": "Kan jeg prøve den i en anden farve?",
+      "es": "¿Puedo probármela en otro color?"
+    },
+    {
+      "target": "Kan jeg få en kvittering, tak?",
+      "es": "¿Me puede dar un recibo, por favor?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Godmorgen. Jeg leder efter en varm jakke, fordi vejret er blevet koldere, og min gamle jakke er ikke længere god nok.",
+      "es": "Buenos días. Busco una chaqueta abrigada porque el tiempo se ha vuelto más frío y mi chaqueta vieja ya no es suficiente.",
+      "note": "",
+      "cloze_word": "jakke"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Selvfølgelig. Velkommen til butikken. Leder du efter en bestemt farve, eller er det vigtigste, at jakken er varm og behagelig?",
+      "es": "Por supuesto. Bienvenida a la tienda. ¿Buscas un color concreto o lo más importante es que la chaqueta sea abrigada y cómoda?",
+      "note": "",
+      "cloze_word": "butikken"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Jeg vil helst have en mørk blå eller grå jakke. Den skal kunne bruges både på vej til universitetet og i weekenden.",
+      "es": "Preferiría una chaqueta azul oscuro o gris. Debe poder usarse tanto de camino a la universidad como durante el fin de semana.",
+      "note": "",
+      "cloze_word": "universitetet"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Så vil jeg vise dig nogle modeller herovre. Denne jakke er let, men den holder godt på varmen, selv når det blæser.",
+      "es": "Entonces voy a mostrarte algunos modelos aquí. Esta chaqueta es ligera, pero conserva bien el calor incluso cuando hace viento.",
+      "note": "",
+      "cloze_word": "modeller"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Den ser fin ud. Hvad koster den, og findes den også i en lidt større størrelse? Jeg vil gerne have plads til en trøje under den.",
+      "es": "Se ve bien. ¿Cuánto cuesta y también existe en una talla un poco más grande? Me gustaría tener espacio para llevar un jersey debajo.",
+      "note": "",
+      "cloze_word": "størrelse"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Den koster otte hundrede kroner. Vi har den i medium og large, og du kan prøve begge størrelser i prøverummet til højre.",
+      "es": "Cuesta ochocientas coronas. La tenemos en mediana y grande, y puedes probar ambas tallas en el probador de la derecha.",
+      "note": "",
+      "cloze_word": "prøverummet"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Jeg prøver først den store. Hvor ligger prøverummet helt præcist? Jeg har ikke været i denne butik før.",
+      "es": "Primero probaré la grande. ¿Dónde está exactamente el probador? No he estado antes en esta tienda.",
+      "note": "",
+      "cloze_word": "prøverummet"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Det ligger lige bag kassen, ved siden af spejlet. Du kan tage jakken med derind, og jeg finder en anden farve, hvis du ønsker det.",
+      "es": "Está justo detrás de la caja, al lado del espejo. Puedes llevar la chaqueta allí y buscaré otro color si lo deseas.",
+      "note": "",
+      "cloze_word": "kassen"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Tak. Den store passer bedre, men ærmerne er måske lidt lange. Har I den samme model i medium, så jeg kan sammenligne?",
+      "es": "Gracias. La grande me queda mejor, pero quizá las mangas son un poco largas. ¿Tenéis el mismo modelo en mediana para que pueda comparar?",
+      "note": "",
+      "cloze_word": "ærmerne"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Ja, her er medium. Prøv den også, før du beslutter dig. Det er vigtigt, at du kan bevæge armene frit, når du cykler eller går.",
+      "es": "Sí, aquí está la mediana. Pruébatela también antes de decidir. Es importante que puedas mover los brazos libremente cuando vas en bicicleta o caminando.",
+      "note": "",
+      "cloze_word": "armene"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Medium sidder bedre omkring skuldrene. Er materialet vandtæt, eller skal jeg bruge en paraply, hvis det regner meget?",
+      "es": "La mediana queda mejor en los hombros. ¿El material es impermeable o tengo que usar un paraguas si llueve mucho?",
+      "note": "",
+      "cloze_word": "materialet"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Den er vandafvisende, men ikke helt vandtæt. Hvis du ofte cykler i kraftig regn, vil jeg anbefale en regnjakke ovenpå.",
+      "es": "Es resistente al agua, pero no completamente impermeable. Si sueles ir en bicicleta cuando llueve fuerte, te recomendaría llevar encima una chaqueta impermeable.",
+      "note": "",
+      "cloze_word": "regnjakke"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Det giver mening. Jeg tager normalt bussen, men jeg går også meget, så denne model passer nok til min hverdag.",
+      "es": "Tiene sentido. Normalmente tomo el autobús, pero también camino mucho, así que este modelo probablemente se adapta a mi vida diaria.",
+      "note": "",
+      "cloze_word": "hverdag"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Så tror jeg, at medium er det bedste valg. Der er også tyve procents rabat på modellen i dag, så prisen bliver seks hundrede og fyrre kroner.",
+      "es": "Entonces creo que la mediana es la mejor opción. Además, hoy hay un veinte por ciento de descuento en el modelo, así que el precio queda en seiscientas cuarenta coronas.",
+      "note": "",
+      "cloze_word": "rabat"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Det er en god pris. Kan jeg betale med kort, eller tager I også imod kontanter? Jeg har begge dele med mig.",
+      "es": "Es un buen precio. ¿Puedo pagar con tarjeta o también aceptáis efectivo? Llevo ambas cosas conmigo.",
+      "note": "",
+      "cloze_word": "kontanter"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Du kan betale med kort, kontanter eller telefon. Hvis du bruger kortet, skal du bare holde det hen til terminalen, når beløbet vises.",
+      "es": "Puedes pagar con tarjeta, efectivo o teléfono. Si usas la tarjeta, solo tienes que acercarla al terminal cuando aparezca el importe.",
+      "note": "",
+      "cloze_word": "terminalen"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Fint. Kan jeg få en kvittering, og hvor længe kan jeg bytte jakken, hvis jeg senere opdager, at størrelsen ikke passer?",
+      "es": "Bien. ¿Puedo recibir un recibo y durante cuánto tiempo puedo cambiar la chaqueta si después descubro que la talla no me queda bien?",
+      "note": "",
+      "cloze_word": "kvittering"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. Du har tredive dage til at bytte den, hvis du gemmer kvitteringen og lader mærkerne sidde på jakken.",
+      "es": "Sí, por supuesto. Tienes treinta días para cambiarla si guardas el recibo y dejas las etiquetas puestas en la chaqueta.",
+      "note": "",
+      "cloze_word": "mærkerne"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Så køber jeg den i medium. Jeg vil gerne have kvitteringen på papir, for det er lettere for mig at finde den senere.",
+      "es": "Entonces la compro en mediana. Quisiera el recibo en papel porque me resulta más fácil encontrarlo después.",
+      "note": "",
+      "cloze_word": "papir"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Det ordner jeg. Her er din pose og kvittering. Tak for besøget, og kom endelig igen, hvis du får brug for noget andet.",
+      "es": "Me encargo. Aquí tienes tu bolsa y el recibo. Gracias por venir y vuelve cuando quieras si necesitas cualquier otra cosa.",
+      "note": "",
+      "cloze_word": "pose"
+    }
+  ]
+}
