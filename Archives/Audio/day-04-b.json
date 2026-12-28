@@ -1,0 +1,265 @@
+{
+  "day": 4,
+  "session": "b",
+  "date": "2026-12-28",
+  "island_id": 4,
+  "title": "At vælge sko til arbejde og regnvejr",
+  "language": "da-DK",
+  "target_word_count": 399,
+  "actual_word_count": 426,
+  "level_note": "Begynderniveau med udvidelse af ordforrådet om indkøb, fodtøj, størrelser, betaling og bytte. Genbruger hyppige spørgsmål, modalverber, priser og høflige formuleringer fra tidligere øer samt sammenligninger, betingelser og ledsætninger.",
+  "audio_settings": {
+    "speaking_rate": 0.81,
+    "style_prompt": "Rolig og tydelig standarddansk oplæsning. Hold et langsomt, jævnt tempo med naturlig intonation og korte pauser mellem replikkerne. Udtal endelser klart, og gør de to stemmer lette at skelne.",
+    "speaker_a_tone": "Høflig, nysgerrig og overvejende sikker; stiller konkrete spørgsmål og sammenligner muligheder.",
+    "speaker_b_tone": "Venlig, tålmodig og saglig; forklarer butikkens muligheder i korte, tydelige sætninger."
+  },
+  "new_words": [
+    {
+      "word": "sål",
+      "translation": "suela",
+      "freq_rank": 0
+    },
+    {
+      "word": "vandtæt",
+      "translation": "impermeable",
+      "freq_rank": 0
+    },
+    {
+      "word": "prøverum",
+      "translation": "probador",
+      "freq_rank": 0
+    },
+    {
+      "word": "rabat",
+      "translation": "descuento",
+      "freq_rank": 0
+    },
+    {
+      "word": "kvittering",
+      "translation": "recibo",
+      "freq_rank": 0
+    },
+    {
+      "word": "terminal",
+      "translation": "terminal de pago",
+      "freq_rank": 0
+    },
+    {
+      "word": "bytte",
+      "translation": "cambiar",
+      "freq_rank": 0
+    },
+    {
+      "word": "mærke",
+      "translation": "etiqueta",
+      "freq_rank": 0
+    },
+    {
+      "word": "æske",
+      "translation": "caja",
+      "freq_rank": 0
+    },
+    {
+      "word": "gåtur",
+      "translation": "paseo",
+      "freq_rank": 0
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Har I dem i en anden størrelse?",
+      "es": "¿Los tienen en otra talla?"
+    },
+    {
+      "target": "Må jeg prøve dem?",
+      "es": "¿Puedo probármelos?"
+    },
+    {
+      "target": "Kan jeg betale med kort?",
+      "es": "¿Puedo pagar con tarjeta?"
+    },
+    {
+      "target": "Kan jeg bytte dem senere?",
+      "es": "¿Puedo cambiarlos más adelante?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Goddag. Jeg leder efter et par gode sko, fordi jeg går meget til arbejde, og mine gamle sko er blevet våde flere gange.",
+      "es": "Buenos días. Busco un buen par de zapatos porque camino mucho al trabajo y mis zapatos viejos se han mojado varias veces.",
+      "note": "Explica la necesidad y el motivo.",
+      "cloze_word": "sko"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Velkommen. Vil du helst have almindelige sko eller noget mere vandtæt? Vi har flere modeller, som passer til regnvejr.",
+      "es": "Bienvenida. ¿Prefieres zapatos normales o algo más impermeable? Tenemos varios modelos adecuados para la lluvia.",
+      "note": "Pregunta de preferencia.",
+      "cloze_word": "vandtæt"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Jeg vil gerne have noget enkelt og behageligt. Farven er ikke så vigtig, men de skal passe til både arbejde og fritid.",
+      "es": "Me gustaría algo sencillo y cómodo. El color no es tan importante, pero deben servir tanto para el trabajo como para el tiempo libre.",
+      "note": "Preferencia y uso doble.",
+      "cloze_word": "behageligt"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Så vil jeg vise dig disse sorte sko. De er lette, har en blød sål og koster seks hundrede kroner.",
+      "es": "Entonces voy a mostrarte estos zapatos negros. Son ligeros, tienen una suela blanda y cuestan seiscientas coronas.",
+      "note": "Presentación de producto y precio.",
+      "cloze_word": "sål"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Det lyder rimeligt. Har I dem også i brun, og findes der en større størrelse? Jeg bruger normalt størrelse niogtredive.",
+      "es": "Suena razonable. ¿También los tienen en marrón y hay una talla más grande? Normalmente uso la talla treinta y nueve.",
+      "note": "Consulta de color y talla.",
+      "cloze_word": "størrelse"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Ja, vi har både sorte og brune. Jeg kan hente størrelse fyrre, så du kan sammenligne dem og se, hvilke der sidder bedst.",
+      "es": "Sí, tenemos tanto negros como marrones. Puedo traer la talla cuarenta para que compares y veas cuáles te quedan mejor.",
+      "note": "Oferta y finalidad.",
+      "cloze_word": "sammenligne"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Det må du gerne. Hvor er prøverummet? Jeg vil gerne gå lidt rundt, før jeg beslutter mig.",
+      "es": "Sí, por favor. ¿Dónde está el probador? Me gustaría caminar un poco antes de decidirme.",
+      "note": "Petición y prueba.",
+      "cloze_word": "prøverummet"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Prøverummet ligger bag kassen. Du kan tage begge par med derind, og jeg kommer tilbage om et øjeblik.",
+      "es": "El probador está detrás de la caja. Puedes llevarte ambos pares allí y volveré dentro de un momento.",
+      "note": "Indicación de ubicación.",
+      "cloze_word": "kassen"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Tak. De sorte er pæne, men de brune føles lidt bedre. Er sålen stærk nok til lange gåture?",
+      "es": "Gracias. Los negros son bonitos, pero los marrones se sienten un poco mejor. ¿La suela es suficientemente resistente para caminatas largas?",
+      "note": "Comparación y pregunta abierta.",
+      "cloze_word": "gåture"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Ja, den er lavet til daglig brug. Hvis du går meget, vil jeg anbefale den brune model, fordi den støtter foden godt.",
+      "es": "Sí, está hecha para el uso diario. Si caminas mucho, recomendaría el modelo marrón porque sostiene bien el pie.",
+      "note": "Condicional y recomendación.",
+      "cloze_word": "anbefale"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Godt. Er der nogen rabat i dag, eller er prisen den samme for alle farver?",
+      "es": "Bien. ¿Hay algún descuento hoy o el precio es el mismo para todos los colores?",
+      "note": "Pregunta sobre descuento.",
+      "cloze_word": "rabat"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "I dag får du ti procent rabat, hvis du køber to par. Hvis du kun køber ét par, koster de stadig seks hundrede kroner.",
+      "es": "Hoy obtienes un diez por ciento de descuento si compras dos pares. Si compras solo un par, siguen costando seiscientas coronas.",
+      "note": "Condicional y contraste.",
+      "cloze_word": "procent"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Jeg behøver kun ét par. Kan jeg betale med kort, og får jeg en kvittering på papir?",
+      "es": "Solo necesito un par. ¿Puedo pagar con tarjeta y recibir un recibo en papel?",
+      "note": "Pago y recibo.",
+      "cloze_word": "kvittering"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. Du kan betale ved terminalen her. Vil du også have kvitteringen sendt til din e-mail?",
+      "es": "Sí, por supuesto. Puedes pagar en la terminal de aquí. ¿También quieres que te enviemos el recibo por correo electrónico?",
+      "note": "Opciones de pago y envío.",
+      "cloze_word": "terminalen"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Nej tak, papir er fint. Men hvad gør jeg, hvis skoene ikke passer, når jeg har brugt dem derhjemme?",
+      "es": "No, gracias, el papel está bien. Pero ¿qué hago si los zapatos no me quedan bien cuando los haya probado en casa?",
+      "note": "Pregunta indirecta y condicional.",
+      "cloze_word": "passer"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Du kan bytte dem inden for tredive dage, så længe de ikke er brugt udenfor, og du har kvitteringen med.",
+      "es": "Puedes cambiarlos dentro de treinta días, siempre que no se hayan usado fuera y tengas el recibo contigo.",
+      "note": "Condición y política de cambio.",
+      "cloze_word": "bytte"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Det er godt at vide. Skal jeg beholde mærket på skoene, hvis jeg måske vil bytte dem senere?",
+      "es": "Es bueno saberlo. ¿Debo conservar la etiqueta de los zapatos si quizá quiero cambiarlos más adelante?",
+      "note": "Pregunta sobre procedimiento.",
+      "cloze_word": "mærket"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Ja, behold mærket og æsken. Så er det lettere for os at finde den rigtige model, hvis du kommer tilbage.",
+      "es": "Sí, conserva la etiqueta y la caja. Así nos resultará más fácil encontrar el modelo correcto si vuelves.",
+      "note": "Imperativo y consecuencia.",
+      "cloze_word": "æsken"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Fint. Jeg tager de brune i størrelse fyrre. De føles gode, og jeg tror, de passer til min hverdag.",
+      "es": "Perfecto. Me llevo los marrones en la talla cuarenta. Se sienten bien y creo que se adaptan a mi vida cotidiana.",
+      "note": "Decisión de compra.",
+      "cloze_word": "hverdag"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Det lyder som et godt valg. Jeg lægger dem i en pose. Her er din kvittering, og tak for besøget.",
+      "es": "Parece una buena elección. Los pondré en una bolsa. Aquí tienes tu recibo y gracias por la visita.",
+      "note": "Cierre de transacción.",
+      "cloze_word": "pose"
+    },
+    {
+      "id": 21,
+      "speaker": "A",
+      "target": "Mange tak for hjælpen. Jeg kommer måske tilbage, hvis jeg får brug for et andet par til vinteren.",
+      "es": "Muchas gracias por la ayuda. Quizá vuelva si necesito otro par para el invierno.",
+      "note": "Despedida y posibilidad futura.",
+      "cloze_word": "vinteren"
+    },
+    {
+      "id": 22,
+      "speaker": "B",
+      "target": "Det er du meget velkommen til. God dag, og pas godt på dig selv på vej hjem!",
+      "es": "Serás muy bienvenida. ¡Que tengas un buen día y cuídate mucho de camino a casa!",
+      "note": "Despedida cordial.",
+      "cloze_word": "hjem"
+    }
+  ]
+}
