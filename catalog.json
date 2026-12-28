@@ -50,6 +50,19 @@
       "word_count": 440,
       "lesson_url": "Archives/Audio/day-04-a.json",
       "audio_url": "Lessons/day-04-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-04-a.xml"
+    },
+    {
+      "id": "day-04-b",
+      "day": 4,
+      "session": "b",
+      "date": "2026-12-28",
+      "island_id": 4,
+      "title": "At vælge sko til arbejde og regnvejr",
+      "language": "da-DK",
+      "word_count": 426,
+      "lesson_url": "Archives/Audio/day-04-b.json",
+      "audio_url": "Lessons/day-04-b.mp3",
       "transcript_url": null
     }
   ]
