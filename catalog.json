@@ -37,6 +37,19 @@
       "word_count": 422,
       "lesson_url": "Archives/Audio/day-03-b.json",
       "audio_url": "Lessons/day-03-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-03-b.xml"
+    },
+    {
+      "id": "day-04-a",
+      "day": 4,
+      "session": "a",
+      "date": "2026-12-28",
+      "island_id": 4,
+      "title": "At købe tøj og sammenligne priser",
+      "language": "da-DK",
+      "word_count": 440,
+      "lesson_url": "Archives/Audio/day-04-a.json",
+      "audio_url": "Lessons/day-04-a.mp3",
       "transcript_url": null
     }
   ]
