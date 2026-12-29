@@ -76,6 +76,19 @@
       "word_count": 442,
       "lesson_url": "Archives/Audio/day-05-a.json",
       "audio_url": "Lessons/day-05-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-05-a.xml"
+    },
+    {
+      "id": "day-05-b",
+      "day": 5,
+      "session": "b",
+      "date": "2026-12-29",
+      "island_id": 5,
+      "title": "At koordinere en projektgruppe og gøre rapporten færdig",
+      "language": "da-DK",
+      "word_count": 477,
+      "lesson_url": "Archives/Audio/day-05-b.json",
+      "audio_url": "Lessons/day-05-b.mp3",
       "transcript_url": null
     }
   ]
