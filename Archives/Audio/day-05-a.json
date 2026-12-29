@@ -1,0 +1,255 @@
+{
+  "day": 5,
+  "session": "a",
+  "date": "2026-12-29",
+  "island_id": 5,
+  "title": "Arbejdsdagen og planlægningen af et fælles projekt",
+  "language": "da-DK",
+  "target_word_count": 439,
+  "actual_word_count": 442,
+  "level_note": "Begynderniveau med gradvist udvidede ledsætninger, tidsudtryk, modalverber, datid og fremtid. Dialogen genbruger almindelige danske pronominer, konjunktioner og hverdagsstrukturer fra de foregående lektioner og udvider ordforrådet med arbejde, undervisning og projektplanlægning.",
+  "audio_settings": {
+    "speaking_rate": 0.82,
+    "style_prompt": "Rolig, tydelig rigsdansk oplæsning i et jævnt tempo. Korte naturlige pauser mellem replikkerne, tydelige vokaler og klar forskel mellem stemmerne.",
+    "speaker_a_tone": "Kollegial, undersøgende og rolig; stiller åbne spørgsmål og taler i et moderat tempo.",
+    "speaker_b_tone": "Venlig, struktureret og hjælpsom; svarer tydeligt med en rolig, naturlig intonation."
+  },
+  "new_words": [
+    {
+      "word": "arbejdsuge",
+      "translation": "semana laboral",
+      "freq_rank": 900
+    },
+    {
+      "word": "forberede",
+      "translation": "preparar",
+      "freq_rank": 260
+    },
+    {
+      "word": "besked",
+      "translation": "mensaje",
+      "freq_rank": 350
+    },
+    {
+      "word": "opgave",
+      "translation": "tarea",
+      "freq_rank": 300
+    },
+    {
+      "word": "rapport",
+      "translation": "informe",
+      "freq_rank": 650
+    },
+    {
+      "word": "oplysning",
+      "translation": "información; dato",
+      "freq_rank": 500
+    },
+    {
+      "word": "underviser",
+      "translation": "docente",
+      "freq_rank": 800
+    },
+    {
+      "word": "kalender",
+      "translation": "calendario",
+      "freq_rank": 400
+    },
+    {
+      "word": "dagsorden",
+      "translation": "orden del día",
+      "freq_rank": 1800
+    },
+    {
+      "word": "budget",
+      "translation": "presupuesto",
+      "freq_rank": 700
+    },
+    {
+      "word": "fællesdrev",
+      "translation": "unidad compartida",
+      "freq_rank": 4500
+    },
+    {
+      "word": "spørgeskema",
+      "translation": "cuestionario",
+      "freq_rank": 1600
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan vi gennemgå planen sammen?",
+      "es": "¿Podemos revisar el plan juntos?"
+    },
+    {
+      "target": "Hvem tager ansvar for denne opgave?",
+      "es": "¿Quién se responsabiliza de esta tarea?"
+    },
+    {
+      "target": "Jeg sender dig filen senere i dag.",
+      "es": "Te enviaré el archivo más tarde hoy."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Godmorgen, Maria. Har du tid til at tale lidt om arbejdsugen? Jeg er kommet tidligt, fordi jeg skal forberede et møde.",
+      "es": "Buenos días, Maria. ¿Tienes tiempo para hablar un poco de la semana laboral? He llegado temprano porque tengo que preparar una reunión.",
+      "note": "",
+      "cloze_word": "arbejdsugen"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Godmorgen. Ja, selvfølgelig. Jeg har først undervisning klokken ti, så vi kan gennemgå planen sammen, inden de andre kommer.",
+      "es": "Buenos días. Sí, por supuesto. Primero tengo clase a las diez, así que podemos revisar el plan juntos antes de que lleguen los demás.",
+      "note": "",
+      "cloze_word": "undervisning"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det passer godt. I går sendte chefen en besked om et nyt projekt, men jeg er ikke helt sikker på opgaven endnu.",
+      "es": "Me viene bien. Ayer el jefe envió un mensaje sobre un proyecto nuevo, pero todavía no tengo del todo clara la tarea.",
+      "note": "",
+      "cloze_word": "projekt"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Jeg læste beskeden i går aftes. Projektet handler om vores kursus, og vi skal lave en kort rapport inden fredag eftermiddag.",
+      "es": "Leí el mensaje ayer por la noche. El proyecto trata de nuestro curso y tenemos que preparar un informe breve antes del viernes por la tarde.",
+      "note": "",
+      "cloze_word": "rapport"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Hvem skal skrive rapporten, og hvilke oplysninger mangler vi? Jeg kan samle materialet, hvis du vil tale med de andre undervisere.",
+      "es": "¿Quién debe escribir el informe y qué información nos falta? Puedo reunir el material si quieres hablar con los otros profesores.",
+      "note": "",
+      "cloze_word": "oplysninger"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Det lyder fornuftigt. Jeg kontakter dem efter min første time, fordi flere af dem arbejder hjemme i dag og ikke er her endnu.",
+      "es": "Suena razonable. Me pondré en contacto con ellos después de mi primera clase, porque varios trabajan desde casa hoy y todavía no están aquí.",
+      "note": "",
+      "cloze_word": "kontakter"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Jeg arbejder hjemme om fredagen, men i dag bliver jeg på kontoret. Der er mere ro her, og jeg kan bruge den store skærm.",
+      "es": "Trabajo desde casa los viernes, pero hoy me quedaré en la oficina. Aquí hay más tranquilidad y puedo usar la pantalla grande.",
+      "note": "",
+      "cloze_word": "kontoret"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "God idé. Kan du også se på kalenderen? Vi skal finde et tidspunkt, hvor alle kan deltage, selv om deres skemaer er forskellige.",
+      "es": "Buena idea. ¿También puedes mirar el calendario? Tenemos que encontrar un horario en el que todos puedan participar, aunque sus horarios sean diferentes.",
+      "note": "",
+      "cloze_word": "kalenderen"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Jeg åbner kalenderen nu. Tirsdag ser bedst ud, men jeg har et møde om morgenen. Hvad med tirsdag efter frokost?",
+      "es": "Abro el calendario ahora. El martes parece el mejor día, pero tengo una reunión por la mañana. ¿Qué tal el martes después de comer?",
+      "note": "",
+      "cloze_word": "tirsdag"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Efter frokost kan jeg godt. Jeg har en samtale med en studerende klokken tre, så mødet skal helst slutte før det tidspunkt.",
+      "es": "Después de comer puedo. Tengo una tutoría con un estudiante a las tres, así que la reunión debería terminar antes de esa hora.",
+      "note": "",
+      "cloze_word": "samtale"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Så foreslår jeg klokken halv to. Vi kan mødes i lokale fire, hvor der er plads til alle, og hvor computeren allerede står klar.",
+      "es": "Entonces propongo la una y media. Podemos reunirnos en el aula cuatro, donde hay sitio para todos y donde el ordenador ya está preparado.",
+      "note": "",
+      "cloze_word": "lokale"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Det fungerer. Husk at bestille kaffe og vand, hvis mødet varer mere end en time. Sidste gang manglede vi noget at drikke.",
+      "es": "Funciona. Recuerda pedir café y agua si la reunión dura más de una hora. La última vez nos faltó algo para beber.",
+      "note": "",
+      "cloze_word": "kaffe"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Det skal jeg nok. Jeg skriver også en dagsorden med tre punkter, så vi ved, hvad vi skal beslutte, og hvem der gør hvad.",
+      "es": "Me encargaré. También escribiré un orden del día con tres puntos para saber qué debemos decidir y quién hace cada cosa.",
+      "note": "",
+      "cloze_word": "dagsorden"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Kan du sende dagsordenen til mig i eftermiddag? Så læser jeg den på vej hjem og tilføjer spørgsmål, hvis der er noget uklart.",
+      "es": "¿Puedes enviarme el orden del día esta tarde? Así lo leeré de camino a casa y añadiré preguntas si hay algo poco claro.",
+      "note": "",
+      "cloze_word": "spørgsmål"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Ja. Jeg har allerede skrevet de vigtigste datoer ned, men jeg mangler stadig budgettet. Ved du, hvor den nyeste fil ligger?",
+      "es": "Sí. Ya he apuntado las fechas más importantes, pero todavía me falta el presupuesto. ¿Sabes dónde está el archivo más reciente?",
+      "note": "",
+      "cloze_word": "budgettet"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Den ligger i mappen på fællesdrevet under projektets navn. Hvis du ikke kan finde den, sender jeg dig et direkte link senere.",
+      "es": "Está en la carpeta de la unidad compartida, bajo el nombre del proyecto. Si no puedes encontrarlo, te enviaré un enlace directo más tarde.",
+      "note": "",
+      "cloze_word": "mappen"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Tak. Når vi har budgettet, kan vi fordele arbejdet. Jeg vil gerne tage ansvar for teksten, mens du samler resultaterne fra kurset.",
+      "es": "Gracias. Cuando tengamos el presupuesto, podremos repartir el trabajo. Me gustaría responsabilizarme del texto, mientras tú reúnes los resultados del curso.",
+      "note": "",
+      "cloze_word": "ansvar"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Det gør jeg gerne. Vi bør også spørge de studerende, hvad der fungerede godt, og hvad de gerne vil ændre næste semester.",
+      "es": "Lo haré con gusto. También deberíamos preguntar a los estudiantes qué funcionó bien y qué les gustaría cambiar el próximo semestre.",
+      "note": "",
+      "cloze_word": "studerende"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Godt forslag. Jeg laver et kort spørgeskema i morgen, og bagefter ser vi på svarene sammen. Så kan rapporten bygge på deres erfaringer.",
+      "es": "Buena propuesta. Mañana prepararé un cuestionario breve y después revisaremos las respuestas juntos. Así el informe podrá basarse en sus experiencias.",
+      "note": "",
+      "cloze_word": "spørgeskema"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Aftale. Jeg sender dig navnene på deltagerne i dag. Hvis vi holder planen, bliver rapporten færdig torsdag, og fredag kan vi rette den.",
+      "es": "De acuerdo. Hoy te enviaré los nombres de los participantes. Si seguimos el plan, el informe estará terminado el jueves y el viernes podremos corregirlo.",
+      "note": "",
+      "cloze_word": "deltagerne"
+    }
+  ]
+}
