@@ -63,6 +63,19 @@
       "word_count": 426,
       "lesson_url": "Archives/Audio/day-04-b.json",
       "audio_url": "Lessons/day-04-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-04-b.xml"
+    },
+    {
+      "id": "day-05-a",
+      "day": 5,
+      "session": "a",
+      "date": "2026-12-29",
+      "island_id": 5,
+      "title": "Arbejdsdagen og planlægningen af et fælles projekt",
+      "language": "da-DK",
+      "word_count": 442,
+      "lesson_url": "Archives/Audio/day-05-a.json",
+      "audio_url": "Lessons/day-05-a.mp3",
       "transcript_url": null
     }
   ]
