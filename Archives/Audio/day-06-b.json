@@ -1,0 +1,249 @@
+{
+  "day": 6,
+  "session": "b",
+  "date": "2026-12-30",
+  "island_id": 6,
+  "title": "At hjælpe en tilskadekommen på stationen",
+  "language": "da-DK",
+  "target_word_count": 483,
+  "actual_word_count": 524,
+  "level_note": "Begynderniveau med udvidede instruktioner, spørgsmål, indirekte tale, betingelsessætninger og tidsled. En ny variation af hjælpeøen med en hændelse på en station. Genbruger høflige anmodninger, spørgsmål og modalverber fra tidligere danske lektioner.",
+  "audio_settings": {
+    "speaking_rate": 0.82,
+    "style_prompt": "Tydelig og rolig standarddansk med jævnt tempo, korte naturlige pauser og klar artikulation. Undgå dramatisk oplæsning.",
+    "speaker_a_tone": "Opmærksom og let bekymret, men rolig og handlekraftig.",
+    "speaker_b_tone": "Omsorgsfuld, praktisk og tydelig; taler langsomt og beroligende."
+  },
+  "new_words": [
+    {
+      "word": "tilskadekommen",
+      "translation": "herido",
+      "freq_rank": 1800
+    },
+    {
+      "word": "perron",
+      "translation": "andén",
+      "freq_rank": 900
+    },
+    {
+      "word": "bevidsthed",
+      "translation": "consciencia",
+      "freq_rank": 1200
+    },
+    {
+      "word": "ambulance",
+      "translation": "ambulancia",
+      "freq_rank": 700
+    },
+    {
+      "word": "indgang",
+      "translation": "entrada",
+      "freq_rank": 250
+    },
+    {
+      "word": "blodtryk",
+      "translation": "presión arterial",
+      "freq_rank": 1400
+    },
+    {
+      "word": "båre",
+      "translation": "camilla",
+      "freq_rank": 2200
+    },
+    {
+      "word": "redder",
+      "translation": "sanitario/rescatista",
+      "freq_rank": 1700
+    },
+    {
+      "word": "sirene",
+      "translation": "sirena",
+      "freq_rank": 1000
+    },
+    {
+      "word": "rækkefølge",
+      "translation": "orden/secuencia",
+      "freq_rank": 800
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Jeg har brug for hjælp.",
+      "es": "Necesito ayuda."
+    },
+    {
+      "target": "Ring 112 med det samme.",
+      "es": "Llama al 112 inmediatamente."
+    },
+    {
+      "target": "Han er faldet og har ondt.",
+      "es": "Se ha caído y le duele algo."
+    },
+    {
+      "target": "Vi er ved indgang B.",
+      "es": "Estamos junto a la entrada B."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Undskyld, har du et øjeblik? Jeg står ved stationen, og jeg tror, at en mand har brug for hjælp. Han sidder på jorden og ser forvirret ud.",
+      "es": "Disculpa, ¿tienes un momento? Estoy en la estación y creo que un hombre necesita ayuda. Está sentado en el suelo y parece confundido.",
+      "note": "Pedir ayuda ante una situación inesperada.",
+      "cloze_word": "hjælp"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Selvfølgelig. Er han kommet til skade, eller er han bare blevet dårlig? Vi skal finde ud af, om der er akut fare, før vi gør noget.",
+      "es": "Por supuesto. ¿Se ha hecho daño o simplemente se ha sentido mal? Debemos averiguar si hay un peligro urgente antes de hacer algo.",
+      "note": "Distinguir urgencia y estado físico.",
+      "cloze_word": "fare"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Jeg ved det ikke endnu. Han faldt vist, da han gik ud af toget, og nu holder han sig til armen. Han siger, at han er svimmel.",
+      "es": "Todavía no lo sé. Parece que se cayó al bajar del tren y ahora se sujeta el brazo. Dice que está mareado.",
+      "note": "Describir una caída y síntomas.",
+      "cloze_word": "svimmel"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Lad os blive her og tale roligt til ham. Spørg, om han kan høre os, og om han har stærke smerter. Flyt ham ikke, hvis han er skadet.",
+      "es": "Quedémonos aquí y hablemos con él tranquilamente. Pregúntale si puede oírnos y si tiene dolores fuertes. No lo muevas si está herido.",
+      "note": "Instrucciones prudentes.",
+      "cloze_word": "smerter"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Hej, kan du høre mig? Hvad hedder du, og ved du, hvor du er? Vi er ved hovedindgangen til stationen, og vi vil gerne hjælpe dig.",
+      "es": "Hola, ¿puedes oírme? ¿Cómo te llamas y sabes dónde estás? Estamos junto a la entrada principal de la estación y queremos ayudarte.",
+      "note": "Preguntas para orientar a una persona.",
+      "cloze_word": "hovedindgangen"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Han svarer, at han hedder Peter, og at han er på vej hjem. Han kan bevæge fingrene, men armen gør ondt, og han har svært ved at rejse sig.",
+      "es": "Responde que se llama Peter y que va camino a casa. Puede mover los dedos, pero le duele el brazo y le cuesta levantarse.",
+      "note": "Información indirecta.",
+      "cloze_word": "fingrene"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Skal vi ringe 112 nu? Jeg har min telefon her, men jeg vil være sikker på, at vi giver dem de rigtige oplysninger.",
+      "es": "¿Llamamos al 112 ahora? Tengo mi teléfono aquí, pero quiero asegurarme de que les damos la información correcta.",
+      "note": "Decidir llamar.",
+      "cloze_word": "oplysninger"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ja, ring 112, og fortæl præcist, hvad der er sket. Sig, at en mand er faldet på stationen, at han er svimmel, og at armen gør ondt.",
+      "es": "Sí, llama al 112 y explica exactamente qué ha pasado. Di que un hombre se ha caído en la estación, que está mareado y que le duele el brazo.",
+      "note": "Dar instrucciones para emergencias.",
+      "cloze_word": "faldet"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Goddag. Jeg ringer fra Nørreport Station. En mand er faldet på perronen og har muligvis skadet armen. Han er ved bevidsthed, men han er svimmel.",
+      "es": "Buenos días. Llamo desde la estación Nørreport. Un hombre se ha caído en el andén y posiblemente se ha lesionado el brazo. Está consciente, pero mareado.",
+      "note": "Comunicación con emergencias.",
+      "cloze_word": "perronen"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Fortæl dem også, hvilken indgang ambulancen skal bruge. Kan du se et skilt med et nummer eller et navn? Så kan hjælpen lettere finde jer.",
+      "es": "Diles también qué entrada debe usar la ambulancia. ¿Ves un letrero con un número o un nombre? Así los servicios de ayuda podrán encontrarlos más fácilmente.",
+      "note": "Dar ubicación precisa.",
+      "cloze_word": "ambulancen"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Ja, der står indgang B på skiltet, lige ved busstoppestedet. Jeg kan blive her og vente, mens du taler med Peter og holder øje med trafikken.",
+      "es": "Sí, el letrero dice entrada B, justo junto a la parada de autobús. Puedo quedarme aquí y esperar mientras hablas con Peter y vigilas el tráfico.",
+      "note": "Ubicación y coordinación.",
+      "cloze_word": "busstoppestedet"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Det er fint. Peter, prøv at sidde så behageligt som muligt. Har du taget medicin i dag, eller er du allergisk over for noget?",
+      "es": "Está bien. Peter, intenta sentarte lo más cómodamente posible. ¿Has tomado medicamentos hoy o eres alérgico a algo?",
+      "note": "Preguntar por medicación y alergias.",
+      "cloze_word": "allergisk"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Han siger, at han tager medicin for blodtrykket, men han kan ikke huske navnet. Han har også et kort i tasken, hvor oplysningerne måske står.",
+      "es": "Dice que toma medicamentos para la presión arterial, pero no recuerda el nombre. También tiene una tarjeta en el bolso donde quizá aparezca la información.",
+      "note": "Información médica básica.",
+      "cloze_word": "blodtrykket"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Lad os ikke lede i tasken uden at spørge ham først. Hvis han selv kan vise kortet, kan vi give oplysningerne til ambulancepersonalet, når de kommer.",
+      "es": "No busquemos en el bolso sin preguntarle primero. Si puede mostrar la tarjeta él mismo, podremos dar la información al personal de la ambulancia cuando llegue.",
+      "note": "Condicional y consentimiento.",
+      "cloze_word": "ambulancepersonalet"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Peter, må jeg hjælpe dig med tasken? Du behøver ikke at rejse dig. Vi bliver hos dig, indtil ambulancen kommer, og du kan fortælle os, hvis noget ændrer sig.",
+      "es": "Peter, ¿puedo ayudarte con el bolso? No necesitas levantarte. Nos quedaremos contigo hasta que llegue la ambulancia y puedes decirnos si algo cambia.",
+      "note": "Pedir permiso y tranquilizar.",
+      "cloze_word": "ambulancen"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Han nikker og viser kortet. Jeg kan læse navnet på medicinen nu. Jeg skriver det ned, så vi ikke glemmer det, når vi taler med personalet.",
+      "es": "Asiente y muestra la tarjeta. Ahora puedo leer el nombre del medicamento. Lo anoto para que no lo olvidemos cuando hablemos con el personal.",
+      "note": "Registrar información.",
+      "cloze_word": "medicinen"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Jeg kan høre en sirene. Ambulancen er vist på vej ind fra den anden side. Jeg går hen til indgang B og viser dem, hvor Peter sidder.",
+      "es": "Oigo una sirena. Parece que la ambulancia está entrando por el otro lado. Iré a la entrada B y les mostraré dónde está sentado Peter.",
+      "note": "Coordinar la llegada.",
+      "cloze_word": "sirene"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Godt. Jeg bliver hos ham og fortæller redderne, hvad vi har set, og hvornår han faldt. Det er vigtigt, at de får oplysningerne i den rigtige rækkefølge.",
+      "es": "Bien. Me quedaré con él y les contaré a los sanitarios lo que hemos visto y cuándo se cayó. Es importante que reciban la información en el orden correcto.",
+      "note": "Relatar hechos cronológicamente.",
+      "cloze_word": "rækkefølge"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "De er her nu. Jeg har vist dem indgangen, og de kommer med en båre. Peter virker mere rolig, fordi han ved, at hjælpen er kommet.",
+      "es": "Ya están aquí. Les he indicado la entrada y vienen con una camilla. Peter parece más tranquilo porque sabe que la ayuda ha llegado.",
+      "note": "Cierre de la situación.",
+      "cloze_word": "båre"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Så kan vi give plads og svare på deres spørgsmål. Når de har taget over, skal vi ikke gætte, men fortælle det, vi faktisk ved.",
+      "es": "Entonces podemos dejarles espacio y responder a sus preguntas. Cuando se hayan hecho cargo, no debemos suponer nada, sino contar lo que sabemos de verdad.",
+      "note": "Transferir la atención y distinguir hechos de suposiciones.",
+      "cloze_word": "faktisk"
+    }
+  ]
+}
