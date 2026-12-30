@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson>
+  <day>6</day><session>a</session><date>2026-12-30</date><island>6</island><title>Akut hjælp og kontakt til lægevagten</title><language>da-DK</language>
+  <dialogue>
+    <sentence id="1" speaker="A">
+      <original>Hej, Maria. Har <word pos="pronoun" type="subject">du</word> et <word pos="noun" gender="neuter">øjeblik</word>? <word pos="pronoun" type="subject">Jeg</word> har brug for lidt <word pos="noun" gender="neuter">hjælp</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">jeg</word> ikke føler <word pos="pronoun" type="object">mig</word> helt godt tilpas i dag.</original>
+      <translation>Hola, Maria. ¿Tienes un momento? Necesito un poco de ayuda porque hoy no me encuentro del todo bien.</translation>
+    </sentence>
+    <sentence id="2" speaker="B">
+      <original>Selvfølgelig. Hvad er der sket? <word pos="pronoun" type="subject">Du</word> ser træt ud, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">du</word> taler lidt langsommere end normalt.</original>
+      <translation>Por supuesto. ¿Qué ha pasado? Te ves cansado y hablas un poco más despacio de lo normal.</translation>
+    </sentence>
+    <sentence id="3" speaker="A">
+      <original><word pos="pronoun" type="subject">Jeg</word> har haft <word pos="noun" gender="neuter">hovedpine</word> siden i morges, <word pos="conjunction" function="coordinating">og</word> nu gør <word pos="pronoun" type="possessive">min</word> <word pos="noun" gender="neuter">mave</word> også ondt. <word pos="pronoun" type="subject">Jeg</word> ved ikke, <word pos="conjunction" function="interrogative">om</word> <word pos="pronoun" type="subject">jeg</word> skal tage hjem.</original>
+      <translation>Tengo dolor de cabeza desde esta mañana y ahora también me duele el estómago. No sé si debería irme a casa.</translation>
+    </sentence>
+    <sentence id="4" speaker="B">
+      <original>Det lyder ikke rart. Har <word pos="pronoun" type="subject">du</word> <word pos="noun" gender="neuter">feber</word>, <word pos="conjunction" function="coordinating">eller</word> har <word pos="pronoun" type="subject">du</word> andre <word pos="noun" gender="neuter">symptomer</word>? Det er vigtigt, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">vi</word> finder ud af, hvor alvorligt det er.</original>
+      <translation>No suena bien. ¿Tienes fiebre o tienes otros síntomas? Es importante que averigüemos qué tan grave es.</translation>
+    </sentence>
+    <sentence id="5" speaker="A">
+      <original><word pos="pronoun" type="subject">Jeg</word> har ikke målt <word pos="pronoun" type="possessive">min</word> temperatur, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> fryser lidt. <word pos="pronoun" type="subject">Jeg</word> har også drukket meget lidt <word pos="noun" gender="neuter">vand</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">jeg</word> har haft travlt på arbejdet.</original>
+      <translation>No me he medido la temperatura, pero tengo un poco de frío. También he bebido muy poca agua porque he estado ocupado en el trabajo.</translation>
+    </sentence>
+    <sentence id="6" speaker="B">
+      <original>Så sætter <word pos="pronoun" type="subject">vi</word> os her et <word pos="noun" gender="neuter">øjeblik</word>. Drik lidt <word pos="noun" gender="neuter">vand</word>, <word pos="conjunction" function="coordinating">og</word> fortæl <word pos="pronoun" type="object">mig</word>, <word pos="conjunction" function="interrogative">om</word> <word pos="noun" gender="neuter">smerten</word> bliver værre, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">du</word> bevæger <word pos="pronoun" type="object">dig</word>.</original>
+      <translation>Entonces sentémonos aquí un momento. Bebe un poco de agua y dime si el dolor empeora cuando te mueves.</translation>
+    </sentence>
+    <sentence id="7" speaker="A">
+      <original>Tak. <word pos="pronoun" type="subject">Jeg</word> har også svært ved <word pos="conjunction" function="completive">at</word> koncentrere <word pos="pronoun" type="object">mig</word>, <word pos="conjunction" function="coordinating">og</word> lyset fra <word pos="noun" gender="neuter">skærmen</word> gør hovedpinen stærkere.</original>
+      <translation>Gracias. También me cuesta concentrarme y la luz de la pantalla hace que el dolor de cabeza sea más fuerte.</translation>
+    </sentence>
+    <sentence id="8" speaker="B">
+      <original>Har <word pos="pronoun" type="subject">du</word> taget nogen <word pos="noun" gender="neuter">medicin</word> i dag? <word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">du</word> har taget noget, skal <word pos="pronoun" type="subject">vi</word> vide hvad <word pos="conjunction" function="coordinating">og</word> hvor meget, før <word pos="pronoun" type="subject">vi</word> ringer efter <word pos="noun" gender="neuter">hjælp</word>.</original>
+      <translation>¿Has tomado algún medicamento hoy? Si has tomado algo, debemos saber qué y cuánto antes de llamar para pedir ayuda.</translation>
+    </sentence>
+    <sentence id="9" speaker="A">
+      <original>Nej, <word pos="pronoun" type="subject">jeg</word> har ikke taget noget. <word pos="pronoun" type="subject">Jeg</word> er allergisk over for <word pos="noun" gender="neuter">penicillin</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> har ingen kendte allergier over for <word pos="noun" gender="neuter">mad</word>.</original>
+      <translation>No, no he tomado nada. Soy alérgico a la penicilina, pero no tengo alergias conocidas a los alimentos.</translation>
+    </sentence>
+    <sentence id="10" speaker="B">
+      <original>Godt, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">du</word> siger det. <word pos="pronoun" type="subject">Jeg</word> kan ringe til lægevagten <word pos="conjunction" function="coordinating">og</word> forklare <word pos="noun" gender="neuter">situationen</word>. Kan <word pos="pronoun" type="subject">du</word> fortælle <word pos="pronoun" type="object">mig</word> <word pos="pronoun" type="possessive">dit</word> fulde <word pos="noun" gender="neuter">navn</word> <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="possessive">din</word> <word pos="noun" gender="neuter">adresse</word>?</original>
+      <translation>Qué bueno que lo dices. Puedo llamar al servicio médico de guardia y explicar la situación. ¿Puedes decirme tu nombre completo y tu dirección?</translation>
+    </sentence>
+    <sentence id="11" speaker="A">
+      <original>Ja, <word pos="pronoun" type="subject">jeg</word> hedder Daniel Rojas, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">jeg</word> bor på Nørregade 18, lejlighed fire. <word pos="pronoun" type="possessive">Mit</word> <word pos="noun" gender="neuter">telefonnummer</word> står også på <word pos="pronoun" type="possessive">mit</word> <word pos="noun" gender="neuter">sygesikringskort</word>.</original>
+      <translation>Sí, me llamo Daniel Rojas y vivo en Nørregade 18, apartamento cuatro. Mi número de teléfono también aparece en mi tarjeta sanitaria.</translation>
+    </sentence>
+    <sentence id="12" speaker="B">
+      <original>Tak. Bliv her, <word pos="conjunction" function="temporal">mens</word> <word pos="pronoun" type="subject">jeg</word> ringer. <word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">du</word> pludselig får svært ved <word pos="conjunction" function="completive">at</word> trække vejret <word pos="conjunction" function="coordinating">eller</word> bliver meget svimmel, skal <word pos="pronoun" type="subject">vi</word> ringe 112 med det samme.</original>
+      <translation>Gracias. Quédate aquí mientras llamo. Si de repente tienes dificultad para respirar o te mareas mucho, debemos llamar al 112 inmediatamente.</translation>
+    </sentence>
+    <sentence id="13" speaker="A">
+      <original><word pos="pronoun" type="subject">Jeg</word> forstår. <word pos="pronoun" type="subject">Jeg</word> har ikke svært ved <word pos="conjunction" function="completive">at</word> trække vejret, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> føler <word pos="pronoun" type="object">mig</word> lidt svag. Skal <word pos="pronoun" type="subject">jeg</word> ligge <word pos="particle" function="directional">ned</word>?</original>
+      <translation>Entiendo. No tengo dificultad para respirar, pero me siento un poco débil. ¿Debo acostarme?</translation>
+    </sentence>
+    <sentence id="14" speaker="B">
+      <original>Ja, læg <word pos="pronoun" type="object">dig</word> på sofaen, <word pos="conjunction" function="coordinating">og</word> hold telefonen tæt på <word pos="pronoun" type="object">dig</word>. <word pos="pronoun" type="subject">Jeg</word> bliver hos <word pos="pronoun" type="object">dig</word>, <word pos="conjunction" function="temporal">indtil</word> <word pos="pronoun" type="subject">vi</word> har talt med en sundhedsfaglig person.</original>
+      <translation>Sí, acuéstate en el sofá y mantén el teléfono cerca. Me quedaré contigo hasta que hayamos hablado con un profesional sanitario.</translation>
+    </sentence>
+    <sentence id="15" speaker="A">
+      <original>Tak for hjælpen. <word pos="pronoun" type="subject">Jeg</word> bliver nervøs, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">jeg</word> ikke ved, hvad der sker, <word pos="conjunction" function="coordinating">men</word> det hjælper, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">du</word> er her <word pos="conjunction" function="coordinating">og</word> forklarer tingene roligt.</original>
+      <translation>Gracias por la ayuda. Me pongo nervioso cuando no sé qué está pasando, pero me ayuda que estés aquí y expliques las cosas con calma.</translation>
+    </sentence>
+    <sentence id="16" speaker="B">
+      <original>Det er helt forståeligt. Prøv <word pos="conjunction" function="completive">at</word> trække vejret langsomt. Kan <word pos="pronoun" type="subject">du</word> beskrive <word pos="noun" gender="neuter">smerten</word> mere præcist, for eksempel hvor den begyndte, <word pos="conjunction" function="coordinating">og</word> <word pos="conjunction" function="interrogative">om</word> den flytter sig?</original>
+      <translation>Es totalmente comprensible. Intenta respirar despacio. ¿Puedes describir el dolor con más precisión, por ejemplo dónde empezó y si se desplaza?</translation>
+    </sentence>
+    <sentence id="17" speaker="A">
+      <original>Den begyndte omkring <word pos="noun" gender="neuter">panden</word>, <word pos="conjunction" function="coordinating">men</word> nu mærker <word pos="pronoun" type="subject">jeg</word> den også bag <word pos="noun" gender="neuter">øjnene</word>. Mavesmerten er mild, <word pos="conjunction" function="coordinating">og</word> den kommer <word pos="conjunction" function="coordinating">og</word> går.</original>
+      <translation>Empezó alrededor de la frente, pero ahora también la siento detrás de los ojos. El dolor de estómago es leve y aparece y desaparece.</translation>
+    </sentence>
+    <sentence id="18" speaker="B">
+      <original><word pos="pronoun" type="subject">Jeg</word> har fået fat i lægevagten. <word pos="pronoun" type="subject">De</word> stiller nogle spørgsmål <word pos="conjunction" function="coordinating">og</word> anbefaler, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">du</word> bliver undersøgt i dag. <word pos="pronoun" type="subject">Vi</word> kan tage en <word pos="noun" gender="neuter">taxa</word> til <word pos="noun" gender="neuter">klinikken</word>.</original>
+      <translation>He conseguido comunicarme con el servicio médico de guardia. Harán algunas preguntas y recomiendan que te examinen hoy. Podemos tomar un taxi a la clínica.</translation>
+    </sentence>
+    <sentence id="19" speaker="A">
+      <original>Det er en god idé. <word pos="pronoun" type="subject">Jeg</word> tager <word pos="pronoun" type="possessive">mit</word> <word pos="noun" gender="neuter">pas</word>, <word pos="pronoun" type="possessive">mit</word> <word pos="noun" gender="neuter">sygesikringskort</word> <word pos="conjunction" function="coordinating">og</word> en <word pos="noun" gender="neuter">liste</word> over den <word pos="noun" gender="neuter">medicin</word>, <word pos="pronoun" type="subject">jeg</word> normalt bruger, <word pos="conjunction" function="concessive">selv</word> <word pos="conjunction" function="interrogative">om</word> <word pos="pronoun" type="subject">jeg</word> ikke har taget noget i dag.</original>
+      <translation>Es una buena idea. Llevaré mi pasaporte, mi tarjeta sanitaria y una lista de los medicamentos que uso normalmente, aunque hoy no haya tomado nada.</translation>
+    </sentence>
+    <sentence id="20" speaker="B">
+      <original>Fint. <word pos="pronoun" type="subject">Jeg</word> pakker også en flaske <word pos="noun" gender="neuter">vand</word> <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="possessive">din</word> <word pos="noun" gender="neuter">jakke</word>. <word pos="conjunction" function="temporal">Når</word> <word pos="pronoun" type="subject">vi</word> kommer frem, fortæller <word pos="pronoun" type="subject">vi</word> <word pos="noun" gender="neuter">personalet</word>, hvornår symptomerne begyndte, <word pos="conjunction" function="coordinating">og</word> hvordan <word pos="pronoun" type="subject">de</word> har ændret sig.</original>
+      <translation>Bien. También guardaré una botella de agua y tu chaqueta. Cuando lleguemos, le diremos al personal cuándo empezaron los síntomas y cómo han cambiado.</translation>
+    </sentence>
+  </dialogue>
+</lesson>
