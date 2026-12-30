@@ -102,6 +102,19 @@
       "word_count": 451,
       "lesson_url": "Archives/Audio/day-06-a.json",
       "audio_url": "Lessons/day-06-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-06-a.xml"
+    },
+    {
+      "id": "day-06-b",
+      "day": 6,
+      "session": "b",
+      "date": "2026-12-30",
+      "island_id": 6,
+      "title": "At hjælpe en tilskadekommen på stationen",
+      "language": "da-DK",
+      "word_count": 524,
+      "lesson_url": "Archives/Audio/day-06-b.json",
+      "audio_url": "Lessons/day-06-b.mp3",
       "transcript_url": null
     }
   ]
