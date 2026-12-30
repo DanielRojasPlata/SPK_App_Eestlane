@@ -89,6 +89,19 @@
       "word_count": 477,
       "lesson_url": "Archives/Audio/day-05-b.json",
       "audio_url": "Lessons/day-05-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-05-b.xml"
+    },
+    {
+      "id": "day-06-a",
+      "day": 6,
+      "session": "a",
+      "date": "2026-12-30",
+      "island_id": 6,
+      "title": "Akut hjælp og kontakt til lægevagten",
+      "language": "da-DK",
+      "word_count": 451,
+      "lesson_url": "Archives/Audio/day-06-a.json",
+      "audio_url": "Lessons/day-06-a.mp3",
       "transcript_url": null
     }
   ]
