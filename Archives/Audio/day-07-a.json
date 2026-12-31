@@ -1,0 +1,265 @@
+{
+  "day": 7,
+  "session": "a",
+  "date": "2026-12-31",
+  "island_id": 7,
+  "title": "En fælles udflugt og planer for weekenden",
+  "language": "da-DK",
+  "target_word_count": 531,
+  "actual_word_count": 493,
+  "level_note": "Begynderniveau med integreret genbrug af hverdagsordforråd, spørgsmål, modalverber, fremtid, betingelsessætninger og tidsled. Dialogen samler transport, mad, aftaler og fritidsplaner uden at genbruge estisk ordforråd.",
+  "audio_settings": {
+    "speaking_rate": 0.83,
+    "style_prompt": "Tydelig og rolig standarddansk med naturlig artikulation, jævnt tempo og korte pauser mellem replikkerne.",
+    "speaker_a_tone": "Venlig, initiativrig og rolig; taler tydeligt og foreslår praktiske løsninger.",
+    "speaker_b_tone": "Afslappet, interesseret og samarbejdsvillig; spørger nysgerrigt og svarer i et roligt tempo."
+  },
+  "new_words": [
+    {
+      "word": "udflugt",
+      "translation": "excursión",
+      "freq_rank": 700
+    },
+    {
+      "word": "kyst",
+      "translation": "costa",
+      "freq_rank": 500
+    },
+    {
+      "word": "hovedbanegård",
+      "translation": "estación central",
+      "freq_rank": 1300
+    },
+    {
+      "word": "billet",
+      "translation": "billete",
+      "freq_rank": 180
+    },
+    {
+      "word": "automat",
+      "translation": "máquina expendedora",
+      "freq_rank": 900
+    },
+    {
+      "word": "forsinket",
+      "translation": "retrasado",
+      "freq_rank": 500
+    },
+    {
+      "word": "afgangstid",
+      "translation": "hora de salida",
+      "freq_rank": 1800
+    },
+    {
+      "word": "sandwich",
+      "translation": "sándwich",
+      "freq_rank": 800
+    },
+    {
+      "word": "tæppe",
+      "translation": "manta",
+      "freq_rank": 600
+    },
+    {
+      "word": "vejrudsigten",
+      "translation": "pronóstico del tiempo",
+      "freq_rank": 900
+    },
+    {
+      "word": "udstilling",
+      "translation": "exposición",
+      "freq_rank": 650
+    },
+    {
+      "word": "åbningstid",
+      "translation": "horario de apertura",
+      "freq_rank": 700
+    },
+    {
+      "word": "indendørs",
+      "translation": "en interiores",
+      "freq_rank": 1200
+    },
+    {
+      "word": "kamera",
+      "translation": "cámara",
+      "freq_rank": 250
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Hvornår går toget?",
+      "es": "¿A qué hora sale el tren?"
+    },
+    {
+      "target": "Skal vi finde en anden løsning?",
+      "es": "¿Buscamos otra solución?"
+    },
+    {
+      "target": "Jeg sender dig en besked senere.",
+      "es": "Te envío un mensaje más tarde."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej, Maria. Har du tid på lørdag? Jeg tænker, at vi kunne tage en tur ud af byen, hvis vejret bliver godt.",
+      "es": "Hola, Maria. ¿Tienes tiempo el sábado? Pienso que podríamos hacer una excursión fuera de la ciudad si hace buen tiempo.",
+      "note": "",
+      "cloze_word": "lørdag"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Det lyder rigtig hyggeligt. Jeg har ikke lagt planer endnu, men jeg vil gerne lave noget sammen, især fordi vi begge har haft travlt hele ugen.",
+      "es": "Suena muy agradable. Todavía no he hecho planes, pero me gustaría hacer algo juntos, sobre todo porque ambos hemos estado ocupados toda la semana.",
+      "note": "",
+      "cloze_word": "hyggeligt"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Jeg tænkte på at tage toget til kysten om formiddagen, gå en tur langs vandet og spise frokost på en lille café bagefter.",
+      "es": "Pensaba tomar el tren hasta la costa por la mañana, caminar junto al agua y después almorzar en una pequeña cafetería.",
+      "note": "",
+      "cloze_word": "kysten"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Det passer mig fint, men hvor lang tid tager turen? Jeg skal helst være hjemme igen om aftenen, fordi jeg har lovet at ringe til min familie.",
+      "es": "Me viene bien, pero ¿cuánto dura el viaje? Preferiría estar de vuelta en casa por la noche porque he prometido llamar a mi familia.",
+      "note": "",
+      "cloze_word": "turen"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Toget tager cirka fyrre minutter, og der går et hvert kvarter fra hovedbanegården, så vi behøver ikke stå meget tidligt op.",
+      "es": "El tren tarda unos cuarenta minutos y sale uno cada quince minutos desde la estación central, así que no tenemos que levantarnos muy temprano.",
+      "note": "",
+      "cloze_word": "hovedbanegården"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Godt. Skal vi købe billetter på nettet, eller kan vi bare bruge automaten på stationen? Jeg vil gerne vide, hvad der er lettest.",
+      "es": "Bien. ¿Compramos los billetes por internet o podemos usar la máquina de la estación? Me gustaría saber qué es lo más sencillo.",
+      "note": "",
+      "cloze_word": "billetter"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Vi kan købe dem i appen, men jeg kan også vise dig automaten, hvis du hellere vil betale på stationen, når vi kommer derhen.",
+      "es": "Podemos comprarlos en la aplicación, pero también puedo enseñarte la máquina si prefieres pagar en la estación cuando lleguemos allí.",
+      "note": "",
+      "cloze_word": "automaten"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Jeg bruger helst appen, for så har vi billetterne på telefonen, og vi kan se, om toget er forsinket, før vi går hjemmefra.",
+      "es": "Prefiero usar la aplicación, porque así tenemos los billetes en el teléfono y podemos ver si el tren se retrasa antes de salir de casa.",
+      "note": "",
+      "cloze_word": "forsinket"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Det er praktisk. Jeg sender dig afgangstiden i aften, og så mødes vi foran indgangen klokken ni, medmindre du hellere vil mødes et andet sted.",
+      "es": "Es práctico. Esta noche te enviaré la hora de salida y nos encontraremos delante de la entrada a las nueve, a menos que prefieras otro lugar.",
+      "note": "",
+      "cloze_word": "afgangstiden"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Klokken ni fungerer godt. Skal jeg tage kaffe med, eller køber vi noget på stationen? Jeg kan også tage lidt frugt, hvis du har lyst.",
+      "es": "Las nueve me viene bien. ¿Llevo café o compramos algo en la estación? También puedo llevar algo de fruta si te apetece.",
+      "note": "",
+      "cloze_word": "frugt"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Tag gerne lidt frugt. Jeg sørger for vand og nogle sandwiches, så vi har noget at spise, hvis caféen er fuld, eller hvis vi bliver sultne tidligere.",
+      "es": "Lleva algo de fruta. Yo me encargo del agua y de unos sándwiches, así tendremos algo que comer si la cafetería está llena o nos da hambre antes.",
+      "note": "",
+      "cloze_word": "sandwiches"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Fint. Jeg har et tæppe i skabet, som vi kan tage med, hvis vi finder et roligt sted ved stranden og gerne vil sidde udenfor.",
+      "es": "Perfecto. Tengo una manta en el armario que podemos llevar si encontramos un lugar tranquilo junto a la playa y queremos sentarnos fuera.",
+      "note": "",
+      "cloze_word": "tæppe"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Det ville være dejligt. Sidste gang vi var ved havet, blæste det meget, men denne gang kan vi undersøge vejrudsigten, inden vi beslutter os.",
+      "es": "Sería estupendo. La última vez que estuvimos junto al mar hizo mucho viento, pero esta vez podemos consultar el pronóstico antes de decidirnos.",
+      "note": "",
+      "cloze_word": "vejrudsigten"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Ja, og hvis det regner, kan vi besøge museet i stedet. Jeg har hørt, at der er en interessant udstilling om byens historie lige nu.",
+      "es": "Sí, y si llueve, podemos visitar el museo en su lugar. He oído que ahora hay una exposición interesante sobre la historia de la ciudad.",
+      "note": "",
+      "cloze_word": "udstilling"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Det er en god mulighed. Vi behøver ikke bestemme alt på forhånd, så længe vi har en plan for transporten og ved, hvornår vi skal hjem.",
+      "es": "Es una buena opción. No tenemos que decidirlo todo de antemano, siempre que tengamos un plan de transporte y sepamos cuándo volver.",
+      "note": "",
+      "cloze_word": "transporten"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Enig. Jeg kan tjekke museets åbningstider i morgen, og du kan se på togbilletterne. Så skriver vi sammen, når vi begge har oplysningerne.",
+      "es": "De acuerdo. Mañana puedo consultar el horario del museo y tú puedes mirar los billetes de tren. Después nos escribimos cuando ambos tengamos la información.",
+      "note": "",
+      "cloze_word": "åbningstider"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Hvis der er mange mennesker, kan vi gå en længere tur først og besøge museet senere. Jeg vil helst undgå at bruge hele dagen indendørs.",
+      "es": "Si hay mucha gente, podemos dar primero un paseo más largo y visitar el museo después. Preferiría no pasar todo el día dentro.",
+      "note": "",
+      "cloze_word": "indendørs"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Det forstår jeg godt. Jeg vil også gerne have tid til at tale sammen uden at skynde os, for vi har ikke set hinanden ordentligt i flere uger.",
+      "es": "Lo entiendo. También me gustaría tener tiempo para conversar sin prisas, porque hace varias semanas que no nos vemos con calma.",
+      "note": "",
+      "cloze_word": "skynde"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Så gør vi sådan. Jeg sender dig en besked i morgen med vejret og afgangstiden, og hvis noget ændrer sig, finder vi en anden løsning.",
+      "es": "Entonces lo hacemos así. Mañana te enviaré un mensaje con el tiempo y la hora de salida y, si algo cambia, encontraremos otra solución.",
+      "note": "",
+      "cloze_word": "løsning"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Aftale. Jeg glæder mig allerede, og jeg tager mit kamera med, så vi kan tage nogle billeder og måske finde et godt sted til næste tur.",
+      "es": "De acuerdo. Ya tengo ganas y llevaré mi cámara para que podamos hacer algunas fotos y quizá encontrar un buen lugar para la próxima excursión.",
+      "note": "",
+      "cloze_word": "kamera"
+    }
+  ]
+}
