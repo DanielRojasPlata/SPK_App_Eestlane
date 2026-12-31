@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson>
+  <day>7</day><session>a</session><date>2026-12-31</date><island>7</island><title>En fælles udflugt og planer for weekenden</title><language>da-DK</language>
+  <dialogue>
+    <sentence id="1" speaker="A">
+      <original>Hej, Maria. Har <word pos="pronoun" type="subject">du</word> <word pos="noun" gender="common">tid</word> på lørdag? <word pos="pronoun" type="subject">Jeg</word> tænker, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">vi</word> kunne tage en tur ud af byen, <word pos="conjunction" function="conditional">hvis</word> vejret bliver godt.</original>
+      <translation>Hola, Maria. ¿Tienes tiempo el sábado? Pienso que podríamos hacer una excursión fuera de la ciudad si hace buen tiempo.</translation>
+    </sentence>
+    <sentence id="2" speaker="B">
+      <original><word pos="pronoun" type="subject">Det</word> lyder rigtig hyggeligt. <word pos="pronoun" type="subject">Jeg</word> har ikke lagt planer endnu, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> vil gerne lave noget sammen, især <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">vi</word> begge har haft travlt hele ugen.</original>
+      <translation>Suena muy agradable. Todavía no he hecho planes, pero me gustaría hacer algo juntos, sobre todo porque ambos hemos estado ocupados toda la semana.</translation>
+    </sentence>
+    <sentence id="3" speaker="A">
+      <original><word pos="pronoun" type="subject">Jeg</word> tænkte på <word pos="conjunction" function="completive">at</word> tage <word pos="noun" gender="common">toget</word> til <word pos="noun" gender="common">kysten</word> om <word pos="noun" gender="common">formiddagen</word>, gå en tur langs <word pos="noun" gender="common">vandet</word> <word pos="conjunction" function="coordinating">og</word> spise <word pos="noun" gender="common">frokost</word> på en lille <word pos="noun" gender="common">café</word> bagefter.</original>
+      <translation>Pensaba tomar el tren hasta la costa por la mañana, caminar junto al agua y después almorzar en una pequeña cafetería.</translation>
+    </sentence>
+    <sentence id="4" speaker="B">
+      <original><word pos="pronoun" type="subject">Det</word> passer mig fint, <word pos="conjunction" function="coordinating">men</word> hvor lang <word pos="noun" gender="common">tid</word> tager <word pos="noun" gender="common">turen</word>? <word pos="pronoun" type="subject">Jeg</word> skal helst være hjemme igen om <word pos="noun" gender="common">aftenen</word>, <word pos="conjunction" function="causal">fordi</word> <word pos="pronoun" type="subject">jeg</word> har lovet <word pos="conjunction" function="completive">at</word> ringe til min <word pos="noun" gender="common">familie</word>.</original>
+      <translation>Me viene bien, pero ¿cuánto dura el viaje? Preferiría estar de vuelta en casa por la noche porque he prometido llamar a mi familia.</translation>
+    </sentence>
+    <sentence id="5" speaker="A">
+      <original><word pos="noun" gender="common">Toget</word> tager cirka fyrre minutter, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">der</word> går et hvert kvarter fra <word pos="noun" gender="common">hovedbanegården</word>, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">vi</word> behøver ikke stå meget tidligt op.</original>
+      <translation>El tren tarda unos cuarenta minutos y sale uno cada quince minutos desde la estación central, así que no tenemos que levantarnos muy temprano.</translation>
+    </sentence>
+    <sentence id="6" speaker="B">
+      <original>Godt. Skal <word pos="pronoun" type="subject">vi</word> købe <word pos="noun" gender="common">billetter</word> på <word pos="noun" gender="common">nettet</word>, <word pos="conjunction" function="coordinating">eller</word> kan <word pos="pronoun" type="subject">vi</word> bare bruge <word pos="noun" gender="common">automaten</word> på <word pos="noun" gender="common">stationen</word>? <word pos="pronoun" type="subject">Jeg</word> vil gerne vide, hvad <word pos="pronoun" type="subject">der</word> er lettest.</original>
+      <translation>Bien. ¿Compramos los billetes por internet o podemos usar la máquina de la estación? Me gustaría saber qué es lo más sencillo.</translation>
+    </sentence>
+    <sentence id="7" speaker="A">
+      <original><word pos="pronoun" type="subject">Vi</word> kan købe dem i <word pos="noun" gender="common">appen</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> kan også vise <word pos="pronoun" type="object">dig</word> <word pos="noun" gender="common">automaten</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> hellere vil betale på <word pos="noun" gender="common">stationen</word>, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">vi</word> kommer derhen.</original>
+      <translation>Podemos comprarlos en la aplicación, pero también puedo enseñarte la máquina si prefieres pagar en la estación cuando lleguemos allí.</translation>
+    </sentence>
+    <sentence id="8" speaker="B">
+      <original><word pos="pronoun" type="subject">Jeg</word> bruger helst <word pos="noun" gender="common">appen</word>, for <word pos="conjunction" function="consecutive">så</word> har <word pos="pronoun" type="subject">vi</word> billetterne på <word pos="noun" gender="common">telefonen</word>, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">vi</word> kan se, om <word pos="noun" gender="common">toget</word> er forsinket, før <word pos="pronoun" type="subject">vi</word> går hjemmefra.</original>
+      <translation>Prefiero usar la aplicación, porque así tenemos los billetes en el teléfono y podemos ver si el tren se retrasa antes de salir de casa.</translation>
+    </sentence>
+    <sentence id="9" speaker="A">
+      <original><word pos="pronoun" type="subject">Det</word> er praktisk. <word pos="pronoun" type="subject">Jeg</word> sender <word pos="pronoun" type="object">dig</word> <word pos="noun" gender="common">afgangstiden</word> i aften, <word pos="conjunction" function="coordinating">og</word> <word pos="conjunction" function="consecutive">så</word> mødes <word pos="pronoun" type="subject">vi</word> foran <word pos="noun" gender="common">indgangen</word> klokken ni, <word pos="conjunction" function="conditional">medmindre</word> <word pos="pronoun" type="subject">du</word> hellere vil mødes et andet sted.</original>
+      <translation>Es práctico. Esta noche te enviaré la hora de salida y nos encontraremos delante de la entrada a las nueve, a menos que prefieras otro lugar.</translation>
+    </sentence>
+    <sentence id="10" speaker="B">
+      <original>Klokken ni fungerer godt. Skal <word pos="pronoun" type="subject">jeg</word> tage <word pos="noun" gender="common">kaffe</word> med, <word pos="conjunction" function="coordinating">eller</word> køber <word pos="pronoun" type="subject">vi</word> noget på <word pos="noun" gender="common">stationen</word>? <word pos="pronoun" type="subject">Jeg</word> kan også tage lidt <word pos="noun" gender="common">frugt</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> har lyst.</original>
+      <translation>Las nueve me viene bien. ¿Llevo café o compramos algo en la estación? También puedo llevar algo de fruta si te apetece.</translation>
+    </sentence>
+    <sentence id="11" speaker="A">
+      <original>Tag gerne lidt <word pos="noun" gender="common">frugt</word>. <word pos="pronoun" type="subject">Jeg</word> sørger for <word pos="noun" gender="common">vand</word> <word pos="conjunction" function="coordinating">og</word> nogle <word pos="noun" gender="common">sandwiches</word>, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">vi</word> har noget <word pos="conjunction" function="completive">at</word> spise, <word pos="conjunction" function="conditional">hvis</word> caféen er fuld, <word pos="conjunction" function="coordinating">eller</word> <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">vi</word> bliver sultne tidligere.</original>
+      <translation>Lleva algo de fruta. Yo me encargo del agua y de unos sándwiches, así tendremos algo que comer si la cafetería está llena o nos da hambre antes.</translation>
+    </sentence>
+    <sentence id="12" speaker="B">
+      <original>Fint. <word pos="pronoun" type="subject">Jeg</word> har et <word pos="noun" gender="common">tæppe</word> i <word pos="noun" gender="common">skabet</word>, som <word pos="pronoun" type="subject">vi</word> kan tage med, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">vi</word> finder et roligt sted ved <word pos="noun" gender="common">stranden</word> <word pos="conjunction" function="coordinating">og</word> gerne vil sidde udenfor.</original>
+      <translation>Perfecto. Tengo una manta en el armario que podemos llevar si encontramos un lugar tranquilo junto a la playa y queremos sentarnos fuera.</translation>
+    </sentence>
+    <sentence id="13" speaker="A">
+      <original><word pos="pronoun" type="subject">Det</word> ville være dejligt. Sidste gang <word pos="pronoun" type="subject">vi</word> var ved <word pos="noun" gender="common">havet</word>, blæste <word pos="pronoun" type="subject">det</word> meget, <word pos="conjunction" function="coordinating">men</word> denne gang kan <word pos="pronoun" type="subject">vi</word> undersøge <word pos="noun" gender="common">vejrudsigten</word>, inden <word pos="pronoun" type="subject">vi</word> beslutter os.</original>
+      <translation>Sería estupendo. La última vez que estuvimos junto al mar hizo mucho viento, pero esta vez podemos consultar el pronóstico antes de decidirnos.</translation>
+    </sentence>
+    <sentence id="14" speaker="B">
+      <original>Ja, <word pos="conjunction" function="coordinating">og</word> <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">det</word> regner, kan <word pos="pronoun" type="subject">vi</word> besøge <word pos="noun" gender="common">museet</word> i stedet. <word pos="pronoun" type="subject">Jeg</word> har hørt, <word pos="conjunction" function="completive">at</word> <word pos="pronoun" type="subject">der</word> er en interessant <word pos="noun" gender="common">udstilling</word> om byens <word pos="noun" gender="common">historie</word> lige nu.</original>
+      <translation>Sí, y si llueve, podemos visitar el museo en su lugar. He oído que ahora hay una exposición interesante sobre la historia de la ciudad.</translation>
+    </sentence>
+    <sentence id="15" speaker="A">
+      <original><word pos="pronoun" type="subject">Det</word> er en god <word pos="noun" gender="common">mulighed</word>. <word pos="pronoun" type="subject">Vi</word> behøver ikke bestemme alt på forhånd, <word pos="conjunction" function="consecutive">så</word> længe <word pos="pronoun" type="subject">vi</word> har en plan for <word pos="noun" gender="common">transporten</word> <word pos="conjunction" function="coordinating">og</word> ved, hvornår <word pos="pronoun" type="subject">vi</word> skal hjem.</original>
+      <translation>Es una buena opción. No tenemos que decidirlo todo de antemano, siempre que tengamos un plan de transporte y sepamos cuándo volver.</translation>
+    </sentence>
+    <sentence id="16" speaker="B">
+      <original>Enig. <word pos="pronoun" type="subject">Jeg</word> kan tjekke museets åbningstider i morgen, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">du</word> kan se på togbilletterne. <word pos="conjunction" function="consecutive">Så</word> skriver <word pos="pronoun" type="subject">vi</word> sammen, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">vi</word> begge har <word pos="noun" gender="common">oplysningerne</word>.</original>
+      <translation>De acuerdo. Mañana puedo consultar el horario del museo y tú puedes mirar los billetes de tren. Después nos escribimos cuando ambos tengamos la información.</translation>
+    </sentence>
+    <sentence id="17" speaker="A">
+      <original><word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">der</word> er mange mennesker, kan <word pos="pronoun" type="subject">vi</word> gå en længere tur først <word pos="conjunction" function="coordinating">og</word> besøge <word pos="noun" gender="common">museet</word> senere. <word pos="pronoun" type="subject">Jeg</word> vil helst undgå <word pos="conjunction" function="completive">at</word> bruge hele <word pos="noun" gender="common">dagen</word> indendørs.</original>
+      <translation>Si hay mucha gente, podemos dar primero un paseo más largo y visitar el museo después. Preferiría no pasar todo el día dentro.</translation>
+    </sentence>
+    <sentence id="18" speaker="B">
+      <original><word pos="pronoun" type="subject">Det</word> forstår <word pos="pronoun" type="subject">jeg</word> godt. <word pos="pronoun" type="subject">Jeg</word> vil også gerne have <word pos="noun" gender="common">tid</word> til <word pos="conjunction" function="completive">at</word> tale sammen uden <word pos="conjunction" function="completive">at</word> skynde os, for <word pos="pronoun" type="subject">vi</word> har ikke set hinanden ordentligt i flere uger.</original>
+      <translation>Lo entiendo. También me gustaría tener tiempo para conversar sin prisas, porque hace varias semanas que no nos vemos con calma.</translation>
+    </sentence>
+    <sentence id="19" speaker="A">
+      <original><word pos="conjunction" function="consecutive">Så</word> gør <word pos="pronoun" type="subject">vi</word> sådan. <word pos="pronoun" type="subject">Jeg</word> sender <word pos="pronoun" type="object">dig</word> en besked i morgen med vejret <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">afgangstiden</word>, <word pos="conjunction" function="coordinating">og</word> <word pos="conjunction" function="conditional">hvis</word> noget ændrer sig, finder <word pos="pronoun" type="subject">vi</word> en anden <word pos="noun" gender="common">løsning</word>.</original>
+      <translation>Entonces lo hacemos así. Mañana te enviaré un mensaje con el tiempo y la hora de salida y, si algo cambia, encontraremos otra solución.</translation>
+    </sentence>
+    <sentence id="20" speaker="B">
+      <original>Aftale. <word pos="pronoun" type="subject">Jeg</word> glæder mig allerede, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">jeg</word> tager mit <word pos="noun" gender="common">kamera</word> med, <word pos="conjunction" function="consecutive">så</word> <word pos="pronoun" type="subject">vi</word> kan tage nogle <word pos="noun" gender="common">billeder</word> <word pos="conjunction" function="coordinating">og</word> måske finde et godt sted til næste tur.</original>
+      <translation>De acuerdo. Ya tengo ganas y llevaré mi cámara para que podamos hacer algunas fotos y quizá encontrar un buen lugar para la próxima excursión.</translation>
+    </sentence>
+  </dialogue>
+</lesson>
