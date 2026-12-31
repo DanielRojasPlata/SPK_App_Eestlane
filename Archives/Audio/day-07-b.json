@@ -1,0 +1,269 @@
+{
+  "day": 7,
+  "session": "b",
+  "date": "2026-12-31",
+  "island_id": 7,
+  "title": "En gæst i byen: en fælles dag med lokale oplevelser",
+  "language": "da-DK",
+  "target_word_count": 531,
+  "actual_word_count": 585,
+  "level_note": "Begynderniveau med integreret genbrug af transport, mad, aftaler, høflige spørgsmål og fritidsplaner. Variation med en besøgende søster, lokale seværdigheder og fleksible planer. Udvider brugen af betingelser, tidsled, indirekte spørgsmål og fremtid.",
+  "audio_settings": {
+    "speaking_rate": 0.83,
+    "style_prompt": "Tydelig og rolig standarddansk med jævnt tempo, naturlig artikulation og korte pauser mellem replikkerne. Begge stemmer skal være lette at følge.",
+    "speaker_a_tone": "Venlig, initiativrig og omsorgsfuld; taler roligt og planlægger tydeligt.",
+    "speaker_b_tone": "Afslappet, praktisk og imødekommende; stiller åbne spørgsmål og foreslår alternativer."
+  },
+  "new_words": [
+    {
+      "word": "havnen",
+      "translation": "el puerto",
+      "freq_rank": 500
+    },
+    {
+      "word": "informationsskranken",
+      "translation": "el mostrador de información",
+      "freq_rank": 0
+    },
+    {
+      "word": "betalingskort",
+      "translation": "tarjeta bancaria",
+      "freq_rank": 900
+    },
+    {
+      "word": "automat",
+      "translation": "máquina expendedora",
+      "freq_rank": 900
+    },
+    {
+      "word": "retter",
+      "translation": "platos",
+      "freq_rank": 300
+    },
+    {
+      "word": "vegetarisk",
+      "translation": "vegetariano",
+      "freq_rank": 700
+    },
+    {
+      "word": "rådhuset",
+      "translation": "el ayuntamiento",
+      "freq_rank": 1200
+    },
+    {
+      "word": "senest",
+      "translation": "a más tardar",
+      "freq_rank": 350
+    },
+    {
+      "word": "afgangstiderne",
+      "translation": "los horarios de salida",
+      "freq_rank": 0
+    },
+    {
+      "word": "indflydelse",
+      "translation": "influencia",
+      "freq_rank": 600
+    },
+    {
+      "word": "optaget",
+      "translation": "ocupado",
+      "freq_rank": 250
+    },
+    {
+      "word": "rækkefølgen",
+      "translation": "el orden",
+      "freq_rank": 800
+    },
+    {
+      "word": "paraply",
+      "translation": "paraguas",
+      "freq_rank": 500
+    },
+    {
+      "word": "tempo",
+      "translation": "ritmo",
+      "freq_rank": 250
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Hvor mødes vi?",
+      "es": "¿Dónde nos encontramos?"
+    },
+    {
+      "target": "Skal vi finde en anden løsning?",
+      "es": "¿Buscamos otra solución?"
+    },
+    {
+      "target": "Jeg sender dig en besked senere.",
+      "es": "Te envío un mensaje más tarde."
+    },
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej, Maria. Jeg har tænkt på vores planer for weekenden. Min søster kommer til byen fredag, og jeg vil gerne vise hende nogle gode steder, uden at dagen bliver for travl.",
+      "es": "Hola, Maria. He estado pensando en nuestros planes para el fin de semana. Mi hermana viene a la ciudad el viernes y quisiera enseñarle algunos lugares buenos sin que el día se vuelva demasiado ajetreado.",
+      "note": "Proponer un plan compartido.",
+      "cloze_word": "weekenden"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Det lyder hyggeligt. Skal vi mødes lørdag formiddag, så vi har god tid? Vi kan begynde med morgenmad tæt på stationen og bagefter gå gennem centrum.",
+      "es": "Suena agradable. ¿Nos encontramos el sábado por la mañana para tener tiempo suficiente? Podemos empezar desayunando cerca de la estación y después caminar por el centro.",
+      "note": "Propuesta y secuencia temporal.",
+      "cloze_word": "formiddag"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det passer fint. Min søster kender ikke byen, så det ville være rart at tage bussen til den gamle havn og vise hende området, hvor der er små butikker og caféer.",
+      "es": "Me viene bien. Mi hermana no conoce la ciudad, así que estaría bien tomar el autobús hasta el puerto viejo y enseñarle la zona, donde hay pequeñas tiendas y cafeterías.",
+      "note": "Orientar a una visitante.",
+      "cloze_word": "havnen"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "God idé. Jeg kan møde jer ved hovedindgangen klokken ti. Hvis bussen er forsinket, sender du bare en besked, så venter jeg indenfor ved informationsskranken.",
+      "es": "Buena idea. Puedo encontrarme con ustedes en la entrada principal a las diez. Si el autobús se retrasa, solo envíame un mensaje y esperaré dentro, junto al mostrador de información.",
+      "note": "Condicional y coordinación práctica.",
+      "cloze_word": "informationsskranken"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Jeg sender dig nummeret på linjen i aften. Vi kan købe billetter i appen, men min søster vil måske hellere betale kontant, fordi hun ikke har dansk betalingskort.",
+      "es": "Esta noche te envío el número de la línea. Podemos comprar los billetes en la aplicación, pero quizá mi hermana prefiera pagar en efectivo porque no tiene tarjeta bancaria danesa.",
+      "note": "Transporte y formas de pago.",
+      "cloze_word": "betalingskort"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Det er ikke noget problem. Der er også en automat ved stoppestedet, og jeg kan hjælpe hende, hvis hun ikke forstår menuen. Vi behøver ikke skynde os.",
+      "es": "No es ningún problema. También hay una máquina en la parada y puedo ayudarla si no entiende el menú. No tenemos que apresurarnos.",
+      "note": "Ofrecer ayuda.",
+      "cloze_word": "automat"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Efter turen kunne vi spise frokost på en café ved havnen. Jeg har set et sted med fisk, salat og varme retter, men der findes også noget uden kød.",
+      "es": "Después del trayecto podríamos almorzar en una cafetería del puerto. He visto un lugar con pescado, ensalada y platos calientes, pero también hay opciones sin carne.",
+      "note": "Hablar de comida y opciones.",
+      "cloze_word": "retter"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ved du, om man skal bestille bord? Det er ofte mange mennesker der om lørdagen, især når vejret er godt, så det kan være bedre at reservere på forhånd.",
+      "es": "¿Sabes si hay que reservar mesa? Los sábados suele haber mucha gente allí, sobre todo cuando hace buen tiempo, así que quizá sea mejor reservar con antelación.",
+      "note": "Pregunta indirecta y recomendación.",
+      "cloze_word": "bord"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Jeg kan ringe i morgen og spørge. Hvis der ikke er plads, finder vi en anden café i nærheden. Min søster vil gerne smage noget lokalt, men hun spiser ikke stærk mad.",
+      "es": "Puedo llamar mañana y preguntar. Si no hay sitio, buscaremos otra cafetería cerca. Mi hermana quiere probar algo local, pero no come comida picante.",
+      "note": "Plan alternativo y preferencias.",
+      "cloze_word": "plads"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Så kan vi også spørge, hvad dagens ret er, og om de har en vegetarisk mulighed. Jeg kender nogle nyttige ord, men jeg kan forklare det på engelsk, hvis det bliver nødvendigt.",
+      "es": "Entonces también podemos preguntar cuál es el plato del día y si tienen una opción vegetariana. Conozco algunas palabras útiles, pero puedo explicarlo en inglés si hace falta.",
+      "note": "Preguntar por opciones.",
+      "cloze_word": "vegetarisk"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Efter frokosten vil jeg gerne vise hende biblioteket og pladsen foran rådhuset. Der er en lille udstilling i biblioteket, og man kan se gamle billeder af byen.",
+      "es": "Después del almuerzo quiero enseñarle la biblioteca y la plaza frente al ayuntamiento. Hay una pequeña exposición en la biblioteca y se pueden ver fotografías antiguas de la ciudad.",
+      "note": "Itinerario cultural.",
+      "cloze_word": "rådhuset"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Det lyder interessant. Hvor lang tid tror du, vi skal bruge der? Jeg skal være hjemme senest klokken seks, men jeg kan godt blive lidt længere, hvis vi tager en tidlig bus tilbage.",
+      "es": "Suena interesante. ¿Cuánto tiempo crees que necesitaremos allí? Tengo que estar en casa a más tardar a las seis, pero puedo quedarme un poco más si tomamos un autobús temprano de regreso.",
+      "note": "Duración y restricción horaria.",
+      "cloze_word": "senest"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Vi kan tage hjem omkring halv fem. Jeg tjekker afgangstiderne, inden vi går fra biblioteket, og hvis der er ændringer, vælger vi en anden rute gennem centrum.",
+      "es": "Podemos volver alrededor de las cuatro y media. Consultaré los horarios de salida antes de salir de la biblioteca y, si hay cambios, elegiremos otra ruta por el centro.",
+      "note": "Organizar regreso.",
+      "cloze_word": "afgangstiderne"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Godt. Skal vi gå en tur langs vandet først, eller vil din søster hellere se butikkerne? Vi kan spørge hende, når vi mødes, så hun også får indflydelse på planen.",
+      "es": "Bien. ¿Damos primero un paseo junto al agua o tu hermana preferiría ver las tiendas? Podemos preguntárselo cuando nos encontremos para que ella también influya en el plan.",
+      "note": "Pregunta abierta y participación.",
+      "cloze_word": "indflydelse"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Det gør vi. Hun har været meget optaget på det sidste, så jeg tror, hun vil sætte pris på en rolig dag, hvor vi ikke skal nå alt på én gang.",
+      "es": "Eso haremos. Ha estado muy ocupada últimamente, así que creo que agradecerá un día tranquilo en el que no tengamos que hacerlo todo de una vez.",
+      "note": "Expresar consideración.",
+      "cloze_word": "optaget"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Hvis det regner, kan vi ændre rækkefølgen og begynde indendørs. Museet ligger tæt på caféen, og der er et busstoppested lige rundt om hjørnet.",
+      "es": "Si llueve, podemos cambiar el orden y empezar en interiores. El museo está cerca de la cafetería y hay una parada de autobús justo a la vuelta de la esquina.",
+      "note": "Plan alternativo por clima.",
+      "cloze_word": "rækkefølgen"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Jeg tager en paraply med og sender dig vejrudsigten fredag. Du kan måske tage et ekstra kort over byen, hvis min søster vil gå en anden vej eller finde en bestemt adresse.",
+      "es": "Llevaré un paraguas y te enviaré el pronóstico el viernes. Quizá puedas llevar un mapa adicional de la ciudad por si mi hermana quiere caminar por otra calle o encontrar una dirección concreta.",
+      "note": "Preparativos y contingencia.",
+      "cloze_word": "paraply"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Selvfølgelig. Jeg har også et lille kamera, så vi kan tage billeder ved havnen. Bagefter sender jeg dem til jer, og så har I noget at huske dagen på.",
+      "es": "Por supuesto. También tengo una cámara pequeña para que podamos tomar fotos en el puerto. Después se las enviaré y tendrán algo para recordar el día.",
+      "note": "Cierre y recuerdo compartido.",
+      "cloze_word": "kamera"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Det bliver en god dag. Jeg skriver til min søster i aften og fortæller hende om mødet. Når hun har svaret, giver jeg dig besked, hvis hun ønsker at ændre noget.",
+      "es": "Será un buen día. Esta noche escribiré a mi hermana y le contaré lo del encuentro. Cuando haya respondido, te aviso si quiere cambiar algo.",
+      "note": "Futuro y subordinación temporal.",
+      "cloze_word": "besked"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Aftale. Så mødes vi lørdag klokken ti ved hovedindgangen, og vi tager det i et roligt tempo. Det vigtigste er, at vi får tid til at være sammen og nyde byen.",
+      "es": "De acuerdo. Entonces nos encontramos el sábado a las diez en la entrada principal y vamos con calma. Lo más importante es que tengamos tiempo para estar juntos y disfrutar de la ciudad.",
+      "note": "Confirmar el plan.",
+      "cloze_word": "tempo"
+    }
+  ]
+}
