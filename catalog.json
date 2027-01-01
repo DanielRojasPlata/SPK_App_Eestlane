@@ -128,6 +128,32 @@
       "word_count": 493,
       "lesson_url": "Archives/Audio/day-07-a.json",
       "audio_url": "Lessons/day-07-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-07-a.xml"
+    },
+    {
+      "id": "day-07-b",
+      "day": 7,
+      "session": "b",
+      "date": "2026-12-31",
+      "island_id": 7,
+      "title": "En gæst i byen: en fælles dag med lokale oplevelser",
+      "language": "da-DK",
+      "word_count": 585,
+      "lesson_url": "Archives/Audio/day-07-b.json",
+      "audio_url": "Lessons/day-07-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-07-b.xml"
+    },
+    {
+      "id": "day-08-a",
+      "day": 8,
+      "session": "a",
+      "date": "2027-01-01",
+      "island_id": 1,
+      "title": "Hilsner, præsentation og nye bekendtskaber",
+      "language": "da-DK",
+      "word_count": 585,
+      "lesson_url": "Archives/Audio/day-08-a.json",
+      "audio_url": "Lessons/day-08-a.mp3",
       "transcript_url": null
     }
   ]
