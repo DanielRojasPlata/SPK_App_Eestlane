@@ -154,6 +154,19 @@
       "word_count": 585,
       "lesson_url": "Archives/Audio/day-08-a.json",
       "audio_url": "Lessons/day-08-a.mp3",
+      "transcript_url": "Archives/Transcriptions/day-08-a.xml"
+    },
+    {
+      "id": "day-08-b",
+      "day": 8,
+      "session": "b",
+      "date": "2027-01-01",
+      "island_id": 1,
+      "title": "Et nyt medlem i den lokale sproggruppe",
+      "language": "da-DK",
+      "word_count": 522,
+      "lesson_url": "Archives/Audio/day-08-b.json",
+      "audio_url": "Lessons/day-08-b.mp3",
       "transcript_url": null
     }
   ]
