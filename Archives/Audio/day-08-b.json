@@ -1,0 +1,259 @@
+{
+  "day": 8,
+  "session": "b",
+  "date": "2027-01-01",
+  "island_id": 1,
+  "title": "Et nyt medlem i den lokale sproggruppe",
+  "language": "da-DK",
+  "target_word_count": 585,
+  "actual_word_count": 522,
+  "level_note": "Dag 8 i det ubrudte forløb. Øen om præsentation og oprindelse gentages i en ny situation: et første møde i en lokal sproggruppe. Dialogen genbruger hilsner, personlige oplysninger, spørgsmål, høflige anmodninger og planer, mens den udvider med bybeskrivelse, transport og enkle ledsætninger.",
+  "audio_settings": {
+    "speaking_rate": 0.835,
+    "style_prompt": "Tydelig og rolig standarddansk med jævnt tempo, naturlig artikulation og korte pauser mellem replikkerne. Begge stemmer skal være lette at følge.",
+    "speaker_a_tone": "Venlig, nysgerrig og en smule forsigtig; taler roligt og tydeligt.",
+    "speaker_b_tone": "Imødekommende, afslappet og hjælpsom; svarer klart med naturlig intonation."
+  },
+  "new_words": [
+    {
+      "word": "sproggruppe",
+      "translation": "grupo de idiomas",
+      "freq_rank": 0
+    },
+    {
+      "word": "arrangement",
+      "translation": "actividad; evento",
+      "freq_rank": 500
+    },
+    {
+      "word": "bygning",
+      "translation": "edificio",
+      "freq_rank": 350
+    },
+    {
+      "word": "besøgende",
+      "translation": "visitante",
+      "freq_rank": 450
+    },
+    {
+      "word": "oprindeligt",
+      "translation": "originariamente",
+      "freq_rank": 600
+    },
+    {
+      "word": "tempo",
+      "translation": "ritmo",
+      "freq_rank": 250
+    },
+    {
+      "word": "torv",
+      "translation": "plaza",
+      "freq_rank": 500
+    },
+    {
+      "word": "rimelig",
+      "translation": "razonable",
+      "freq_rank": 300
+    },
+    {
+      "word": "ejer",
+      "translation": "propietario",
+      "freq_rank": 400
+    },
+    {
+      "word": "busstoppested",
+      "translation": "parada de autobús",
+      "freq_rank": 650
+    },
+    {
+      "word": "tidspunkt",
+      "translation": "momento; hora",
+      "freq_rank": 350
+    },
+    {
+      "word": "forsinket",
+      "translation": "retrasado",
+      "freq_rank": 400
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Jeg kommer fra Mexico, men jeg bor her nu.",
+      "es": "Vengo de México, pero ahora vivo aquí."
+    },
+    {
+      "target": "Hvor mødes vi på lørdag?",
+      "es": "¿Dónde nos encontramos el sábado?"
+    },
+    {
+      "target": "Jeg sender dig en besked senere.",
+      "es": "Te envío un mensaje más tarde."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej, Peter. Jeg hedder Anna, og jeg kommer fra Mexico. Jeg er ny i sproggruppen, så jeg vil gerne præsentere mig lidt bedre, før mødet begynder.",
+      "es": "Hola, Peter. Me llamo Anna y vengo de México. Soy nueva en el grupo de idiomas, así que quisiera presentarme un poco mejor antes de que empiece la reunión.",
+      "note": "Presentación y procedencia en un encuentro comunitario.",
+      "cloze_word": "kommer"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Velkommen, Anna. Jeg hedder Peter, og jeg bor her i byen. Jeg arbejder på biblioteket, men jeg hjælper også med de lokale arrangementer i weekenden.",
+      "es": "Bienvenida, Anna. Me llamo Peter y vivo aquí en la ciudad. Trabajo en la biblioteca, pero también ayudo con las actividades locales durante el fin de semana.",
+      "note": "Presentación y ocupación.",
+      "cloze_word": "biblioteket"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det lyder spændende. Jeg har boet her i tre uger, fordi jeg skal arbejde på et lille projekt. Jeg kender endnu ikke så mange mennesker.",
+      "es": "Suena interesante. Llevo tres semanas viviendo aquí porque voy a trabajar en un pequeño proyecto. Todavía no conozco a muchas personas.",
+      "note": "Experiencia reciente y motivo de estancia.",
+      "cloze_word": "projekt"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Så er det godt, at du er kommet i dag. Vi mødes hver torsdag, og bagefter går nogle af os på café. Du må gerne være med.",
+      "es": "Entonces es bueno que hayas venido hoy. Nos reunimos cada jueves y después algunos vamos a una cafetería. Puedes acompañarnos si quieres.",
+      "note": "Invitación y rutina.",
+      "cloze_word": "torsdag"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Tak, det vil jeg gerne. Jeg lærer dansk, men jeg taler stadig langsomt. Hvis jeg ikke forstår et spørgsmål, kan jeg så bede dig om at gentage det?",
+      "es": "Gracias, me gustaría. Estoy aprendiendo danés, pero todavía hablo despacio. Si no entiendo una pregunta, ¿puedo pedirte que la repitas?",
+      "note": "Petición de aclaración y condicional.",
+      "cloze_word": "gentage"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Selvfølgelig. Vi kan tale lidt langsommere, og du kan spørge, når noget er uklart. De fleste her har også lært et andet sprog.",
+      "es": "Por supuesto. Podemos hablar un poco más despacio y puedes preguntar cuando algo no esté claro. La mayoría aquí también ha aprendido otro idioma.",
+      "note": "Estrategias de conversación.",
+      "cloze_word": "uklart"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Hvor længe har du arbejdet på biblioteket? Jeg så bygningen i går, da jeg gik gennem centrum, og den ser meget hyggelig ud.",
+      "es": "¿Cuánto tiempo llevas trabajando en la biblioteca? Vi el edificio ayer, cuando caminé por el centro, y parece muy acogedor.",
+      "note": "Pregunta abierta y pasado.",
+      "cloze_word": "bygningen"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Jeg har arbejdet der i fem år. Først var jeg studerende, og senere fik jeg et arbejde dér. Nu hjælper jeg især nye besøgende med at finde bøger.",
+      "es": "He trabajado allí durante cinco años. Primero fui estudiante y después conseguí un trabajo allí. Ahora ayudo sobre todo a los visitantes nuevos a encontrar libros.",
+      "note": "Trayectoria personal.",
+      "cloze_word": "besøgende"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Det må være en god måde at møde folk på. Jeg kommer oprindeligt fra en stor by, hvor der altid er meget trafik og mange mennesker.",
+      "es": "Debe de ser una buena manera de conocer gente. Soy originaria de una ciudad grande, donde siempre hay mucho tráfico y mucha gente.",
+      "note": "Procedencia y contraste.",
+      "cloze_word": "oprindeligt"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Ja, her er tempoet lidt roligere. Der er busser til centrum, og man kan også cykle. Hvis vejret er godt, går jeg ofte på arbejde til fods.",
+      "es": "Sí, aquí el ritmo es un poco más tranquilo. Hay autobuses al centro y también se puede ir en bicicleta. Si hace buen tiempo, a menudo voy caminando al trabajo.",
+      "note": "Comparación y hábitos.",
+      "cloze_word": "tempoet"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Jeg vil gerne lære byen bedre at kende. Hvilket sted synes du, at jeg bør besøge først, hvis jeg kun har fri et par timer på lørdag?",
+      "es": "Me gustaría conocer mejor la ciudad. ¿Qué lugar crees que debería visitar primero si solo tengo libres un par de horas el sábado?",
+      "note": "Pregunta de recomendación.",
+      "cloze_word": "besøge"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Du kan begynde ved torvet og fortsætte til havnen. Der er små butikker, en gammel kirke og en café, hvor man kan sidde udenfor.",
+      "es": "Puedes empezar en la plaza y continuar hasta el puerto. Hay tiendas pequeñas, una iglesia antigua y una cafetería donde se puede sentar afuera.",
+      "note": "Itinerario y lugares.",
+      "cloze_word": "torvet"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Det passer fint. Jeg skal også købe en gave til en ven, som snart har fødselsdag. Kender du en butik med lokale ting og rimelige priser?",
+      "es": "Me viene bien. También tengo que comprar un regalo para un amigo que pronto cumple años. ¿Conoces una tienda con productos locales y precios razonables?",
+      "note": "Compras integradas en la presentación.",
+      "cloze_word": "rimelige"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Ja, der ligger en lille butik tæt på stationen. Den åbner klokken ti, og ejeren er venlig. Du kan betale med kort eller kontanter.",
+      "es": "Sí, hay una tienda pequeña cerca de la estación. Abre a las diez y el dueño es amable. Puedes pagar con tarjeta o en efectivo.",
+      "note": "Información práctica.",
+      "cloze_word": "ejeren"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Mange tak. Jeg er glad for, at jeg kom her i dag. Det er lettere at lære et nyt sted at kende, når nogen viser én rundt.",
+      "es": "Muchas gracias. Me alegra haber venido hoy. Es más fácil conocer un lugar nuevo cuando alguien te lo enseña.",
+      "note": "Expresar agradecimiento.",
+      "cloze_word": "rundt"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Det var så lidt. Vi kan gå sammen på lørdag, hvis du har lyst. Jeg kan også vise dig, hvor busstoppestedet ligger, så du kan komme hjem bagefter.",
+      "es": "No hay de qué. Podemos ir juntos el sábado si te apetece. También puedo enseñarte dónde está la parada del autobús para que puedas volver a casa después.",
+      "note": "Invitación y orientación.",
+      "cloze_word": "busstoppestedet"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Det vil være rigtig godt. Jeg skal bare sende en besked til min kollega først, fordi vi måske skal mødes om formiddagen. Jeg giver dig besked senere.",
+      "es": "Estaría muy bien. Solo tengo que enviar primero un mensaje a mi colega porque quizá tengamos que reunirnos por la mañana. Te aviso más tarde.",
+      "note": "Coordinar horarios.",
+      "cloze_word": "kollega"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Det er helt i orden. Vi behøver ikke beslutte alt nu. Når du ved, hvornår du er fri, kan vi aftale et tidspunkt og mødes ved stationens hovedindgang.",
+      "es": "Está perfectamente bien. No tenemos que decidirlo todo ahora. Cuando sepas cuándo estás libre, podemos acordar una hora y encontrarnos en la entrada principal de la estación.",
+      "note": "Flexibilidad y subordinación temporal.",
+      "cloze_word": "tidspunkt"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Jeg skriver til dig fredag. Hvis jeg bliver forsinket, sender jeg en besked, så du ikke skal vente. Jeg glæder mig til at se byen sammen.",
+      "es": "Te escribiré el viernes. Si me retraso, te enviaré un mensaje para que no tengas que esperar. Tengo ganas de conocer la ciudad juntos.",
+      "note": "Confirmación y contingencia.",
+      "cloze_word": "forsinket"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Det gør jeg også. Velkommen til gruppen, Anna. Vi ses på torsdag, og hvis du har spørgsmål inden da, er du altid velkommen til at spørge mig.",
+      "es": "Yo también. Bienvenida al grupo, Anna. Nos vemos el jueves y, si tienes preguntas antes de entonces, siempre puedes preguntarme.",
+      "note": "Cierre y fórmula de bienvenida.",
+      "cloze_word": "spørgsmål"
+    }
+  ]
+}
