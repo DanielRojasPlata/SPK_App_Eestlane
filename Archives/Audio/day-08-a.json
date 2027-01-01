@@ -1,0 +1,207 @@
+{
+  "day": 8,
+  "session": "a",
+  "date": "2027-01-01",
+  "island_id": 1,
+  "title": "Hilsner, præsentation og nye bekendtskaber",
+  "language": "da-DK",
+  "target_word_count": 585,
+  "actual_word_count": 585,
+  "level_note": "Let øvet begynderniveau. Genbruger hyppige præsentationsformer, nutid, datid, modalverber og spørgsmål; udvider med begrundelser, ledsætninger, høflige forslag og planer. Dansk ordforråd holdes adskilt fra tidligere estiske materialer.",
+  "audio_settings": {
+    "speaking_rate": 0.84,
+    "style_prompt": "Roligt, tydeligt standarddansk med naturlig rytme, omhyggelig artikulation og korte pauser mellem sætninger.",
+    "speaker_a_tone": "Venlig, rolig og imødekommende; taler tydeligt og hjælper samtalen videre.",
+    "speaker_b_tone": "Åben, nysgerrig og let tilbageholdende i begyndelsen, men mere afslappet under samtalen."
+  },
+  "new_words": [
+    {
+      "word": "oprindeligt",
+      "translation": "originalmente",
+      "freq_rank": 420
+    },
+    {
+      "word": "flytte",
+      "translation": "mudarse",
+      "freq_rank": 260
+    },
+    {
+      "word": "efterår",
+      "translation": "otoño",
+      "freq_rank": 700
+    },
+    {
+      "word": "ansigt",
+      "translation": "rostro",
+      "freq_rank": 360
+    },
+    {
+      "word": "trafik",
+      "translation": "tráfico",
+      "freq_rank": 300
+    },
+    {
+      "word": "område",
+      "translation": "zona",
+      "freq_rank": 180
+    },
+    {
+      "word": "sproggruppe",
+      "translation": "grupo de idiomas",
+      "freq_rank": 2400
+    },
+    {
+      "word": "nervøs",
+      "translation": "nervioso",
+      "freq_rank": 480
+    },
+    {
+      "word": "gentage",
+      "translation": "repetir",
+      "freq_rank": 350
+    },
+    {
+      "word": "kollega",
+      "translation": "compañero de trabajo",
+      "freq_rank": 280
+    },
+    {
+      "word": "søster",
+      "translation": "hermana",
+      "freq_rank": 220
+    },
+    {
+      "word": "kalender",
+      "translation": "calendario",
+      "freq_rank": 390
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Vil du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Jeg er stadig ved at lære dansk.",
+      "es": "Todavía estoy aprendiendo danés."
+    },
+    {
+      "target": "Hvordan siger man det på dansk?",
+      "es": "¿Cómo se dice eso en danés?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej, Anna. Hvordan går det? Jeg er glad for at se dig igen. Vi har skrevet sammen flere gange, men vi har ikke haft tid til at mødes ordentligt. Har du lyst til at sætte dig her og tale lidt?",
+      "es": "Hola, Anna. ¿Cómo estás? Me alegra verte otra vez. Hemos escrito varias veces, pero no hemos tenido tiempo de encontrarnos con calma. ¿Te apetece sentarte aquí y hablar un poco?",
+      "note": "",
+      "cloze_word": "tid"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Hej, Peter. Det går godt, tak. Jeg har haft travlt på arbejdet, men nu er der lidt mere ro. Det er også dejligt at mødes ansigt til ansigt, for beskeder er ikke altid nok, når man gerne vil lære hinanden bedre at kende.",
+      "es": "Hola, Peter. Estoy bien, gracias. He tenido mucho trabajo, pero ahora hay un poco más de tranquilidad. También es agradable encontrarnos cara a cara, porque los mensajes no siempre bastan cuando uno quiere conocerse mejor.",
+      "note": "",
+      "cloze_word": "travlt"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det kan jeg godt forstå. Jeg hedder Peter, og jeg bor i København, ikke så langt fra centrum. Jeg er oprindeligt fra Aarhus, men jeg flyttede hertil for fem år siden, fordi jeg fik arbejde på et lille kontor.",
+      "es": "Lo entiendo. Me llamo Peter y vivo en Copenhague, no muy lejos del centro. Soy originario de Aarhus, pero me mudé aquí hace cinco años porque conseguí trabajo en una pequeña oficina.",
+      "note": "",
+      "cloze_word": "oprindeligt"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Så har du allerede boet her længe. Jeg hedder Anna, og jeg kommer fra Odense. Jeg flyttede til København sidste efterår, da jeg begyndte på et kursus. Før det boede jeg tæt på min familie, så flytningen var en stor ændring for mig.",
+      "es": "Entonces ya llevas bastante tiempo viviendo aquí. Me llamo Anna y soy de Odense. Me mudé a Copenhague el otoño pasado, cuando empecé un curso. Antes vivía cerca de mi familia, así que la mudanza fue un gran cambio para mí.",
+      "note": "",
+      "cloze_word": "efterår"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Hvordan synes du om byen indtil videre? Der er mange mennesker og meget trafik, især om morgenen, men man kan også finde stille gader og grønne steder. Jeg bruger ofte cyklen, fordi det er nemt at komme rundt på den måde.",
+      "es": "¿Qué te parece la ciudad hasta ahora? Hay mucha gente y mucho tráfico, sobre todo por la mañana, pero también se pueden encontrar calles tranquilas y zonas verdes. A menudo uso la bicicleta porque así es fácil desplazarse.",
+      "note": "",
+      "cloze_word": "trafik"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Jeg kan godt lide den, selv om jeg stadig er ved at finde mig til rette. Jeg tager bussen, når vejret er dårligt, og ellers går jeg gerne. Hvilket område vil du anbefale, hvis jeg gerne vil lære flere mennesker at kende?",
+      "es": "Me gusta, aunque todavía me estoy adaptando. Tomo el autobús cuando hace mal tiempo y, si no, me gusta caminar. ¿Qué zona recomendarías si quisiera conocer a más gente?",
+      "note": "",
+      "cloze_word": "område"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Nørrebro kunne være et godt sted. Der er caféer, små butikker og biblioteker, hvor folk mødes. Jeg kender også en sproggruppe, som samles hver torsdag. Man taler dansk sammen, men alle hjælper hinanden, hvis nogen mangler et ord.",
+      "es": "Nørrebro podría ser un buen lugar. Hay cafeterías, pequeñas tiendas y bibliotecas donde la gente se reúne. También conozco un grupo de idiomas que se reúne cada jueves. Se habla danés, pero todos se ayudan si alguien no encuentra una palabra.",
+      "note": "",
+      "cloze_word": "sproggruppe"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Det lyder interessant. Jeg vil gerne øve mig, for jeg forstår meget, når folk taler langsomt, men jeg bliver nervøs, når jeg selv skal svare. Nogle gange ved jeg præcis, hvad jeg vil sige, men ordene kommer ikke hurtigt nok.",
+      "es": "Suena interesante. Quiero practicar, porque entiendo mucho cuando la gente habla despacio, pero me pongo nerviosa cuando tengo que responder. A veces sé exactamente qué quiero decir, pero las palabras no me salen con suficiente rapidez.",
+      "note": "",
+      "cloze_word": "nervøs"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Det sker for alle, især når man lærer et nyt sprog. Du behøver ikke tale perfekt. Start med korte sætninger, stil spørgsmål, og bed folk om at gentage noget, hvis du ikke forstår det. På den måde bliver samtalen ved med at fungere.",
+      "es": "Eso le pasa a todo el mundo, sobre todo cuando se aprende un idioma nuevo. No necesitas hablar perfectamente. Empieza con frases cortas, haz preguntas y pide a la gente que repita algo si no lo entiendes. Así la conversación puede continuar.",
+      "note": "",
+      "cloze_word": "gentage"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Tak, det vil jeg prøve. Jeg vil også gerne fortælle lidt om mit arbejde. Jeg arbejder på et museum tre dage om ugen, og resten af tiden følger jeg kurset. Det passer mig godt, fordi jeg både møder mennesker og lærer nyt.",
+      "es": "Gracias, lo intentaré. También me gustaría contar un poco sobre mi trabajo. Trabajo en un museo tres días por semana y el resto del tiempo sigo el curso. Me viene bien porque conozco gente y aprendo cosas nuevas.",
+      "note": "",
+      "cloze_word": "museum"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Det lyder som en god kombination. Jeg arbejder med tekster og hjælper kunder på kontoret. Nogle dage er meget travle, men jeg kan godt lide kollegerne. Efter arbejde går jeg ofte en tur eller laver mad derhjemme, hvis jeg har energi.",
+      "es": "Suena como una buena combinación. Trabajo con textos y ayudo a clientes en la oficina. Algunos días son muy ajetreados, pero me gustan mis compañeros. Después del trabajo suelo dar un paseo o cocinar en casa si tengo energía.",
+      "note": "",
+      "cloze_word": "kollegerne"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Hvad laver du normalt i weekenden? Jeg prøver at besøge min familie en gang om måneden, men ellers mødes jeg med venner eller læser. Jeg savner nogle gange Odense, især de steder, hvor jeg plejede at gå en tur med min søster.",
+      "es": "¿Qué haces normalmente los fines de semana? Intento visitar a mi familia una vez al mes, pero si no, quedo con amigos o leo. A veces echo de menos Odense, sobre todo los lugares donde solía pasear con mi hermana.",
+      "note": "",
+      "cloze_word": "weekenden"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Måske kan vi tage dertil sammen en dag. Jeg har ikke været i Odense i lang tid, og jeg vil gerne se byen igen. Hvis du har tid næste måned, kan vi tage toget om formiddagen og spise frokost, før vi går rundt i centrum.",
+      "es": "Quizá podamos ir allí juntos algún día. Hace mucho que no voy a Odense y me gustaría volver a ver la ciudad. Si tienes tiempo el mes que viene, podemos tomar el tren por la mañana y almorzar antes de recorrer el centro.",
+      "note": "",
+      "cloze_word": "Odense"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Det vil jeg meget gerne. Lad os først finde en dato, der passer os begge. Jeg kan sende dig en besked i morgen, når jeg har set min kalender. Det var hyggeligt at tale med dig, og nu føler jeg mig allerede lidt mere hjemme her.",
+      "es": "Me encantaría. Primero busquemos una fecha que nos venga bien a ambos. Puedo enviarte un mensaje mañana, cuando haya mirado mi calendario. Ha sido agradable hablar contigo y ahora ya me siento un poco más en casa aquí.",
+      "note": "",
+      "cloze_word": "kalender"
+    }
+  ]
+}
