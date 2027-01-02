@@ -1,0 +1,259 @@
+{
+  "day": 9,
+  "session": "b",
+  "date": "2027-01-02",
+  "island_id": 2,
+  "title": "Frokost på en rolig café",
+  "language": "da-DK",
+  "target_word_count": 429,
+  "actual_word_count": 354,
+  "level_note": "Dag 9 i det sammenhængende forløb. Øen om café og restaurant øves i en ny situation med frokostbestilling, kostønsker, ingredienser, anbefalinger og separat betaling. Dialogen genbruger høflige spørgsmål, modalverber og kendte ord, mens den udvider med længere ledsætninger og betingelser.",
+  "audio_settings": {
+    "speaking_rate": 0.84,
+    "style_prompt": "Tal tydeligt og roligt på standarddansk. Brug et jævnt, langsomt tempo, naturlig dansk prosodi og korte pauser mellem replikkerne. Udtal endelser klart uden at overdrive.",
+    "speaker_a_tone": "Venlig, høflig og nysgerrig; taler roligt og spørger naturligt.",
+    "speaker_b_tone": "Afslappet, imødekommende og professionel; svarer klart og hjælpsomt."
+  },
+  "new_words": [
+    {
+      "word": "ledigt",
+      "translation": "disponible",
+      "freq_rank": 250
+    },
+    {
+      "word": "menukort",
+      "translation": "carta/menú",
+      "freq_rank": 700
+    },
+    {
+      "word": "på farten",
+      "translation": "de un lado a otro",
+      "freq_rank": 500
+    },
+    {
+      "word": "grøntsagssuppe",
+      "translation": "sopa de verduras",
+      "freq_rank": 0
+    },
+    {
+      "word": "fløde",
+      "translation": "nata/crema",
+      "freq_rank": 500
+    },
+    {
+      "word": "rugbrød",
+      "translation": "pan de centeno",
+      "freq_rank": 450
+    },
+    {
+      "word": "rejer",
+      "translation": "camarones",
+      "freq_rank": 500
+    },
+    {
+      "word": "nødder",
+      "translation": "nueces",
+      "freq_rank": 400
+    },
+    {
+      "word": "dressingen",
+      "translation": "el aderezo",
+      "freq_rank": 0
+    },
+    {
+      "word": "tærte",
+      "translation": "tarta salada",
+      "freq_rank": 600
+    },
+    {
+      "word": "bønner",
+      "translation": "frijoles",
+      "freq_rank": 400
+    },
+    {
+      "word": "regningen",
+      "translation": "la cuenta",
+      "freq_rank": 250
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan jeg få menuen, tak?",
+      "es": "¿Me puede traer el menú, por favor?"
+    },
+    {
+      "target": "Er der noget uden kød?",
+      "es": "¿Hay algo sin carne?"
+    },
+    {
+      "target": "Kan vi betale hver for sig?",
+      "es": "¿Podemos pagar por separado?"
+    },
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Godmorgen, Peter. Har du et ledigt bord til to personer, helst tæt på vinduet?",
+      "es": "Buenos días, Peter. ¿Tienes una mesa libre para dos personas, preferiblemente cerca de la ventana?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "bord"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Ja, selvfølgelig. I kan sidde her, hvor der er lidt mere ro, og jeg kommer med menukortet om et øjeblik.",
+      "es": "Sí, por supuesto. Pueden sentarse aquí, donde hay un poco más de tranquilidad, y les traigo el menú en un momento.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "menukortet"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Tak. Min ven kommer direkte fra arbejde, så vi bestiller måske først, når han er her.",
+      "es": "Gracias. Mi amigo viene directamente del trabajo, así que quizá pidamos cuando él esté aquí.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "arbejde"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "Det er helt i orden. Vil du have et glas vand, mens du venter, eller foretrækker du kaffe?",
+      "es": "No hay ningún problema. ¿Quieres un vaso de agua mientras esperas o prefieres café?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "vand"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Et glas vand, tak. Jeg har været på farten hele morgenen og trænger til en lille pause.",
+      "es": "Un vaso de agua, gracias. He estado de un lado a otro toda la mañana y necesito una pequeña pausa.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "pause"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Så gerne. Her er vandet. Dagens ret er grøntsagssuppe med brød, og den er både varm og billig.",
+      "es": "Con gusto. Aquí está el agua. El plato del día es sopa de verduras con pan, y es tanto caliente como barato.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "dagens"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Det lyder godt. Er suppen lavet her i køkkenet, og kan jeg få den uden fløde?",
+      "es": "Suena bien. ¿La sopa se prepara aquí en la cocina y puedo pedirla sin nata?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "fløde"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ja, kokken laver den hver morgen. Vi kan sagtens servere den uden fløde, hvis du hellere vil have det.",
+      "es": "Sí, el cocinero la prepara cada mañana. Podemos servirla sin nata sin problema, si así lo prefieres.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "kokken"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Fint. Hvad vil du anbefale, hvis jeg også gerne vil smage noget typisk dansk?",
+      "es": "Perfecto. ¿Qué recomendarías si también quisiera probar algo típicamente danés?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "anbefale"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Du kan prøve vores rugbrød med æg og rejer. Det er en enkel frokost, som mange lokale vælger.",
+      "es": "Puedes probar nuestro pan de centeno con huevo y camarones. Es un almuerzo sencillo que eligen muchos habitantes de la zona.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "rugbrød"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Det kunne jeg godt tænke mig. Er der nødder i dressingen, eller kan jeg få den ved siden af?",
+      "es": "Me gustaría probarlo. ¿Hay nueces en el aderezo o puedo pedirlo aparte?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "nødder"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Der er ingen nødder i den, men jeg kan spørge køkkenet for en sikkerheds skyld, før jeg skriver bestillingen.",
+      "es": "No contiene nueces, pero puedo preguntarle a la cocina por seguridad antes de anotar el pedido.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "bestillingen"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Mange tak. Min ven spiser ikke kød, så findes der også en vegetarisk mulighed til ham?",
+      "es": "Muchas gracias. Mi amigo no come carne, así que ¿también hay una opción vegetariana para él?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "vegetarisk"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Ja, dagens tærte er med spinat og ost. Hvis han ønsker noget lettere, kan han vælge salaten med bønner.",
+      "es": "Sí, la tarta del día lleva espinacas y queso. Si quiere algo más ligero, puede elegir la ensalada con frijoles.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "tærte"
+    },
+    {
+      "id": 15,
+      "speaker": "A",
+      "target": "Det passer sikkert fint. Kan vi bestille sammen, når han kommer, så vi kan dele et par små retter?",
+      "es": "Seguramente estará bien. ¿Podemos pedir juntos cuando llegue, para compartir un par de platos pequeños?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "dele"
+    },
+    {
+      "id": 16,
+      "speaker": "B",
+      "target": "Selvfølgelig. Køkkenet er åbent til klokken ni, og I har god tid. Jeg kommer tilbage om lidt.",
+      "es": "Por supuesto. La cocina está abierta hasta las nueve y tienen tiempo de sobra. Vuelvo dentro de un momento.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "åbent"
+    },
+    {
+      "id": 17,
+      "speaker": "A",
+      "target": "Undskyld, må jeg spørge, om kaffen er inkluderet i dagens menu, eller betaler man ekstra for den?",
+      "es": "Disculpa, ¿puedo preguntar si el café está incluido en el menú del día o se paga aparte?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "inkluderet"
+    },
+    {
+      "id": 18,
+      "speaker": "B",
+      "target": "Kaffe er ikke inkluderet, men den koster kun femten kroner. Vi har også te, hvis du hellere vil have det.",
+      "es": "El café no está incluido, pero cuesta solo quince coronas. También tenemos té, si lo prefieres.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "koster"
+    },
+    {
+      "id": 19,
+      "speaker": "A",
+      "target": "Så tager jeg gerne en kaffe senere. Kan vi betale hver for sig, når vi er færdige?",
+      "es": "Entonces tomaré un café más tarde. ¿Podemos pagar por separado cuando terminemos?",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "betale"
+    },
+    {
+      "id": 20,
+      "speaker": "B",
+      "target": "Ja, det kan I sagtens. Sig bare til, når I er klar, så får I regningen og kan betale ved bordet.",
+      "es": "Sí, claro que pueden. Avísenme cuando estén listos, y les traeré la cuenta para que puedan pagar en la mesa.",
+      "note": "Samtale på en café: bestilling, madvalg, høflige spørgsmål og betaling.",
+      "cloze_word": "regningen"
+    }
+  ]
+}
