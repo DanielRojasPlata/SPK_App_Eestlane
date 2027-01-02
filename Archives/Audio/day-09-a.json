@@ -1,0 +1,207 @@
+{
+  "day": 9,
+  "session": "a",
+  "date": "2027-01-02",
+  "island_id": 2,
+  "title": "På café og restaurant: bestilling, mad og betaling",
+  "language": "da-DK",
+  "target_word_count": 643,
+  "actual_word_count": 599,
+  "level_note": "Let øvet begynder. Dialogen genbruger hyppige spørgsmål, nutid, datid, modalverber og ledsætninger fra tidligere dansklektioner og udvider med bestilling, kosthensyn, høflige anmodninger og praktiske planer. Dansk ordforråd holdes adskilt fra estisk.",
+  "audio_settings": {
+    "speaking_rate": 0.845,
+    "style_prompt": "Roligt, tydeligt standarddansk med naturlig rytme, omhyggelig artikulation og korte pauser mellem sætninger.",
+    "speaker_a_tone": "Venlig, rolig og hjælpsom; taler tydeligt og i et jævnt tempo.",
+    "speaker_b_tone": "Nysgerrig, høflig og afslappet; spørger åbent og taler klart."
+  },
+  "new_words": [
+    {
+      "word": "bestille",
+      "translation": "pedir",
+      "freq_rank": 180
+    },
+    {
+      "word": "menu",
+      "translation": "menú",
+      "freq_rank": 260
+    },
+    {
+      "word": "ret",
+      "translation": "plato",
+      "freq_rank": 210
+    },
+    {
+      "word": "grøntsag",
+      "translation": "verdura",
+      "freq_rank": 320
+    },
+    {
+      "word": "nød",
+      "translation": "fruto seco",
+      "freq_rank": 450
+    },
+    {
+      "word": "allergisk",
+      "translation": "alérgico",
+      "freq_rank": 900
+    },
+    {
+      "word": "tåle",
+      "translation": "tolerar",
+      "freq_rank": 520
+    },
+    {
+      "word": "ingredienser",
+      "translation": "ingredientes",
+      "freq_rank": 700
+    },
+    {
+      "word": "portion",
+      "translation": "porción",
+      "freq_rank": 620
+    },
+    {
+      "word": "regning",
+      "translation": "cuenta",
+      "freq_rank": 240
+    },
+    {
+      "word": "kontant",
+      "translation": "en efectivo",
+      "freq_rank": 380
+    },
+    {
+      "word": "cykelstativ",
+      "translation": "aparcabicicletas",
+      "freq_rank": 3500
+    }
+  ],
+  "bailout_phrases": [
+    {
+      "target": "Kan du gentage det lidt langsommere?",
+      "es": "¿Puedes repetirlo un poco más despacio?"
+    },
+    {
+      "target": "Hvad indeholder retten?",
+      "es": "¿Qué contiene el plato?"
+    },
+    {
+      "target": "Kan vi få regningen, tak?",
+      "es": "¿Podemos pedir la cuenta, por favor?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": 1,
+      "speaker": "A",
+      "target": "Hej, Anna. Er du klar til at bestille? Jeg har fundet et bord ved vinduet, så vi kan sidde roligt og tale sammen. Jeg kom lidt tidligere, fordi jeg gerne ville læse menuen. Har du været her før, eller er det første gang?",
+      "es": "Hola, Anna. ¿Estás lista para pedir? Encontré una mesa junto a la ventana para que podamos sentarnos tranquilamente y conversar. Llegué un poco antes porque quería leer el menú. ¿Has estado aquí antes o es la primera vez?",
+      "note": "",
+      "cloze_word": "bord"
+    },
+    {
+      "id": 2,
+      "speaker": "B",
+      "target": "Hej, Peter. Tak, det ser hyggeligt ud her. Jeg har faktisk været her én gang med en kollega, men vi havde meget travlt og bestilte bare kaffe. I dag har jeg mere tid. Jeg vil gerne prøve noget lokalt, hvis du kan anbefale en ret.",
+      "es": "Hola, Peter. Gracias, este lugar parece agradable. De hecho, estuve aquí una vez con una compañera, pero teníamos mucha prisa y solo pedimos café. Hoy tengo más tiempo. Me gustaría probar algo local, si puedes recomendarme un plato.",
+      "note": "",
+      "cloze_word": "menuen"
+    },
+    {
+      "id": 3,
+      "speaker": "A",
+      "target": "Det kan jeg godt. Deres suppe er god, og de har også en sandwich med ost og grøntsager. Jeg bestiller ofte dagens ret, fordi den skifter hver dag. Før vi vælger, skal vi måske spørge, hvad der er i suppen, og om den er vegetarisk.",
+      "es": "Claro. Su sopa es buena y también tienen un sándwich de queso y verduras. A menudo pido el plato del día porque cambia diariamente. Antes de elegir, quizá deberíamos preguntar qué lleva la sopa y si es vegetariana.",
+      "note": "",
+      "cloze_word": "suppe"
+    },
+    {
+      "id": 4,
+      "speaker": "B",
+      "target": "God idé. Undskyld, må vi få menuen igen? Jeg vil gerne vide, hvilke retter der er uden kød, og om der findes noget uden mælk. Jeg tåler ikke så meget mælk, men lidt ost går normalt fint. Hvad vil du selv bestille?",
+      "es": "Buena idea. Disculpe, ¿podemos ver el menú otra vez? Quisiera saber qué platos no llevan carne y si hay algo sin leche. No tolero mucha leche, pero un poco de queso normalmente está bien. ¿Qué vas a pedir tú?",
+      "note": "",
+      "cloze_word": "retter"
+    },
+    {
+      "id": 5,
+      "speaker": "A",
+      "target": "Jeg tager sandsynligvis dagens ret, men jeg spørger først, om den indeholder nødder. Min søster er allergisk, så jeg har lært at være opmærksom på den slags. Hvis retten er stærk, beder jeg også om lidt brød ved siden af.",
+      "es": "Probablemente pediré el plato del día, pero primero preguntaré si contiene frutos secos. Mi hermana es alérgica, así que he aprendido a prestar atención a esas cosas. Si el plato es picante, también pediré un poco de pan.",
+      "note": "",
+      "cloze_word": "nødder"
+    },
+    {
+      "id": 6,
+      "speaker": "B",
+      "target": "Det er fornuftigt. Jeg vil hellere spørge én gang for meget end at få noget, jeg ikke kan spise. Når tjeneren kommer, kan vi bestille sammen. Jeg kunne tænke mig grøntsagssuppen og et glas vand. Har de også frisk juice?",
+      "es": "Tiene sentido. Prefiero preguntar una vez de más que recibir algo que no puedo comer. Cuando venga el camarero, podemos pedir juntos. Me apetecería la sopa de verduras y un vaso de agua. ¿También tienen zumo natural?",
+      "note": "",
+      "cloze_word": "grøntsagssuppen"
+    },
+    {
+      "id": 7,
+      "speaker": "A",
+      "target": "Det tror jeg. Jeg kan se æblejuice på tavlen, men vi kan kontrollere det med tjeneren. Skal vi bestille en lille salat til at dele? Så kan vi smage flere ting, uden at bestille for meget. Vi kan altid tage mere bagefter.",
+      "es": "Creo que sí. Veo zumo de manzana en la pizarra, pero podemos confirmarlo con el camarero. ¿Pedimos una ensalada pequeña para compartir? Así podremos probar varias cosas sin pedir demasiado. Siempre podemos pedir más después.",
+      "note": "",
+      "cloze_word": "salat"
+    },
+    {
+      "id": 8,
+      "speaker": "B",
+      "target": "Ja, det passer mig fint. Jeg prøver at spise lidt lettere til frokost, især når jeg skal tilbage på arbejde bagefter. I går spiste jeg sent, fordi et møde varede længere end planlagt. Derfor er jeg sulten nu, men jeg vil stadig gerne have en almindelig portion.",
+      "es": "Sí, me parece bien. Intento comer algo ligero al mediodía, sobre todo cuando tengo que volver al trabajo después. Ayer comí tarde porque una reunión duró más de lo previsto. Por eso tengo hambre ahora, pero aun así quiero una porción normal.",
+      "note": "",
+      "cloze_word": "frokost"
+    },
+    {
+      "id": 9,
+      "speaker": "A",
+      "target": "Så gør vi sådan. Undskyld, vi er klar til at bestille. Vi vil gerne have grøntsagssuppen, dagens ret og en lille salat til deling. Kan vi også få to glas vand og et glas æblejuice? Og vil du fortælle os, hvor lang tid maden tager?",
+      "es": "Entonces hagámoslo así. Disculpe, estamos listos para pedir. Queremos la sopa de verduras, el plato del día y una ensalada pequeña para compartir. ¿También podemos pedir dos vasos de agua y un zumo de manzana? ¿Podría decirnos cuánto tardará la comida?",
+      "note": "",
+      "cloze_word": "bestille"
+    },
+    {
+      "id": 10,
+      "speaker": "B",
+      "target": "Mens vi venter, kan vi tale om caféen, du nævnte i går. Ligger den tæt på stationen? Jeg skal mødes med en ven der i morgen, men jeg kender ikke området særlig godt. Er det nemt at finde et sted at parkere en cykel?",
+      "es": "Mientras esperamos, podemos hablar de la cafetería que mencionaste ayer. ¿Está cerca de la estación? Mañana tengo que encontrarme allí con un amigo, pero no conozco muy bien la zona. ¿Es fácil encontrar un lugar donde aparcar una bicicleta?",
+      "note": "",
+      "cloze_word": "stationen"
+    },
+    {
+      "id": 11,
+      "speaker": "A",
+      "target": "Ja, den ligger på hjørnet over for biblioteket, cirka fem minutters gang fra stationen. Der er cykelstativer udenfor, og busstoppestedet ligger lige ved siden af. Hvis du går ud ad hovedindgangen, skal du dreje til venstre og følge den store gade.",
+      "es": "Sí, está en la esquina frente a la biblioteca, a unos cinco minutos a pie de la estación. Hay aparcabicicletas fuera y la parada de autobús está justo al lado. Si sales por la entrada principal, gira a la izquierda y sigue la calle grande.",
+      "note": "",
+      "cloze_word": "biblioteket"
+    },
+    {
+      "id": 12,
+      "speaker": "B",
+      "target": "Det lyder enkelt. Jeg skriver adressen ned, så jeg ikke glemmer den. Forresten, kan man betale med kort på caféen? Jeg har sjældent kontanter med, og jeg vil helst betale samlet, hvis min ven også køber noget. Det gør regningen lettere.",
+      "es": "Suena sencillo. Voy a apuntar la dirección para no olvidarla. Por cierto, ¿se puede pagar con tarjeta en la cafetería? Casi nunca llevo efectivo y prefiero pagar todo junto si mi amigo también compra algo. Así la cuenta es más sencilla.",
+      "note": "",
+      "cloze_word": "kontanter"
+    },
+    {
+      "id": 13,
+      "speaker": "A",
+      "target": "Ja, de tager kort og kontanter. Her kommer maden vist snart. Suppen ser varm ud, og salaten er større, end jeg troede. Lad os smage først, og bagefter kan vi beslutte, om vi vil bestille dessert eller bare dele en kop kaffe.",
+      "es": "Sí, aceptan tarjeta y efectivo. Parece que la comida llegará pronto. La sopa se ve caliente y la ensalada es más grande de lo que pensaba. Probemos primero y después decidimos si queremos pedir postre o simplemente compartir un café.",
+      "note": "",
+      "cloze_word": "regningen"
+    },
+    {
+      "id": 14,
+      "speaker": "B",
+      "target": "Det hele smager rigtig godt. Jeg er glad for, at vi spurgte om ingredienserne, for nu ved jeg, hvad jeg spiser. Skal vi bede om regningen, når vi er færdige? Jeg kan betale for juicen, og så deler vi resten mellem os.",
+      "es": "Todo está muy rico. Me alegra que preguntáramos por los ingredientes, porque ahora sé lo que estoy comiendo. ¿Pedimos la cuenta cuando terminemos? Puedo pagar el zumo y luego dividimos el resto entre nosotros.",
+      "note": "",
+      "cloze_word": "ingredienserne"
+    }
+  ]
+}
