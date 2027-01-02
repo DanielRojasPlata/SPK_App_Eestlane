@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lesson>
+  <day>9</day>
+  <session>b</session>
+  <date>2027-01-02</date>
+  <island_id>2</island_id>
+  <title>Frokost på en rolig café</title>
+  <language>da-DK</language>
+  <dialogues>
+    <dialogue id="1" speaker="A">
+      <sentence>Godmorgen, Peter. Har <word pos="pronoun" type="subject">du</word> et ledigt <word pos="noun" gender="neuter">bord</word> til to <word pos="noun" gender="common">personer</word>, helst tæt på <word pos="noun" gender="common">vinduet</word>?</sentence>
+      <translation>Buenos días, Peter. ¿Tienes una mesa libre para dos personas, preferiblemente cerca de la ventana?</translation>
+    </dialogue>
+    <dialogue id="2" speaker="B">
+      <sentence>Ja, selvfølgelig. I kan sidde her, hvor der er lidt mere ro, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="subject">jeg</word> kommer med <word pos="noun" gender="common">menukortet</word> om et øjeblik.</sentence>
+      <translation>Sí, por supuesto. Pueden sentarse aquí, donde hay un poco más de tranquilidad, y les traigo el menú en un momento.</translation>
+    </dialogue>
+    <dialogue id="3" speaker="A">
+      <sentence>Tak. <word pos="pronoun" type="possessive">Min</word> <word pos="noun" gender="common">ven</word> kommer direkte fra <word pos="noun" gender="common">arbejde</word>, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">vi</word> bestiller måske først, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">han</word> er her.</sentence>
+      <translation>Gracias. Mi amigo viene directamente del trabajo, así que quizá pidamos cuando él esté aquí.</translation>
+    </dialogue>
+    <dialogue id="4" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Det</word> er helt i orden. Vil <word pos="pronoun" type="subject">du</word> have et <word pos="noun" gender="neuter">glas</word> <word pos="noun" gender="neuter">vand</word>, <word pos="conjunction" function="temporal">mens</word> <word pos="pronoun" type="subject">du</word> venter, <word pos="conjunction" function="coordinating">eller</word> foretrækker <word pos="pronoun" type="subject">du</word> <word pos="noun" gender="common">kaffe</word>?</sentence>
+      <translation>No hay ningún problema. ¿Quieres un vaso de agua mientras esperas o prefieres café?</translation>
+    </dialogue>
+    <dialogue id="5" speaker="A">
+      <sentence>Et <word pos="noun" gender="neuter">glas</word> <word pos="noun" gender="neuter">vand</word>, tak. <word pos="pronoun" type="subject">Jeg</word> har været på farten hele <word pos="noun" gender="common">morgenen</word> <word pos="conjunction" function="coordinating">og</word> trænger til en lille <word pos="noun" gender="common">pause</word>.</sentence>
+      <translation>Un vaso de agua, gracias. He estado de un lado a otro toda la mañana y necesito una pequeña pausa.</translation>
+    </dialogue>
+    <dialogue id="6" speaker="B">
+      <sentence><word pos="conjunction" function="resultative">Så</word> gerne. Her er vandet. Dagens <word pos="noun" gender="common">ret</word> er <word pos="noun" gender="common">grøntsagssuppe</word> med <word pos="noun" gender="neuter">brød</word>, <word pos="conjunction" function="coordinating">og</word> <word pos="pronoun" type="object">den</word> er både varm <word pos="conjunction" function="coordinating">og</word> billig.</sentence>
+      <translation>Con gusto. Aquí está el agua. El plato del día es sopa de verduras con pan, y es tanto caliente como barato.</translation>
+    </dialogue>
+    <dialogue id="7" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> lyder godt. Er suppen lavet her i <word pos="noun" gender="common">køkkenet</word>, <word pos="conjunction" function="coordinating">og</word> kan <word pos="pronoun" type="subject">jeg</word> få <word pos="pronoun" type="object">den</word> uden <word pos="noun" gender="common">fløde</word>?</sentence>
+      <translation>Suena bien. ¿La sopa se prepara aquí en la cocina y puedo pedirla sin nata?</translation>
+    </dialogue>
+    <dialogue id="8" speaker="B">
+      <sentence>Ja, <word pos="noun" gender="common">kokken</word> laver <word pos="pronoun" type="object">den</word> hver <word pos="noun" gender="common">morgen</word>. <word pos="pronoun" type="subject">Vi</word> kan sagtens servere <word pos="pronoun" type="object">den</word> uden <word pos="noun" gender="common">fløde</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> hellere vil have <word pos="pronoun" type="subject">det</word>.</sentence>
+      <translation>Sí, el cocinero la prepara cada mañana. Podemos servirla sin nata sin problema, si así lo prefieres.</translation>
+    </dialogue>
+    <dialogue id="9" speaker="A">
+      <sentence>Fint. Hvad vil <word pos="pronoun" type="subject">du</word> anbefale, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">jeg</word> også gerne vil smage noget typisk dansk?</sentence>
+      <translation>Perfecto. ¿Qué recomendarías si también quisiera probar algo típicamente danés?</translation>
+    </dialogue>
+    <dialogue id="10" speaker="B">
+      <sentence><word pos="pronoun" type="subject">Du</word> kan prøve <word pos="pronoun" type="possessive">vores</word> <word pos="noun" gender="common">rugbrød</word> med <word pos="noun" gender="neuter">æg</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">rejer</word>. <word pos="pronoun" type="subject">Det</word> er en enkel <word pos="noun" gender="common">frokost</word>, som mange lokale vælger.</sentence>
+      <translation>Puedes probar nuestro pan de centeno con huevo y camarones. Es un almuerzo sencillo que eligen muchos habitantes de la zona.</translation>
+    </dialogue>
+    <dialogue id="11" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> kunne <word pos="pronoun" type="subject">jeg</word> godt tænke mig. Er der <word pos="noun" gender="common">nødder</word> i <word pos="noun" gender="common">dressingen</word>, <word pos="conjunction" function="coordinating">eller</word> kan <word pos="pronoun" type="subject">jeg</word> få <word pos="pronoun" type="object">den</word> ved siden af?</sentence>
+      <translation>Me gustaría probarlo. ¿Hay nueces en el aderezo o puedo pedirlo aparte?</translation>
+    </dialogue>
+    <dialogue id="12" speaker="B">
+      <sentence>Der er ingen <word pos="noun" gender="common">nødder</word> i <word pos="pronoun" type="object">den</word>, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="subject">jeg</word> kan spørge <word pos="noun" gender="common">køkkenet</word> for en <word pos="noun" gender="common">sikkerheds</word> <word pos="noun" gender="common">skyld</word>, før <word pos="pronoun" type="subject">jeg</word> skriver <word pos="noun" gender="common">bestillingen</word>.</sentence>
+      <translation>No contiene nueces, pero puedo preguntarle a la cocina por seguridad antes de anotar el pedido.</translation>
+    </dialogue>
+    <dialogue id="13" speaker="A">
+      <sentence>Mange tak. <word pos="pronoun" type="possessive">Min</word> <word pos="noun" gender="common">ven</word> spiser ikke <word pos="noun" gender="common">kød</word>, <word pos="conjunction" function="resultative">så</word> findes der også en vegetarisk <word pos="noun" gender="common">mulighed</word> til <word pos="pronoun" type="object">ham</word>?</sentence>
+      <translation>Muchas gracias. Mi amigo no come carne, así que ¿también hay una opción vegetariana para él?</translation>
+    </dialogue>
+    <dialogue id="14" speaker="B">
+      <sentence>Ja, dagens <word pos="noun" gender="common">tærte</word> er med <word pos="noun" gender="common">spinat</word> <word pos="conjunction" function="coordinating">og</word> <word pos="noun" gender="common">ost</word>. <word pos="conjunction" function="conditional">Hvis</word> <word pos="pronoun" type="subject">han</word> ønsker noget lettere, kan <word pos="pronoun" type="subject">han</word> vælge <word pos="noun" gender="common">salaten</word> med <word pos="noun" gender="common">bønner</word>.</sentence>
+      <translation>Sí, la tarta del día lleva espinacas y queso. Si quiere algo más ligero, puede elegir la ensalada con frijoles.</translation>
+    </dialogue>
+    <dialogue id="15" speaker="A">
+      <sentence><word pos="pronoun" type="subject">Det</word> passer sikkert fint. Kan <word pos="pronoun" type="subject">vi</word> bestille sammen, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">han</word> kommer, <word pos="conjunction" function="resultative">så</word> <word pos="pronoun" type="subject">vi</word> kan dele et par små <word pos="noun" gender="common">retter</word>?</sentence>
+      <translation>Seguramente estará bien. ¿Podemos pedir juntos cuando llegue, para compartir un par de platos pequeños?</translation>
+    </dialogue>
+    <dialogue id="16" speaker="B">
+      <sentence>Selvfølgelig. <word pos="noun" gender="common">Køkkenet</word> er åbent til <word pos="noun" gender="common">klokken</word> ni, <word pos="conjunction" function="coordinating">og</word> I har god tid. <word pos="pronoun" type="subject">Jeg</word> kommer tilbage om lidt.</sentence>
+      <translation>Por supuesto. La cocina está abierta hasta las nueve y tienen tiempo de sobra. Vuelvo dentro de un momento.</translation>
+    </dialogue>
+    <dialogue id="17" speaker="A">
+      <sentence>Undskyld, må <word pos="pronoun" type="subject">jeg</word> spørge, om kaffen er inkluderet i dagens <word pos="noun" gender="neuter">menu</word>, <word pos="conjunction" function="coordinating">eller</word> betaler man ekstra for <word pos="pronoun" type="object">den</word>?</sentence>
+      <translation>Disculpa, ¿puedo preguntar si el café está incluido en el menú del día o se paga aparte?</translation>
+    </dialogue>
+    <dialogue id="18" speaker="B">
+      <sentence><word pos="noun" gender="common">Kaffe</word> er ikke inkluderet, <word pos="conjunction" function="coordinating">men</word> <word pos="pronoun" type="object">den</word> koster kun femten kroner. <word pos="pronoun" type="subject">Vi</word> har også <word pos="noun" gender="common">te</word>, <word pos="conjunction" function="conditional">hvis</word> <word pos="pronoun" type="subject">du</word> hellere vil have <word pos="pronoun" type="subject">det</word>.</sentence>
+      <translation>El café no está incluido, pero cuesta solo quince coronas. También tenemos té, si lo prefieres.</translation>
+    </dialogue>
+    <dialogue id="19" speaker="A">
+      <sentence><word pos="conjunction" function="resultative">Så</word> tager <word pos="pronoun" type="subject">jeg</word> gerne en <word pos="noun" gender="common">kaffe</word> senere. Kan <word pos="pronoun" type="subject">vi</word> betale hver for sig, <word pos="conjunction" function="temporal">når</word> <word pos="pronoun" type="subject">vi</word> er færdige?</sentence>
+      <translation>Entonces tomaré un café más tarde. ¿Podemos pagar por separado cuando terminemos?</translation>
+    </dialogue>
+    <dialogue id="20" speaker="B">
+      <sentence>Ja, <word pos="pronoun" type="subject">det</word> kan I sagtens. Sig bare til, <word pos="conjunction" function="temporal">når</word> I er klar, <word pos="conjunction" function="resultative">så</word> får I <word pos="noun" gender="common">regningen</word> <word pos="conjunction" function="coordinating">og</word> kan betale ved bordet.</sentence>
+      <translation>Sí, claro que pueden. Avísenme cuando estén listos, y les traeré la cuenta para que puedan pagar en la mesa.</translation>
+    </dialogue>
+  </dialogues>
+</lesson>
