@@ -167,6 +167,19 @@
       "word_count": 522,
       "lesson_url": "Archives/Audio/day-08-b.json",
       "audio_url": "Lessons/day-08-b.mp3",
+      "transcript_url": "Archives/Transcriptions/day-08-b.xml"
+    },
+    {
+      "id": "day-09-a",
+      "day": 9,
+      "session": "a",
+      "date": "2027-01-02",
+      "island_id": 2,
+      "title": "På café og restaurant: bestilling, mad og betaling",
+      "language": "da-DK",
+      "word_count": 599,
+      "lesson_url": "Archives/Audio/day-09-a.json",
+      "audio_url": "Lessons/day-09-a.mp3",
       "transcript_url": null
     }
   ]
